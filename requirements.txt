@@ -1,0 +1,15 @@
+# torch / torchvision: install separately with the CUDA wheel that matches your GPU, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+diffusers>=0.35
+transformers>=4.45
+accelerate
+safetensors
+huggingface_hub
+pyyaml
+pandas
+tqdm
+scipy
+pytest
+# evaluation (HPSv2; see scripts/setup_env.sh for the BPE-file patch)
+hpsv2==1.2.0
+open_clip_torch

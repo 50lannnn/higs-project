@@ -1,0 +1,5 @@
+# Baseline: plain CFG, SDXL, 20 Euler steps, w_CFG = 2.5
+base: base_sdxl.yaml
+name: sdxl_cfg_s{sampling.steps}_cfg{sampling.cfg}
+higs:
+  enabled: false

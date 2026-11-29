@@ -1,0 +1,28 @@
+# Shared defaults for SDXL. Other configs use `base: base_sdxl.yaml` and override.
+name: sdxl_{sampling.steps}steps_cfg{sampling.cfg}
+
+model:
+  name: sdxl
+  id: stabilityai/stable-diffusion-xl-base-1.0
+  dtype: fp16
+  resolution: 1024
+  cpu_offload: false
+  vae_slicing: true   # keep on for 16GB GPUs (batch VAE decode in fp32 overflows VRAM)
+
+sampling:
+  steps: 20
+  cfg: 2.5            # w_CFG (paper Table 11 for SDXL)
+  seed: 0             # image i uses seed + i
+  batch_size: 2
+  negative_prompt: null
+
+prompts:
+  set: hps            # HPSv2 benchmark, stratified over 4 styles
+  n: 500
+  seed: 0
+
+higs:
+  enabled: false
+
+output:
+  dir: outputs/{name}
