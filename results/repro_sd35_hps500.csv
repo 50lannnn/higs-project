@@ -1,0 +1,2 @@
+run_a,run_b,scores,n,hpsv2_a,hpsv2_b,diff,diff_ci95,win_rate_b,win_ci95,anime_a,anime_b,concept-art_a,concept-art_b,paintings_a,paintings_b,photo_a,photo_b
+repro_sd35_hps500/cfg,repro_sd35_hps500/higs,scores_hpsv2.csv,500,0.2806,0.288,0.0074,"[0.0066, 0.0081]",0.816,"[0.780, 0.848]",0.2867,0.2908,0.2798,0.2886,0.2784,0.2878,0.2775,0.2847

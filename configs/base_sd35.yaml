@@ -1,0 +1,37 @@
+# Shared defaults for Stable Diffusion 3.5 Medium (gated on Hugging Face:
+# accept the license on the model page, then `hf auth login`).
+name: sd35_{sampling.steps}steps_cfg{sampling.cfg}
+
+model:
+  name: sd3.5
+  id: stabilityai/stable-diffusion-3.5-medium
+  dtype: bf16         # SD3.x is trained in bf16; fp16 can overflow
+  resolution: 1024
+  # transformer (~5GB) + T5-XXL (~9.5GB) + CLIPs + VAE = ~16.4GB: too big for a 16GB GPU.
+  # t5 quantizes only the text encoder (needs `pip install bitsandbytes`):
+  #   8bit (~4.8GB): measured 15.9/16.3GB VRAM on a 5070 Ti -> spills to shared memory, 34 s/img
+  #   4bit (~2.5GB, nf4): leaves room for activations on a 16GB GPU
+  #   full: use on a 24GB+ GPU (closest to the paper)
+  # Do NOT use cpu_offload on a 16GB-RAM machine: it loads all ~16GB into RAM first
+  # and froze WSL (memory=12GB) in our test.
+  t5: 4bit
+  cpu_offload: false
+  vae_slicing: true
+
+sampling:
+  steps: 20
+  cfg: 2.5            # w_CFG, paper Table 11 (SD3.5)
+  seed: 0
+  batch_size: 1       # ~12GB of weights on the GPU leaves little room for a bigger batch
+  negative_prompt: null
+
+prompts:
+  set: hps
+  n: 500
+  seed: 0
+
+higs:
+  enabled: false
+
+output:
+  dir: outputs/{name}

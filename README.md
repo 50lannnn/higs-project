@@ -79,6 +79,7 @@ configs/
   base_sdxl.yaml   # 共用預設值
   sdxl_cfg.yaml    # baseline：只用 CFG
   sdxl_higs.yaml   # 論文 Table 11 的 SDXL 參數
+  base_sd35.yaml / sd35_cfg.yaml / sd35_higs.yaml   # SD3.5 Medium（MODEL=sd35）
 tests/test_higs.py
 ```
 
@@ -142,14 +143,27 @@ B 可以直接拿來分析 ‖ΔD‖ 的變化。
 
 ## 待辦
 
-- [ ] **SD3 / SD3.5 尚未驗證**：`pipelines/build.py` 和 scheduler wrapper（FlowMatch）的程式碼已經寫好，但還沒實際生成過圖片，目前只有 SDXL 經過驗證。
-  - 兩個模型在 Hugging Face 上都需要申請授權：先到模型頁面同意條款，再用自己的 token 執行 `hf auth login`。
-  - SD3.5 Medium 加上 T5 文字編碼器，在 16GB 的 GPU 上很吃緊，可能要設 `model.cpu_offload: true`。
-  - 要確認 flow matching 的 timestep 換算後，HiGS 的 `t_min` / `t_max` 區間還是正確的。
+- [x] SD3.5 Medium 重現（500 prompt，見下方結果）
+  - 需要申請授權：先到 Hugging Face 的模型頁面同意條款，再執行 `hf auth login`
+  - **16GB GPU：** T5 要量化（`model.t5: 4bit`）。8-bit 會用到 15.9GB 顯存並溢出（34 秒／張）；`cpu_offload` 在 16GB RAM 的電腦上會讓 WSL 卡死
+  - **24GB 以上（例如 A30）：** 用 `--set model.t5=full`，最接近論文的設定
+- [ ] SD3.5 全部 3200 個 prompt（約 9 小時）、或在 A30 上用完整 T5 再跑一次
+- [ ] SD3（非 3.5）尚未測試
 
 ## 結果
 
 `results/` 只放 CSV（例如 `results/repro_sdxl_hpsall.csv`）。圖片請上傳到雲端硬碟。
+
+**生成的圖片：[Google Drive](https://drive.google.com/drive/folders/1eiYbrKjmfLnlN9ap-8_CEwnbiA5CAyJx?usp=sharing)**
+
+| 檔案 | 內容 |
+|---|---|
+| `repro_sdxl_hpsall.zip`（10.6 GB） | SDXL，全部 3200 個 prompt，`cfg/` 與 `higs/` 各 3200 張 |
+| `repro_sd35_hps500.zip`（1.6 GB） | SD3.5 Medium，分層抽樣 500 個 prompt，`cfg/` 與 `higs/` 各 500 張 |
+
+解壓縮後放到 `outputs/` 下，就能直接用 `eval/`、`scripts/compare.py` 重新評分或比較（例如 B/C 的結果和 baseline 比）。
+每個資料夾都附 `config.yaml`（完整設定與環境）、`metadata.csv`（每張圖的 prompt、風格、seed）和分數 CSV。
+同一個檔名在 `cfg/` 和 `higs/` 中是同一個 prompt、同一個 seed，可以直接左右對照。
 
 注意：不同 GPU 生成的圖會有些微差異，**互相比較的 run 要在同一台機器上跑**（`config.yaml` 的 `env` 有記錄 GPU 和套件版本）。
 
@@ -169,3 +183,22 @@ B 可以直接拿來分析 ‖ΔD‖ 的變化。
 因此本組**以 HPSv2.1 為主要指標**（`--version v2.1`，結果檔 `scores_hpsv2.1.csv`），HPSv2.0 僅供參考。
 
 原始數字：[results/repro_sdxl_hpsall_v2.1.csv](results/repro_sdxl_hpsall_v2.1.csv)、[results/repro_sdxl_hpsall.csv](results/repro_sdxl_hpsall.csv)。
+
+### A：重現論文 Table 2（SD3.5 Medium、HPS Prompts、分層抽樣 500 個 prompt）
+
+設定：20 步 FlowMatch Euler（shift 3）、wCFG 2.5、wHiGS 1.75、η 1、t∈(0.4, 1]、α 0.5、Rc 0.05、1024×1024、bf16、seed = idx。
+**T5 文字編碼器用 4-bit（nf4）量化**（16GB GPU 放不下完整 T5，見「待辦」），論文應該是用完整 T5。RTX 5070 Ti，每張約 10 秒。
+`t = σ`，HiGS 在 20 步中的第 1～15 步啟動（SDXL 約 10 步）。
+
+| | CFG | HiGS | 提升（95% CI） | HiGS 勝率（95% CI） |
+|---|---|---|---|---|
+| 論文（3200 prompt） | 0.274 | 0.289 | +0.015 | 0.82 |
+| **我們，HPSv2.1** | **0.2752** | **0.2911** | **+0.0159** [0.0140, 0.0178] | **0.790** [0.752, 0.822] |
+| 我們，HPSv2.0 | 0.2806 | 0.2880 | +0.0074 [0.0066, 0.0081] | 0.816 [0.780, 0.848] |
+
+各風格（HPSv2.1，CFG → HiGS）：anime 0.2936 → 0.2988、concept-art 0.2789 → 0.2976、paintings 0.2762 → 0.2993、photo 0.2521 → 0.2687。
+
+HPSv2.1 的分數與提升幅度都和論文吻合（差 0.001 以內），論文的勝率 0.82 落在我們的 95% 信賴區間內，再次確認論文用的是 HPSv2.1。
+HiGS 在 SD3.5 上的提升約是 SDXL 的一半，與論文一致；anime 提升最小。
+
+原始數字：[results/repro_sd35_hps500_v2.1.csv](results/repro_sd35_hps500_v2.1.csv)、[results/repro_sd35_hps500.csv](results/repro_sd35_hps500.csv)。

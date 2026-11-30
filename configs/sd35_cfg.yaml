@@ -1,0 +1,5 @@
+# Baseline: plain CFG, SD3.5 Medium, 20 flow-matching Euler steps, w_CFG = 2.5
+base: base_sd35.yaml
+name: sd35_cfg_s{sampling.steps}_cfg{sampling.cfg}
+higs:
+  enabled: false
