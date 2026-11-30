@@ -1,0 +1,2 @@
+run_a,run_b,scores,n,hpsv2_a,hpsv2_b,diff,diff_ci95,win_rate_b,win_ci95,anime_a,anime_b,concept-art_a,concept-art_b,paintings_a,paintings_b,photo_a,photo_b
+repro_hpsall/cfg,repro_hpsall/higs,scores_hpsv2.1.csv,3200,0.2458,0.2724,0.0266,"[0.0260, 0.0272]",0.952,"[0.944, 0.959]",0.2605,0.2832,0.2442,0.2718,0.246,0.2749,0.2327,0.2598

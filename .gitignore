@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- higs-project ----
+# Model weights / caches (too large for git)
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+*.pth
+*.onnx
+hf_cache/
+checkpoints/
+weights/
+
+# Generated images -> Google Drive, not git
+outputs/
+samples/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+
+# results/: keep CSV / JSON only
+results/**/*.npy
+results/**/*.npz
+wandb/
