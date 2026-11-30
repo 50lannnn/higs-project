@@ -154,6 +154,17 @@ B 可以直接拿來分析 ‖ΔD‖ 的變化。
 
 `results/` 只放 CSV（例如 `results/repro_sdxl_hpsall.csv`）。圖片請上傳到雲端硬碟。
 
+**生成的圖片：[Google Drive](https://drive.google.com/drive/folders/1eiYbrKjmfLnlN9ap-8_CEwnbiA5CAyJx?usp=sharing)**
+
+| 檔案 | 內容 |
+|---|---|
+| `repro_sdxl_hpsall.zip`（10.6 GB） | SDXL，全部 3200 個 prompt，`cfg/` 與 `higs/` 各 3200 張 |
+| `repro_sd35_hps500.zip`（1.6 GB） | SD3.5 Medium，分層抽樣 500 個 prompt，`cfg/` 與 `higs/` 各 500 張 |
+
+解壓縮後放到 `outputs/` 下，就能直接用 `eval/`、`scripts/compare.py` 重新評分或比較（例如 B/C 的結果和 baseline 比）。
+每個資料夾都附 `config.yaml`（完整設定與環境）、`metadata.csv`（每張圖的 prompt、風格、seed）和分數 CSV。
+同一個檔名在 `cfg/` 和 `higs/` 中是同一個 prompt、同一個 seed，可以直接左右對照。
+
 注意：不同 GPU 生成的圖會有些微差異，**互相比較的 run 要在同一台機器上跑**（`config.yaml` 的 `env` 有記錄 GPU 和套件版本）。
 
 ### A：重現論文 Table 2（SDXL、HPS Prompts、全部 3200 個 prompt）
