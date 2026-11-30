@@ -15,8 +15,22 @@
 conda create -n higs python=3.11 -y
 conda activate higs
 bash scripts/setup_env.sh        # torch cu128 + requirements + 修補 hpsv2 缺的 BPE 檔
+# 舊一點的 GPU / driver：CUDA=cu124 bash scripts/setup_env.sh
 python -m pytest -q tests        # CPU 單元測試
 ```
+
+## 用 Docker（實驗室伺服器）
+
+```bash
+docker build -t higs:latest .
+# 只用 0 號 GPU；程式碼掛在 /workspace，模型快取掛在 ~/hf_cache（不會每次重新下載）
+docker run --rm -it --gpus '"device=0"' --shm-size=16g \
+  --user $(id -u):$(id -g) -e HOME=/tmp \
+  -v $PWD:/workspace -v $HOME/hf_cache:/hf \
+  higs:latest bash
+```
+
+長時間的實驗改用 `docker run -d ... higs:latest bash scripts/reproduce_hpsv2.sh`，再用 `docker logs -f <名稱>` 看進度。
 
 ## 快速開始
 
@@ -28,14 +42,19 @@ python scripts/generate.py configs/sdxl_higs.yaml
 # 任何參數都能從命令列覆寫
 python scripts/generate.py configs/sdxl_higs.yaml --set sampling.steps=10 sampling.cfg=5 higs.w_higs=2.5 prompts.n=40
 
-# HPSv2 評分與比較
+# HPSv2 評分與比較（勝率與差值都附 paired bootstrap 95% 信賴區間）
 python -m eval.hpsv2_score outputs/sdxl_cfg_s20_cfg2.5 outputs/sdxl_higs_s20_cfg2.5_w1.75
 python scripts/compare.py outputs/sdxl_cfg_s20_cfg2.5 outputs/sdxl_higs_s20_cfg2.5_w1.75 --out results/xxx.csv
 
-# 一鍵重現（500 個 HPS prompt：CFG 與 HiGS 各跑一次，再評分）
-bash scripts/reproduce_hpsv2.sh
-N=40 bash scripts/reproduce_hpsv2.sh    # 快速檢查
+# 一鍵重現（CFG 與 HiGS 各跑一次，再用 HPSv2 v2.0 / v2.1 評分）
+bash scripts/reproduce_hpsv2.sh          # 全部 3200 個 HPS prompt（與論文 Table 2 相同）
+N=500 bash scripts/reproduce_hpsv2.sh    # 分層抽樣 500 個
+N=8 bash scripts/reproduce_hpsv2.sh      # 快速檢查
+# 輸出在 outputs/repro_hps<N>/{cfg,higs}，結果在 results/repro_sdxl_hps<N>.csv
 ```
+
+> **判斷 B/C 的改進是不是真的**：看 `compare.py` 印出的 `diff_ci95`，信賴區間包含 0 就不算有效的提升。
+> 調參數時請用小的 dev set（例如 `--set prompts.n=100 prompts.seed=1`），最終數字才用完整的 prompt 集。
 
 ## 程式架構
 
@@ -44,6 +63,8 @@ higs/
   guidance.py      # 論文 Algorithm 2+3：project、平方根/線性/常數排程、DCT 高通、HistoryBuffer、HiGSGuidance
   dct.py           # 正交 DCT-II（矩陣實作，已與 scipy 比對）
   config.py        # YAML + base 繼承 + --set 覆寫 + {placeholder} 命名
+  registry.py      # higs.type -> 對應的 class（B/C 的版本在 variants/ 註冊）
+  variants/        # B/C 的改進版本，一個檔案一種方法
 pipelines/
   higs_scheduler.py  # enable_higs(pipe, guidance)：包裝 scheduler.step，適用任何 diffusers pipeline
   build.py           # 依 config 載入 SDXL / SD3 / SD3.5
@@ -51,8 +72,8 @@ eval/
   prompts.py       # HPSv2 benchmark prompt（固定 seed、依 4 種風格分層抽樣）
   hpsv2_score.py   # HPSv2 批次評分（模型只載入一次）
 scripts/
-  generate.py      # config -> 圖片 + metadata.csv + config.yaml + higs_stats.csv
-  compare.py       # 兩個 run 的平均分數與逐張勝率
+  generate.py      # config -> 圖片 + metadata.csv + config.yaml（含 GPU/套件版本）+ higs_stats.csv
+  compare.py       # 兩個 run 的平均分數、差值與勝率（附 95% 信賴區間）
   reproduce_hpsv2.sh
 configs/
   base_sdxl.yaml   # 共用預設值
@@ -75,19 +96,38 @@ tests/test_higs.py
 
 ### 給 B / C 的擴充點
 
-```python
-from higs import HiGSGuidance
+**不用改任何共用的腳本**。在 `higs/variants/` 新增一個檔案（可以從 [higs/variants/_template.py](higs/variants/_template.py) 複製），用 `@register` 註冊：
 
-class AdaptiveHiGS(HiGSGuidance):
+```python
+# higs/variants/temporal_adaptive.py
+from higs import HiGSGuidance
+from higs.registry import register
+
+@register("temporal_adaptive")
+class TemporalAdaptiveHiGS(HiGSGuidance):
     def weight_at(self, t, diff, current_pred):
         # B：依 ‖ΔD‖ 隨時間調整，回傳 scalar 或 [B,1,1,1]
         # C：回傳 [B,1,H,W] 的空間權重圖
+        beta = self.extra.get("beta", 1.0)   # config 裡自訂的參數會放進 self.extra
         return super().weight_at(t, diff, current_pred)
 
     def filter_diff(self, diff, t):
         # C：讓 Rc 隨 t 變化
         return super().filter_diff(diff, t)
 ```
+
+再寫一個 config 選擇它：
+
+```yaml
+# configs/sdxl_temporal.yaml
+base: sdxl_higs.yaml
+name: sdxl_temporal_s{sampling.steps}_cfg{sampling.cfg}
+higs:
+  type: temporal_adaptive   # 預設是 baseline（論文原版）
+  beta: 0.5
+```
+
+`higs/variants/` 裡的檔案會自動載入，檔名以 `_` 開頭的除外。每人各自新增自己的檔案，就不會互相衝突。
 
 `scheduler.higs_stats` 和輸出的 `higs_stats.csv` 會記錄每一步的 `t`、`sigma`、`scale`、`diff_norm`，
 B 可以直接拿來分析 ‖ΔD‖ 的變化。
@@ -100,8 +140,32 @@ B 可以直接拿來分析 ‖ΔD‖ 的變化。
 - 投影以每張圖為單位，對 `[C,H,W]` 做正規化；DCT 遮罩為 `sigmoid(λ(R - Rc))`，`R = sqrt(u² + v²)`。
 - 預設參數取自論文 Table 11（SDXL、Table 2）：20 步、wCFG 2.5、wHiGS 1.75、η 1、t∈(0.4, 1]、α 0.5、Rc 0.05。
 
+## 待辦
+
+- [ ] **SD3 / SD3.5 尚未驗證**：`pipelines/build.py` 和 scheduler wrapper（FlowMatch）的程式碼已經寫好，但還沒實際生成過圖片，目前只有 SDXL 經過驗證。
+  - 兩個模型在 Hugging Face 上都需要申請授權：先到模型頁面同意條款，再用自己的 token 執行 `hf auth login`。
+  - SD3.5 Medium 加上 T5 文字編碼器，在 16GB 的 GPU 上很吃緊，可能要設 `model.cpu_offload: true`。
+  - 要確認 flow matching 的 timestep 換算後，HiGS 的 `t_min` / `t_max` 區間還是正確的。
+
 ## 結果
 
-`results/` 只放 CSV（例如 `results/repro_sdxl_hps500.csv`）。圖片請上傳到雲端硬碟。
+`results/` 只放 CSV（例如 `results/repro_sdxl_hpsall.csv`）。圖片請上傳到雲端硬碟。
 
-論文 Table 2，SDXL、HPS Prompts（3200 個 prompt）：CFG HPSv2 0.245 → HiGS 0.275，勝率 0.96。
+注意：不同 GPU 生成的圖會有些微差異，**互相比較的 run 要在同一台機器上跑**（`config.yaml` 的 `env` 有記錄 GPU 和套件版本）。
+
+### A：重現論文 Table 2（SDXL、HPS Prompts、全部 3200 個 prompt）
+
+設定：20 步 Euler、wCFG 2.5、wHiGS 1.75、η 1、t∈(0.4, 1]、α 0.5、Rc 0.05、1024×1024、seed = idx。RTX 5070 Ti，每張 4.9 秒（HiGS 沒有額外開銷）。
+
+| | CFG | HiGS | 提升（95% CI） | HiGS 勝率（95% CI） |
+|---|---|---|---|---|
+| 論文 | 0.245 | 0.275 | +0.030 | 0.96 |
+| **我們，HPSv2.1** | **0.2458** | **0.2724** | **+0.0266** [0.0260, 0.0272] | **0.952** [0.944, 0.959] |
+| 我們，HPSv2.0 | 0.2704 | 0.2800 | +0.0096 [0.0094, 0.0098] | 0.927 [0.918, 0.935] |
+
+各風格（HPSv2.1，CFG → HiGS）：anime 0.2605 → 0.2832、concept-art 0.2442 → 0.2718、paintings 0.2460 → 0.2749、photo 0.2327 → 0.2598。
+
+**發現：論文寫的是「HPSv2」，但數字和 HPSv2.1 吻合**（CFG 差 0.0008、勝率差 0.008），HPSv2.0 的絕對分數與提升幅度都對不上。
+因此本組**以 HPSv2.1 為主要指標**（`--version v2.1`，結果檔 `scores_hpsv2.1.csv`），HPSv2.0 僅供參考。
+
+原始數字：[results/repro_sdxl_hpsall_v2.1.csv](results/repro_sdxl_hpsall_v2.1.csv)、[results/repro_sdxl_hpsall.csv](results/repro_sdxl_hpsall.csv)。

@@ -62,6 +62,47 @@ def test_config_overrides_and_placeholders():
     assert cfg["higs"]["w_higs"] == 2
 
 
+def test_registry_build_and_extra_kwargs():
+    from higs import REGISTRY, build_guidance, register
+
+    assert build_guidance({"enabled": False, "w_higs": 1.0}) is None
+    g = build_guidance({"enabled": True, "w_higs": 2.0, "eta": 0.5})
+    assert type(g) is HiGSGuidance and g.cfg.w_higs == 2.0 and g.cfg.eta == 0.5
+
+    @register("_test_variant")
+    class V(HiGSGuidance):
+        pass
+
+    try:
+        v = build_guidance({"enabled": True, "type": "_test_variant", "w_higs": 1.5, "beta": 0.3})
+        assert isinstance(v, V) and v.cfg.w_higs == 1.5 and v.extra == {"beta": 0.3}
+        with pytest.raises(KeyError):
+            build_guidance({"enabled": True, "type": "does_not_exist"})
+    finally:
+        REGISTRY.pop("_test_variant")
+
+
+def test_env_info_is_yaml_dumpable(tmp_path):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+    from generate import env_info
+
+    from higs.config import dump_config
+
+    dump_config({"env": env_info()}, tmp_path / "c.yaml")  # used to raise RepresenterError
+
+
+def test_paired_bootstrap():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+    from compare import paired_stats
+
+    rng = np.random.default_rng(0)
+    a = rng.normal(0.25, 0.02, 400)
+    st = paired_stats(a, a + 0.01)
+    assert abs(st["diff"] - 0.01) < 1e-9 and st["win"] == 1.0
+    st = paired_stats(a, a)
+    assert st["win"] == 0.5 and st["diff_lo"] <= 0 <= st["diff_hi"]
+
+
 @pytest.mark.parametrize("kind", ["euler", "flow"])
 def test_scheduler_wrapper(kind):
     """w_higs=0 -> identical to plain scheduler; w>0 -> x0 shifted by exactly the HiGS term."""

@@ -3,7 +3,8 @@
     python -m eval.hpsv2_score outputs/sdxl_cfg_s20 [--version v2.0]
 
 Reads ``<dir>/metadata.csv`` (written by scripts/generate.py) and writes
-``<dir>/scores_hpsv2.csv`` with an ``hpsv2`` column. Paper numbers use HPSv2 (v2.0).
+``<dir>/scores_hpsv2.csv`` (v2.0) or ``<dir>/scores_hpsv2.1.csv`` (v2.1), each with an
+``hpsv2`` column. Paper numbers use HPSv2 (v2.0).
 """
 from __future__ import annotations
 
@@ -59,12 +60,16 @@ def score_pairs(images: list, prompts: list[str], version="v2.0", batch_size=16,
     return out
 
 
+def scores_filename(version: str) -> str:
+    return "scores_hpsv2.csv" if version == "v2.0" else f"scores_hps{version}.csv"
+
+
 def score_dir(d: str | Path, version="v2.0", batch_size=16):
     d = Path(d)
     meta = pd.read_csv(d / "metadata.csv")
     paths = [str(d / f) for f in meta["file"]]
     meta["hpsv2"] = score_pairs(paths, meta["prompt"].tolist(), version, batch_size)
-    meta.to_csv(d / "scores_hpsv2.csv", index=False)
+    meta.to_csv(d / scores_filename(version), index=False)
     return meta
 
 
@@ -77,4 +82,4 @@ if __name__ == "__main__":
     for d in a.dirs:
         m = score_dir(d, a.version, a.batch_size)
         by_style = m.groupby("style")["hpsv2"].mean().round(4).to_dict() if "style" in m else {}
-        print(f"{d}: HPSv2={m['hpsv2'].mean():.4f}  n={len(m)}  {by_style}")
+        print(f"{d}: HPS{a.version}={m['hpsv2'].mean():.4f}  n={len(m)}  {by_style}")

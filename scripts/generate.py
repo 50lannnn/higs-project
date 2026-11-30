@@ -28,23 +28,35 @@ import torch  # noqa: E402
 from tqdm import tqdm  # noqa: E402
 
 from eval.prompts import load_prompts  # noqa: E402
-from higs import HiGSConfig, HiGSGuidance  # noqa: E402
+from higs import build_guidance  # noqa: E402
 from higs.config import dump_config, load_config  # noqa: E402
 from pipelines import enable_higs, load_pipeline  # noqa: E402
 
 
-def build_guidance(hcfg: dict):
-    hcfg = dict(hcfg)
-    if not hcfg.pop("enabled", False):
-        return None
-    hcfg.pop("type", None)  # reserved for B/C variants (see higs/variants registry later)
-    return HiGSGuidance(HiGSConfig(**hcfg))
+def env_info() -> dict:
+    import platform
+
+    import diffusers
+    import transformers
+
+    info = {
+        "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu",
+        "torch": torch.__version__,  # TorchVersion (a str subclass) -> yaml can't dump it as-is
+        "cuda": torch.version.cuda,
+        "diffusers": diffusers.__version__,
+        "transformers": transformers.__version__,
+        "python": platform.python_version(),
+        "platform": platform.platform(),
+    }
+    return {k: (None if v is None else str(v)) for k, v in info.items()}
 
 
 def run(cfg: dict, pipe=None):
     out_dir = Path(cfg["output"]["dir"])
     out_dir.mkdir(parents=True, exist_ok=True)
-    dump_config(cfg, out_dir / "config.yaml")
+    # build first so a bad higs.type fails before loading the model
+    guidance = build_guidance(cfg.get("higs", {}))
+    dump_config({**cfg, "env": env_info()}, out_dir / "config.yaml")
 
     rows = load_prompts(cfg["prompts"])
     s = cfg["sampling"]
@@ -56,7 +68,6 @@ def run(cfg: dict, pipe=None):
 
     if pipe is None:
         pipe = load_pipeline(cfg["model"])
-    guidance = build_guidance(cfg.get("higs", {}))
     if guidance is not None:
         enable_higs(pipe, guidance)
 

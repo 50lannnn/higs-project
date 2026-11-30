@@ -1,19 +1,13 @@
 #!/bin/bash
-# One-time environment setup (Linux / WSL). Usage:
+# One-time environment setup without Docker (Linux / WSL). Usage:
 #   conda create -n higs python=3.11 -y && conda activate higs
-#   bash scripts/setup_env.sh
+#   bash scripts/setup_env.sh                 # default: CUDA 12.8 wheels (needed for RTX 50xx)
+#   CUDA=cu124 bash scripts/setup_env.sh      # older GPU / driver (check `nvidia-smi`)
+#   CUDA=cpu   bash scripts/setup_env.sh      # no GPU (tests only)
+# With Docker, use the Dockerfile instead (see README).
 set -e
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+cd "$(dirname "$0")/.."
+CUDA=${CUDA:-cu128}
+pip install torch torchvision --index-url https://download.pytorch.org/whl/${CUDA}
 pip install -r requirements.txt
-
-# hpsv2 1.2.0 on PyPI ships without the CLIP BPE vocab file -> copy it from open_clip.
-python - <<'EOF'
-import os, shutil, hpsv2, open_clip
-dst = os.path.join(os.path.dirname(hpsv2.__file__), "src/open_clip/bpe_simple_vocab_16e6.txt.gz")
-src = os.path.join(os.path.dirname(open_clip.__file__), "bpe_simple_vocab_16e6.txt.gz")
-if not os.path.exists(dst):
-    shutil.copy(src, dst)
-    print("patched hpsv2 BPE vocab ->", dst)
-else:
-    print("hpsv2 BPE vocab OK")
-EOF
+python scripts/patch_hpsv2.py

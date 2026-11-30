@@ -10,7 +10,7 @@ Extension points for B / C (subclass and override):
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, asdict
+from dataclasses import dataclass, asdict, fields, replace
 from typing import Callable, Optional
 
 import torch
@@ -115,10 +115,21 @@ class HiGSConfig:
 
 
 class HiGSGuidance:
-    """Returns the additive HiGS term  w(t) * iDCT(H * DCT(dD(eta)))."""
+    """Returns the additive HiGS term  w(t) * iDCT(H * DCT(dD(eta))).
+
+    Keyword arguments that are HiGSConfig fields override ``cfg``; any other
+    keyword (e.g. a B/C variant's own hyper-parameter) is kept in ``self.extra``.
+    """
 
     def __init__(self, cfg: HiGSConfig | None = None, **kwargs):
-        self.cfg = cfg if cfg is not None else HiGSConfig(**kwargs)
+        names = {f.name for f in fields(HiGSConfig)}
+        known = {k: v for k, v in kwargs.items() if k in names}
+        self.extra = {k: v for k, v in kwargs.items() if k not in names}
+        if cfg is None:
+            cfg = HiGSConfig(**known)
+        elif known:
+            cfg = replace(cfg, **known)
+        self.cfg = cfg
         self.history = HistoryBuffer(self.cfg.ema_alpha, self.cfg.init_with_first)
         self.schedule_fn = SCHEDULES[self.cfg.schedule]
         self.last_stats: dict = {}
