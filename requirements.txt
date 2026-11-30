@@ -10,6 +10,7 @@ pandas
 tqdm
 scipy
 pytest
+bitsandbytes        # only for SD3.5 with model.t5=8bit/4bit
 # evaluation (HPSv2; see scripts/setup_env.sh for the BPE-file patch)
 hpsv2==1.2.0
 open_clip_torch

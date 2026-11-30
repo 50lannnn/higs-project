@@ -1,0 +1,17 @@
+# HiGS with the paper's Table 11 hyper-parameters for SD3.5 (used for Table 2):
+#   steps 20, w_CFG 2.5, w_HiGS 1.75, eta 1, t_min 0.4, t_max 1, alpha 0.5, Rc 0.05
+# t = timestep / 1000 = sigma for flow matching (SD3.5 uses shift=3, so more steps
+# fall inside (t_min, t_max] than for SDXL; see higs_stats.csv).
+base: base_sd35.yaml
+name: sd35_higs_s{sampling.steps}_cfg{sampling.cfg}_w{higs.w_higs}
+higs:
+  enabled: true
+  w_higs: 1.75
+  t_min: 0.4
+  t_max: 1.0
+  eta: 1.0
+  ema_alpha: 0.5
+  dct_threshold: 0.05
+  dct_sharpness: 50.0
+  schedule: sqrt
+  init_with_first: false
