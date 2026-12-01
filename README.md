@@ -202,3 +202,18 @@ HPSv2.1 的分數與提升幅度都和論文吻合（差 0.001 以內），論�
 HiGS 在 SD3.5 上的提升約是 SDXL 的一半，與論文一致；anime 提升最小。
 
 原始數字：[results/repro_sd35_hps500_v2.1.csv](results/repro_sd35_hps500_v2.1.csv)、[results/repro_sd35_hps500.csv](results/repro_sd35_hps500.csv)。
+
+### B：隨時間自適應的 HiGS（M1：依 ‖ΔD‖ 正規化強度）
+
+完整說明、消融、失敗嘗試與圖：**[docs/b/PART_B.md](docs/b/PART_B.md)**。程式 `higs/variants/temporal_adaptive.py`，最終設定 `configs/sdxl_temporal_m1.yaml`。
+
+SDXL、20 步、wCFG 2.5、分層抽樣 500 個 prompt（`prompts.n=500 prompts.seed=0`）、HPSv2.1、RTX 3080 10GB（`cpu_offload`）。參數只在 dev set（`prompts.n=100 prompts.seed=1`）上調。
+
+| | HPSv2.1 | 比 CFG | 比論文 HiGS（95% CI） | 勝率（95% CI） |
+|---|---|---|---|---|
+| CFG | 0.2459 | — | | |
+| HiGS（論文，w = 1.75） | 0.2713 | +0.0253 [0.0239, 0.0268] | — | |
+| HiGS，w = 2.75 | 0.2751 | +0.0292 | +0.0039 [0.0027, 0.0050] | 0.602 [0.558, 0.644] |
+| **HiGS + M1，w = 2.75** | **0.2766** | **+0.0306** [0.0289, 0.0325] | **+0.0053** [0.0043, 0.0063] | **0.692** [0.650, 0.732] |
+
+相同 w 下 M1 − 只調 w：w = 2.75 為 +0.0015 [0.0010, 0.0019]，w = 3.25 為 +0.0031 [0.0025, 0.0037]。原始數字：[results/b_test500.csv](results/b_test500.csv)。

@@ -1,0 +1,13 @@
+# Part B final method: HiGS + M1 (norm-adaptive per-image strength), chosen on dev100.
+#   w_i(t) = w * sqrt-schedule(t) * clip((ref_k / ||dD_i||)^beta, 0.5, 2)
+# ref_k = median ||dD|| of paper HiGS at step k on the dev set (20 steps). For another
+# step count, re-calibrate: run sdxl_temporal.yaml with higs.trace on the dev set, then
+# python analysis/b_trace.py <dir>  ->  <dir>/trace_refs.json  (see experiments/b/run_all.sh).
+base: sdxl_temporal.yaml
+name: sdxl_m1_s{sampling.steps}_cfg{sampling.cfg}_w{higs.w_higs}
+higs:
+  w_higs: 2.75
+  norm_beta: 0.5
+  norm_ref: results/b_refs_sdxl_s20_dev100.json
+  factor_min: 0.5
+  factor_max: 2.0
