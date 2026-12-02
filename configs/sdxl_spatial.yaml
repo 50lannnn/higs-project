@@ -1,0 +1,16 @@
+# Part C: spatially adaptive HiGS weights m(x, t) on top of A's SDXL HiGS config
+# (same model / steps / CFG / HiGS hyper-parameters; only the mask is new).
+#   python scripts/generate.py configs/sdxl_spatial.yaml --set higs.mask_type=delta_boost
+# mask_type=uniform reproduces configs/sdxl_higs.yaml exactly (tests/test_spatial.py).
+base: sdxl_higs.yaml
+name: sdxl_spatial_{higs.mask_type}_s{sampling.steps}_cfg{sampling.cfg}_w{higs.w_higs}
+higs:
+  type: spatial
+  mask_type: uniform      # uniform | delta_boost | delta_suppress | consistency | xattn
+  blur_sigma: 3.0         # Gaussian blur, latent pixels (1 latent px = 8 image px)
+  m_min: 0.25             # clamp range after normalising mean(m) = 1
+  m_max: 3.0
+  consistency_k: 3        # consistency: keep the last K dD -> K-1 neighbouring pairs
+  suppress_eps: 0.1       # delta_suppress: eps = 0.1 * mean|dD|
+  normalize: mean         # mean: mean(m)=1 (default) | energy: ||m*dD|| = ||dD||
+  renorm_iters: 5
