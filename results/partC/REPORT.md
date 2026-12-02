@@ -286,6 +286,7 @@ python scripts/partC_run.py --methods cfg uniform delta_boost delta_suppress con
        delta_boost@energy delta_suppress@energy # 主實驗（約 80 分鐘）
 conda activate higs-ir && python scripts/partC_imagereward.py outputs/partC/*/*   # ImageReward（另一個環境，見檔頭）
 conda activate higs && python scripts/partC_eval.py                               # HPSv2.1 + OCR + bootstrap
+python scripts/partC_stats.py                   # 兩兩比較 + 多重比較校正
 python scripts/partC_figures.py                 # 比較圖
 ```
 
