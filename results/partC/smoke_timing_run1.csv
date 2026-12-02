@@ -1,0 +1,8 @@
+method,p0,p1,p2,p3,note
+baseline,5.75,5.70,5.72,5.72,first smoke run (before xattn fix); GPU not shared
+cfg,6.00,5.65,5.67,5.68,p0 includes warm-up
+consistency,5.82,5.79,5.79,5.80,
+delta_boost,5.79,5.78,5.78,5.78,
+delta_suppress,5.78,8.85,7.41,5.82,p1/p2 slowed by another GPU process (same code path as delta_boost)
+uniform,5.75,5.75,5.76,5.76,
+xattn,6.78,6.09,6.07,6.09,old noun aggregation; attention-prob side computation costs ~0.3 s/img

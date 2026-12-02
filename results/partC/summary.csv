@@ -1,0 +1,97 @@
+set,metric,method,n,mean,diff_vs_uniform,diff_ci95,win_vs_uniform,win_ci95,significant
+general,hpsv21,cfg,50,0.2365,-0.0278,"[-0.0324, -0.0235]",0.04,"[0.000, 0.100]",True
+general,hpsv21,uniform,50,0.2643,,,,,
+general,hpsv21,delta_boost,50,0.2606,-0.0038,"[-0.0068, -0.0008]",0.4,"[0.260, 0.540]",True
+general,hpsv21,delta_suppress,50,0.2612,-0.0031,"[-0.0051, -0.0010]",0.4,"[0.260, 0.540]",True
+general,hpsv21,consistency,50,0.2637,-0.0006,"[-0.0013, 0.0000]",0.4,"[0.280, 0.540]",False
+general,hpsv21,xattn,50,0.2638,-0.0005,"[-0.0030, 0.0022]",0.5,"[0.360, 0.640]",False
+general,hpsv21,delta_boost@energy,50,0.2572,-0.0071,"[-0.0102, -0.0043]",0.24,"[0.120, 0.360]",True
+general,hpsv21,delta_suppress@energy,50,0.2661,0.0018,"[-0.0002, 0.0038]",0.58,"[0.440, 0.700]",False
+general,imagereward,cfg,50,0.281,-0.2038,"[-0.3477, -0.0682]",0.3,"[0.180, 0.440]",True
+general,imagereward,uniform,50,0.4848,,,,,
+general,imagereward,delta_boost,50,0.4501,-0.0347,"[-0.1187, 0.0516]",0.48,"[0.340, 0.620]",False
+general,imagereward,delta_suppress,50,0.4224,-0.0624,"[-0.1423, 0.0056]",0.36,"[0.220, 0.480]",False
+general,imagereward,consistency,50,0.4801,-0.0047,"[-0.0257, 0.0151]",0.48,"[0.340, 0.620]",False
+general,imagereward,xattn,50,0.4645,-0.0203,"[-0.0900, 0.0472]",0.46,"[0.320, 0.600]",False
+general,imagereward,delta_boost@energy,50,0.4834,-0.0014,"[-0.1078, 0.1026]",0.56,"[0.420, 0.700]",False
+general,imagereward,delta_suppress@energy,50,0.4789,-0.0059,"[-0.0639, 0.0518]",0.44,"[0.300, 0.580]",False
+hands,hpsv21,cfg,20,0.2185,-0.0179,"[-0.0225, -0.0133]",0.05,"[0.000, 0.150]",True
+hands,hpsv21,uniform,20,0.2364,,,,,
+hands,hpsv21,delta_boost,20,0.2345,-0.0019,"[-0.0089, 0.0060]",0.4,"[0.200, 0.600]",False
+hands,hpsv21,delta_suppress,20,0.2328,-0.0036,"[-0.0061, -0.0012]",0.15,"[0.000, 0.300]",True
+hands,hpsv21,consistency,20,0.2363,-0.0001,"[-0.0016, 0.0011]",0.45,"[0.250, 0.650]",False
+hands,hpsv21,xattn,20,0.2346,-0.0018,"[-0.0045, 0.0007]",0.45,"[0.250, 0.650]",False
+hands,hpsv21,delta_boost@energy,20,0.2338,-0.0026,"[-0.0054, 0.0002]",0.3,"[0.100, 0.500]",False
+hands,hpsv21,delta_suppress@energy,20,0.2357,-0.0007,"[-0.0039, 0.0023]",0.4,"[0.200, 0.600]",False
+hands,imagereward,cfg,20,-0.0705,-0.0165,"[-0.1832, 0.1763]",0.4,"[0.200, 0.600]",False
+hands,imagereward,uniform,20,-0.054,,,,,
+hands,imagereward,delta_boost,20,0.0579,0.1119,"[-0.0878, 0.3701]",0.5,"[0.300, 0.700]",False
+hands,imagereward,delta_suppress,20,-0.0142,0.0398,"[-0.0780, 0.1656]",0.5,"[0.300, 0.700]",False
+hands,imagereward,consistency,20,-0.0206,0.0334,"[-0.0534, 0.1393]",0.45,"[0.250, 0.650]",False
+hands,imagereward,xattn,20,0.0342,0.0882,"[-0.0096, 0.1842]",0.65,"[0.450, 0.850]",False
+hands,imagereward,delta_boost@energy,20,0.0287,0.0827,"[-0.0405, 0.2285]",0.45,"[0.250, 0.651]",False
+hands,imagereward,delta_suppress@energy,20,0.0639,0.1179,"[0.0107, 0.2401]",0.7,"[0.500, 0.900]",True
+text,hpsv21,cfg,20,0.2093,-0.0293,"[-0.0386, -0.0221]",0.0,"[0.000, 0.000]",True
+text,hpsv21,uniform,20,0.2386,,,,,
+text,hpsv21,delta_boost,20,0.2416,0.0029,"[-0.0039, 0.0100]",0.65,"[0.450, 0.850]",False
+text,hpsv21,delta_suppress,20,0.2323,-0.0063,"[-0.0105, -0.0021]",0.2,"[0.050, 0.400]",True
+text,hpsv21,consistency,20,0.2395,0.0008,"[-0.0002, 0.0019]",0.6,"[0.400, 0.800]",False
+text,hpsv21,xattn,20,0.2416,0.003,"[-0.0008, 0.0069]",0.6,"[0.400, 0.800]",False
+text,hpsv21,delta_boost@energy,20,0.2352,-0.0035,"[-0.0061, -0.0008]",0.25,"[0.100, 0.450]",True
+text,hpsv21,delta_suppress@energy,20,0.2389,0.0003,"[-0.0024, 0.0031]",0.45,"[0.250, 0.650]",False
+text,imagereward,cfg,20,0.1218,-0.2607,"[-0.5018, -0.0500]",0.35,"[0.150, 0.550]",True
+text,imagereward,uniform,20,0.3825,,,,,
+text,imagereward,delta_boost,20,0.3222,-0.0604,"[-0.1966, 0.0696]",0.45,"[0.250, 0.650]",False
+text,imagereward,delta_suppress,20,0.3343,-0.0482,"[-0.1622, 0.0621]",0.4,"[0.200, 0.600]",False
+text,imagereward,consistency,20,0.4201,0.0376,"[-0.0003, 0.0909]",0.7,"[0.500, 0.900]",False
+text,imagereward,xattn,20,0.3226,-0.06,"[-0.1691, 0.0329]",0.45,"[0.250, 0.700]",False
+text,imagereward,delta_boost@energy,20,0.3848,0.0023,"[-0.0810, 0.0866]",0.4,"[0.200, 0.600]",False
+text,imagereward,delta_suppress@energy,20,0.3536,-0.0289,"[-0.1171, 0.0538]",0.5,"[0.299, 0.700]",False
+text,ocr_exact,cfg,20,0.15,-0.1,"[-0.3000, 0.1000]",0.45,"[0.350, 0.550]",False
+text,ocr_exact,uniform,20,0.25,,,,,
+text,ocr_exact,delta_boost,20,0.15,-0.1,"[-0.3000, 0.1000]",0.45,"[0.350, 0.550]",False
+text,ocr_exact,delta_suppress,20,0.05,-0.2,"[-0.3512, -0.0500]",0.4,"[0.324, 0.475]",True
+text,ocr_exact,consistency,20,0.25,0.0,"[0.0000, 0.0000]",0.5,"[0.500, 0.500]",False
+text,ocr_exact,xattn,20,0.25,0.0,"[-0.2000, 0.2000]",0.5,"[0.400, 0.600]",False
+text,ocr_exact,delta_boost@energy,20,0.3,0.05,"[0.0000, 0.1500]",0.525,"[0.500, 0.575]",False
+text,ocr_exact,delta_suppress@energy,20,0.25,0.0,"[-0.2000, 0.2000]",0.5,"[0.400, 0.600]",False
+text,ocr_sim,cfg,20,0.4746,-0.13,"[-0.2780, 0.0192]",0.35,"[0.200, 0.525]",False
+text,ocr_sim,uniform,20,0.6047,,,,,
+text,ocr_sim,delta_boost,20,0.6006,-0.0041,"[-0.1150, 0.0956]",0.525,"[0.350, 0.700]",False
+text,ocr_sim,delta_suppress,20,0.4884,-0.1163,"[-0.1921, -0.0575]",0.225,"[0.125, 0.325]",True
+text,ocr_sim,consistency,20,0.5902,-0.0144,"[-0.0580, 0.0256]",0.475,"[0.350, 0.600]",False
+text,ocr_sim,xattn,20,0.5869,-0.0177,"[-0.1030, 0.0693]",0.45,"[0.325, 0.575]",False
+text,ocr_sim,delta_boost@energy,20,0.6351,0.0304,"[-0.0089, 0.0795]",0.55,"[0.425, 0.675]",False
+text,ocr_sim,delta_suppress@energy,20,0.5605,-0.0442,"[-0.1379, 0.0405]",0.475,"[0.325, 0.625]",False
+all,hpsv21,cfg,90,0.2264,-0.026,"[-0.0293, -0.0226]",0.033,"[0.000, 0.078]",True
+all,hpsv21,uniform,90,0.2524,,,,,
+all,hpsv21,delta_boost,90,0.2506,-0.0019,"[-0.0046, 0.0009]",0.456,"[0.356, 0.556]",False
+all,hpsv21,delta_suppress,90,0.2485,-0.0039,"[-0.0054, -0.0023]",0.3,"[0.211, 0.400]",True
+all,hpsv21,consistency,90,0.2522,-0.0002,"[-0.0007, 0.0004]",0.456,"[0.356, 0.567]",False
+all,hpsv21,xattn,90,0.2524,-0.0,"[-0.0018, 0.0018]",0.511,"[0.411, 0.611]",False
+all,hpsv21,delta_boost@energy,90,0.2471,-0.0053,"[-0.0073, -0.0035]",0.256,"[0.167, 0.344]",True
+all,hpsv21,delta_suppress@energy,90,0.2533,0.0009,"[-0.0006, 0.0023]",0.511,"[0.411, 0.611]",False
+all,imagereward,cfg,90,0.1675,-0.1748,"[-0.2798, -0.0753]",0.333,"[0.244, 0.433]",True
+all,imagereward,uniform,90,0.3423,,,,,
+all,imagereward,delta_boost,90,0.3345,-0.0078,"[-0.0841, 0.0738]",0.478,"[0.378, 0.578]",False
+all,imagereward,delta_suppress,90,0.3058,-0.0366,"[-0.0938, 0.0205]",0.4,"[0.300, 0.500]",False
+all,imagereward,consistency,90,0.3555,0.0131,"[-0.0123, 0.0408]",0.522,"[0.422, 0.622]",False
+all,imagereward,xattn,90,0.3373,-0.005,"[-0.0569, 0.0432]",0.5,"[0.400, 0.600]",False
+all,imagereward,delta_boost@energy,90,0.3605,0.0181,"[-0.0495, 0.0843]",0.5,"[0.389, 0.600]",False
+all,imagereward,delta_suppress@energy,90,0.3588,0.0165,"[-0.0285, 0.0622]",0.511,"[0.411, 0.611]",False
+all,ocr_exact,cfg,20,0.15,-0.1,"[-0.3000, 0.1000]",0.45,"[0.350, 0.550]",False
+all,ocr_exact,uniform,20,0.25,,,,,
+all,ocr_exact,delta_boost,20,0.15,-0.1,"[-0.3000, 0.1000]",0.45,"[0.350, 0.550]",False
+all,ocr_exact,delta_suppress,20,0.05,-0.2,"[-0.3512, -0.0500]",0.4,"[0.324, 0.475]",True
+all,ocr_exact,consistency,20,0.25,0.0,"[0.0000, 0.0000]",0.5,"[0.500, 0.500]",False
+all,ocr_exact,xattn,20,0.25,0.0,"[-0.2000, 0.2000]",0.5,"[0.400, 0.600]",False
+all,ocr_exact,delta_boost@energy,20,0.3,0.05,"[0.0000, 0.1500]",0.525,"[0.500, 0.575]",False
+all,ocr_exact,delta_suppress@energy,20,0.25,0.0,"[-0.2000, 0.2000]",0.5,"[0.400, 0.600]",False
+all,ocr_sim,cfg,20,0.4746,-0.13,"[-0.2780, 0.0192]",0.35,"[0.200, 0.525]",False
+all,ocr_sim,uniform,20,0.6047,,,,,
+all,ocr_sim,delta_boost,20,0.6006,-0.0041,"[-0.1150, 0.0956]",0.525,"[0.350, 0.700]",False
+all,ocr_sim,delta_suppress,20,0.4884,-0.1163,"[-0.1921, -0.0575]",0.225,"[0.125, 0.325]",True
+all,ocr_sim,consistency,20,0.5902,-0.0144,"[-0.0580, 0.0256]",0.475,"[0.350, 0.600]",False
+all,ocr_sim,xattn,20,0.5869,-0.0177,"[-0.1030, 0.0693]",0.45,"[0.325, 0.575]",False
+all,ocr_sim,delta_boost@energy,20,0.6351,0.0304,"[-0.0089, 0.0795]",0.55,"[0.425, 0.675]",False
+all,ocr_sim,delta_suppress@energy,20,0.5605,-0.0442,"[-0.1379, 0.0405]",0.475,"[0.325, 0.625]",False

@@ -33,7 +33,7 @@ from pipelines import disable_higs, enable_higs, load_pipeline  # noqa: E402
 
 OUT = ROOT / "outputs/partC"
 FIG = OUT / "figures"
-MASKS = ["delta_boost", "delta_suppress", "consistency", "xattn"]
+MASKS = ["delta_boost", "delta_suppress", "consistency", "xattn", "delta_boost@energy", "delta_suppress@energy"]
 NAMES = {"cfg": "CFG", "uniform": "HiGS uniform", "delta_boost": "delta_boost", "delta_suppress": "delta_suppress",
          "consistency": "consistency", "xattn": "xattn"}
 

@@ -1,0 +1,721 @@
+set,method,idx,seed,prompt,style,target,hpsv21,imagereward,ocr_exact,ocr_sim,ocr_text
+general,cfg,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.2792178690433502,1.2933387756347656,,,
+general,cfg,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.3251635432243347,1.9498838186264038,,,
+general,cfg,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.26313531398773193,1.3309955596923828,,,
+general,cfg,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.22186622023582458,-0.04599209129810333,,,
+general,cfg,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.321105420589447,1.90701162815094,,,
+general,cfg,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.2252863049507141,-0.5535880327224731,,,
+general,cfg,6,6,A unicorn with a car on its head.,anime,,0.2931138873100281,1.6836873292922974,,,
+general,cfg,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.29712915420532227,0.38603460788726807,,,
+general,cfg,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.27561914920806885,0.629157304763794,,,
+general,cfg,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.21707212924957275,-0.615597128868103,,,
+general,cfg,10,10,Ducks performing kung fu.,anime,,0.22565023601055145,-0.6206492185592651,,,
+general,cfg,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.2632232904434204,1.2309644222259521,,,
+general,cfg,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.24114787578582764,0.4242631196975708,,,
+general,cfg,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.23320215940475464,1.171137809753418,,,
+general,cfg,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.22071991860866547,0.750084400177002,,,
+general,cfg,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.19428569078445435,-0.883876383304596,,,
+general,cfg,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.21466690301895142,-0.15842196345329285,,,
+general,cfg,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.19389647245407104,-0.8731199502944946,,,
+general,cfg,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.19978883862495422,-0.12334074825048447,,,
+general,cfg,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.22655519843101501,-0.832561731338501,,,
+general,cfg,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.20868328213691711,0.5623142719268799,,,
+general,cfg,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.29702937602996826,-1.0593562126159668,,,
+general,cfg,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.2867555618286133,1.4978916645050049,,,
+general,cfg,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.22018489241600037,0.12409212440252304,,,
+general,cfg,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.22314143180847168,-0.02675248123705387,,,
+general,cfg,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.2643316686153412,0.5378512144088745,,,
+general,cfg,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.1960226595401764,-0.08616599440574646,,,
+general,cfg,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.32485002279281616,0.943396270275116,,,
+general,cfg,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.23413747549057007,-0.2807319164276123,,,
+general,cfg,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.24491699039936066,0.14716896414756775,,,
+general,cfg,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.17712010443210602,-0.5839686989784241,,,
+general,cfg,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.274355947971344,1.3046791553497314,,,
+general,cfg,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.20255868136882782,1.1910085678100586,,,
+general,cfg,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.31424951553344727,1.694757342338562,,,
+general,cfg,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.21593642234802246,0.8556139469146729,,,
+general,cfg,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.28376415371894836,0.4348461329936981,,,
+general,cfg,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.26776230335235596,1.2379238605499268,,,
+general,cfg,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.20860105752944946,1.0474584102630615,,,
+general,cfg,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.21065816283226013,-1.7324013710021973,,,
+general,cfg,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.20482942461967468,1.3439708948135376,,,
+general,cfg,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.2246253788471222,-1.2224669456481934,,,
+general,cfg,41,41,A view of a kitchen with a burner top stove.,photo,,0.12872351706027985,-1.3181484937667847,,,
+general,cfg,42,42,two cars parked side by side on a show room floor,photo,,0.2277744561433792,-0.5563387870788574,,,
+general,cfg,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.2147156447172165,0.3497622013092041,,,
+general,cfg,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.22076690196990967,0.5206242799758911,,,
+general,cfg,45,45,A man looks into the mirror as he styles his hair.,photo,,0.1497744619846344,-2.0579850673675537,,,
+general,cfg,46,46,a couple of motorcycles are off the side of the street,photo,,0.20489764213562012,0.2997759282588959,,,
+general,cfg,47,47,A toilet that has been covered in filth.,photo,,0.25685372948646545,0.40953776240348816,,,
+general,cfg,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.2170054316520691,-0.10438370704650879,,,
+general,cfg,49,49,a jet engine on the wing of a plane,photo,,0.18716436624526978,0.5278360843658447,,,
+general,consistency,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.30201467871665955,0.3983616232872009,,,
+general,consistency,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.34508568048477173,1.9489927291870117,,,
+general,consistency,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.28942492604255676,1.568208932876587,,,
+general,consistency,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.2935914397239685,1.0479648113250732,,,
+general,consistency,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.3382927477359772,1.893599510192871,,,
+general,consistency,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.2843407690525055,-0.7719749808311462,,,
+general,consistency,6,6,A unicorn with a car on its head.,anime,,0.30898788571357727,1.7514580488204956,,,
+general,consistency,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.31870579719543457,0.2758715748786926,,,
+general,consistency,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.2814435362815857,0.7784762382507324,,,
+general,consistency,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.2372385561466217,-0.5408675670623779,,,
+general,consistency,10,10,Ducks performing kung fu.,anime,,0.26087749004364014,-0.5540475249290466,,,
+general,consistency,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.2900538444519043,1.4879993200302124,,,
+general,consistency,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.3152276873588562,1.4459452629089355,,,
+general,consistency,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.26681628823280334,1.5350385904312134,,,
+general,consistency,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.2697843313217163,1.0495514869689941,,,
+general,consistency,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.22079049050807953,-0.6732220649719238,,,
+general,consistency,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.2626017928123474,-0.05599251016974449,,,
+general,consistency,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.22727620601654053,-0.2996666729450226,,,
+general,consistency,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.21896539628505707,-0.2551373541355133,,,
+general,consistency,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.2409752607345581,-0.395249605178833,,,
+general,consistency,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.213090717792511,0.2600066363811493,,,
+general,consistency,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.3164135217666626,0.285860538482666,,,
+general,consistency,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.299225389957428,1.1224174499511719,,,
+general,consistency,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.24226929247379303,0.44759371876716614,,,
+general,consistency,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.2459174394607544,0.38297611474990845,,,
+general,consistency,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.29422834515571594,0.22756481170654297,,,
+general,consistency,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.23428262770175934,-0.09660036116838455,,,
+general,consistency,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.32609957456588745,1.5503395795822144,,,
+general,consistency,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.25261420011520386,-0.2936307191848755,,,
+general,consistency,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.270429790019989,0.3250180184841156,,,
+general,consistency,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.22860372066497803,-0.3202122747898102,,,
+general,consistency,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.26917141675949097,1.361540675163269,,,
+general,consistency,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.21658490598201752,1.209405541419983,,,
+general,consistency,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.3458802103996277,1.8089003562927246,,,
+general,consistency,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.26225435733795166,1.3938345909118652,,,
+general,consistency,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.3028198480606079,0.6283186674118042,,,
+general,consistency,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.29715603590011597,1.7199879884719849,,,
+general,consistency,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.24302121996879578,0.9328568577766418,,,
+general,consistency,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.24637749791145325,-1.6663912534713745,,,
+general,consistency,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.2423810213804245,0.32246503233909607,,,
+general,consistency,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.23346774280071259,-1.4231444597244263,,,
+general,consistency,41,41,A view of a kitchen with a burner top stove.,photo,,0.17546379566192627,-0.08314639329910278,,,
+general,consistency,42,42,two cars parked side by side on a show room floor,photo,,0.2533165514469147,-0.6361870765686035,,,
+general,consistency,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.25145432353019714,1.212676763534546,,,
+general,consistency,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.2400253713130951,0.8543007373809814,,,
+general,consistency,45,45,A man looks into the mirror as he styles his hair.,photo,,0.1629335582256317,-0.2678312361240387,,,
+general,consistency,46,46,a couple of motorcycles are off the side of the street,photo,,0.24872776865959167,0.5032182335853577,,,
+general,consistency,47,47,A toilet that has been covered in filth.,photo,,0.2701653838157654,0.907559335231781,,,
+general,consistency,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.2248287796974182,-0.813931405544281,,,
+general,consistency,49,49,a jet engine on the wing of a plane,photo,,0.20386242866516113,0.5119706988334656,,,
+general,delta_boost,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.2967403531074524,0.427406370639801,,,
+general,delta_boost,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.3432704210281372,1.9578131437301636,,,
+general,delta_boost,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.27925196290016174,1.4890635013580322,,,
+general,delta_boost,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.30477195978164673,0.6148715615272522,,,
+general,delta_boost,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.3274773955345154,1.895042896270752,,,
+general,delta_boost,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.2655092179775238,-0.19143958389759064,,,
+general,delta_boost,6,6,A unicorn with a car on its head.,anime,,0.3155610263347626,1.6265449523925781,,,
+general,delta_boost,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.31397274136543274,0.37539586424827576,,,
+general,delta_boost,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.2771288752555847,0.6357455849647522,,,
+general,delta_boost,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.2369791567325592,-0.5205972194671631,,,
+general,delta_boost,10,10,Ducks performing kung fu.,anime,,0.24378016591072083,-0.9945500493049622,,,
+general,delta_boost,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.27636581659317017,1.3053503036499023,,,
+general,delta_boost,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.3153326213359833,1.3334044218063354,,,
+general,delta_boost,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.26789796352386475,1.6477129459381104,,,
+general,delta_boost,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.2667449712753296,1.3001298904418945,,,
+general,delta_boost,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.22152304649353027,-0.670355498790741,,,
+general,delta_boost,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.22035592794418335,0.07591085135936737,,,
+general,delta_boost,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.22835414111614227,0.012394760735332966,,,
+general,delta_boost,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.22103199362754822,-0.0503821074962616,,,
+general,delta_boost,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.24455252289772034,-0.5189520716667175,,,
+general,delta_boost,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.2186862826347351,-0.2610785961151123,,,
+general,delta_boost,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.3213925063610077,0.19882792234420776,,,
+general,delta_boost,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.30319923162460327,0.6860967874526978,,,
+general,delta_boost,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.2594105005264282,0.5450776815414429,,,
+general,delta_boost,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.2446613311767578,0.1078045517206192,,,
+general,delta_boost,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.29164302349090576,0.34427765011787415,,,
+general,delta_boost,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.2203170657157898,-0.24801601469516754,,,
+general,delta_boost,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.3194827437400818,1.4594643115997314,,,
+general,delta_boost,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.25505977869033813,-0.1688065230846405,,,
+general,delta_boost,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.2645959258079529,0.018493158742785454,,,
+general,delta_boost,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.2300756275653839,0.09494101256132126,,,
+general,delta_boost,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.24491308629512787,0.8395564556121826,,,
+general,delta_boost,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.21685980260372162,1.1087515354156494,,,
+general,delta_boost,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.3558516502380371,1.9155008792877197,,,
+general,delta_boost,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.24791684746742249,1.3460968732833862,,,
+general,delta_boost,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.29740262031555176,0.7946680784225464,,,
+general,delta_boost,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.295232355594635,1.5692205429077148,,,
+general,delta_boost,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.24665534496307373,1.1120622158050537,,,
+general,delta_boost,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.26167842745780945,-1.107775092124939,,,
+general,delta_boost,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.24106921255588531,1.1616556644439697,,,
+general,delta_boost,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.2486065775156021,-1.0893611907958984,,,
+general,delta_boost,41,41,A view of a kitchen with a burner top stove.,photo,,0.1697915941476822,-0.3275545537471771,,,
+general,delta_boost,42,42,two cars parked side by side on a show room floor,photo,,0.26411524415016174,-0.41713836789131165,,,
+general,delta_boost,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.24741017818450928,0.41406992077827454,,,
+general,delta_boost,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.2311091125011444,0.6278026700019836,,,
+general,delta_boost,45,45,A man looks into the mirror as he styles his hair.,photo,,0.16443248093128204,-0.43417978286743164,,,
+general,delta_boost,46,46,a couple of motorcycles are off the side of the street,photo,,0.25255221128463745,0.6484997272491455,,,
+general,delta_boost,47,47,A toilet that has been covered in filth.,photo,,0.25781941413879395,0.6111735701560974,,,
+general,delta_boost,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.2011243999004364,-1.1075811386108398,,,
+general,delta_boost,49,49,a jet engine on the wing of a plane,photo,,0.1881031095981598,0.311030775308609,,,
+general,delta_boost@energy,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.29580748081207275,0.27619650959968567,,,
+general,delta_boost@energy,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.34235048294067383,1.9557058811187744,,,
+general,delta_boost@energy,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.29389798641204834,1.6056369543075562,,,
+general,delta_boost@energy,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.2871069312095642,0.6500523686408997,,,
+general,delta_boost@energy,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.32866042852401733,1.8785009384155273,,,
+general,delta_boost@energy,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.25695231556892395,0.15833544731140137,,,
+general,delta_boost@energy,6,6,A unicorn with a car on its head.,anime,,0.3103245496749878,1.7762433290481567,,,
+general,delta_boost@energy,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.30125802755355835,0.4308758080005646,,,
+general,delta_boost@energy,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.28307467699050903,0.6486097574234009,,,
+general,delta_boost@energy,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.23207521438598633,-0.15694022178649902,,,
+general,delta_boost@energy,10,10,Ducks performing kung fu.,anime,,0.24081450700759888,-1.385475516319275,,,
+general,delta_boost@energy,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.28800147771835327,1.3050764799118042,,,
+general,delta_boost@energy,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.30088216066360474,1.3705099821090698,,,
+general,delta_boost@energy,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.26400092244148254,1.6456000804901123,,,
+general,delta_boost@energy,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.2579568028450012,1.4443094730377197,,,
+general,delta_boost@energy,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.22573122382164001,-0.6786088943481445,,,
+general,delta_boost@energy,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.2177148014307022,0.01326217595487833,,,
+general,delta_boost@energy,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.21894331276416779,-0.35104939341545105,,,
+general,delta_boost@energy,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.22508269548416138,-0.09939900785684586,,,
+general,delta_boost@energy,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.2415870875120163,-0.6673171520233154,,,
+general,delta_boost@energy,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.21989738941192627,0.14410488307476044,,,
+general,delta_boost@energy,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.3113149404525757,-0.5203864574432373,,,
+general,delta_boost@energy,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.3065599799156189,1.6243160963058472,,,
+general,delta_boost@energy,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.24784493446350098,0.10331060737371445,,,
+general,delta_boost@energy,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.23899957537651062,0.3598918318748474,,,
+general,delta_boost@energy,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.2876695990562439,0.4065166413784027,,,
+general,delta_boost@energy,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.22251981496810913,0.14755915105342865,,,
+general,delta_boost@energy,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.32311755418777466,1.4262709617614746,,,
+general,delta_boost@energy,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.2503948509693146,-0.22884494066238403,,,
+general,delta_boost@energy,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.2629184126853943,0.3124881386756897,,,
+general,delta_boost@energy,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.20974379777908325,0.11956348270177841,,,
+general,delta_boost@energy,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.27140477299690247,1.2361466884613037,,,
+general,delta_boost@energy,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.2087569683790207,0.9731962084770203,,,
+general,delta_boost@energy,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.34469160437583923,1.8641083240509033,,,
+general,delta_boost@energy,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.2455461621284485,1.4365735054016113,,,
+general,delta_boost@energy,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.30382004380226135,0.6142081618309021,,,
+general,delta_boost@energy,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.2950277030467987,1.729153037071228,,,
+general,delta_boost@energy,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.23662829399108887,1.0784493684768677,,,
+general,delta_boost@energy,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.21776163578033447,-1.523301124572754,,,
+general,delta_boost@energy,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.2426236867904663,1.1825366020202637,,,
+general,delta_boost@energy,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.25015851855278015,-0.7971048951148987,,,
+general,delta_boost@energy,41,41,A view of a kitchen with a burner top stove.,photo,,0.16415885090827942,-0.398257851600647,,,
+general,delta_boost@energy,42,42,two cars parked side by side on a show room floor,photo,,0.24729667603969574,-0.4263756275177002,,,
+general,delta_boost@energy,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.24302437901496887,0.738411545753479,,,
+general,delta_boost@energy,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.23233562707901,0.9359202980995178,,,
+general,delta_boost@energy,45,45,A man looks into the mirror as he styles his hair.,photo,,0.1582605540752411,-0.05633896216750145,,,
+general,delta_boost@energy,46,46,a couple of motorcycles are off the side of the street,photo,,0.2477210909128189,0.549247145652771,,,
+general,delta_boost@energy,47,47,A toilet that has been covered in filth.,photo,,0.2565622627735138,0.39593374729156494,,,
+general,delta_boost@energy,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.2040034830570221,-1.705243706703186,,,
+general,delta_boost@energy,49,49,a jet engine on the wing of a plane,photo,,0.19687333703041077,0.6298302412033081,,,
+general,delta_suppress,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.29775291681289673,0.013122153468430042,,,
+general,delta_suppress,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.3427353799343109,1.940539836883545,,,
+general,delta_suppress,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.28925949335098267,1.4988919496536255,,,
+general,delta_suppress,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.2933259606361389,0.8797584176063538,,,
+general,delta_suppress,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.3343518376350403,1.865156888961792,,,
+general,delta_suppress,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.2773464620113373,-0.6157934665679932,,,
+general,delta_suppress,6,6,A unicorn with a car on its head.,anime,,0.2991812825202942,1.643921136856079,,,
+general,delta_suppress,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.31495192646980286,0.18953849375247955,,,
+general,delta_suppress,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.2951129078865051,0.8399449586868286,,,
+general,delta_suppress,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.250275582075119,-0.3798215091228485,,,
+general,delta_suppress,10,10,Ducks performing kung fu.,anime,,0.23634378612041473,-0.6218025088310242,,,
+general,delta_suppress,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.29026514291763306,1.207466959953308,,,
+general,delta_suppress,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.31176817417144775,1.4517930746078491,,,
+general,delta_suppress,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.265647292137146,1.5022506713867188,,,
+general,delta_suppress,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.25500500202178955,1.0262857675552368,,,
+general,delta_suppress,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.22487714886665344,-0.6760246753692627,,,
+general,delta_suppress,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.2547440528869629,0.5094306468963623,,,
+general,delta_suppress,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.22029496729373932,-0.4191685914993286,,,
+general,delta_suppress,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.21827802062034607,-0.2830048203468323,,,
+general,delta_suppress,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.24835199117660522,-0.4224545359611511,,,
+general,delta_suppress,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.21589331328868866,0.2668721675872803,,,
+general,delta_suppress,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.3131319582462311,-0.14763644337654114,,,
+general,delta_suppress,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.299757719039917,0.9729815125465393,,,
+general,delta_suppress,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.2456716150045395,0.31874167919158936,,,
+general,delta_suppress,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.23815186321735382,0.36129093170166016,,,
+general,delta_suppress,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.2938816249370575,0.38715675473213196,,,
+general,delta_suppress,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.23515643179416656,0.10484496504068375,,,
+general,delta_suppress,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.32353079319000244,1.5141907930374146,,,
+general,delta_suppress,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.2483808547258377,-0.25963640213012695,,,
+general,delta_suppress,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.2594112753868103,0.31397882103919983,,,
+general,delta_suppress,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.23125752806663513,-0.22525697946548462,,,
+general,delta_suppress,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.26124781370162964,1.1635586023330688,,,
+general,delta_suppress,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.22352275252342224,1.4066920280456543,,,
+general,delta_suppress,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.33770304918289185,1.747881293296814,,,
+general,delta_suppress,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.24833154678344727,0.8149799108505249,,,
+general,delta_suppress,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.2966555953025818,0.7390866875648499,,,
+general,delta_suppress,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.2937595844268799,1.5504642724990845,,,
+general,delta_suppress,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.24814333021640778,1.1023262739181519,,,
+general,delta_suppress,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.24535559117794037,-1.632970929145813,,,
+general,delta_suppress,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.24373111128807068,0.585354745388031,,,
+general,delta_suppress,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.23291465640068054,-1.5395313501358032,,,
+general,delta_suppress,41,41,A view of a kitchen with a burner top stove.,photo,,0.16077128052711487,-0.6754774451255798,,,
+general,delta_suppress,42,42,two cars parked side by side on a show room floor,photo,,0.2593570649623871,-0.362983375787735,,,
+general,delta_suppress,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.24835392832756042,1.3719922304153442,,,
+general,delta_suppress,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.23026132583618164,0.7712641954421997,,,
+general,delta_suppress,45,45,A man looks into the mirror as he styles his hair.,photo,,0.17354579269886017,-1.2449487447738647,,,
+general,delta_suppress,46,46,a couple of motorcycles are off the side of the street,photo,,0.2460518330335617,0.4554080069065094,,,
+general,delta_suppress,47,47,A toilet that has been covered in filth.,photo,,0.2667423486709595,0.8423311710357666,,,
+general,delta_suppress,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.2090124487876892,-1.743996262550354,,,
+general,delta_suppress,49,49,a jet engine on the wing of a plane,photo,,0.21075871586799622,1.01010262966156,,,
+general,delta_suppress@energy,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.3058212995529175,-0.014562535099685192,,,
+general,delta_suppress@energy,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.3452448844909668,1.9453712701797485,,,
+general,delta_suppress@energy,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.28737372159957886,1.531643271446228,,,
+general,delta_suppress@energy,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.2895777225494385,0.8230478167533875,,,
+general,delta_suppress@energy,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.3372785151004791,1.9111591577529907,,,
+general,delta_suppress@energy,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.27633070945739746,-0.6484889984130859,,,
+general,delta_suppress@energy,6,6,A unicorn with a car on its head.,anime,,0.3049815595149994,1.7193297147750854,,,
+general,delta_suppress@energy,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.3155058026313782,0.14363902807235718,,,
+general,delta_suppress@energy,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.2865995168685913,0.6717496514320374,,,
+general,delta_suppress@energy,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.24854722619056702,-0.22982166707515717,,,
+general,delta_suppress@energy,10,10,Ducks performing kung fu.,anime,,0.2465691715478897,-0.37407007813453674,,,
+general,delta_suppress@energy,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.29451385140419006,1.178641676902771,,,
+general,delta_suppress@energy,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.32166850566864014,1.4008991718292236,,,
+general,delta_suppress@energy,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.2748177647590637,1.475469708442688,,,
+general,delta_suppress@energy,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.2689104974269867,1.026750087738037,,,
+general,delta_suppress@energy,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.2230554223060608,-0.6622965931892395,,,
+general,delta_suppress@energy,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.27739953994750977,0.5978477597236633,,,
+general,delta_suppress@energy,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.23089374601840973,-0.3107793927192688,,,
+general,delta_suppress@energy,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.2266850471496582,-0.15298447012901306,,,
+general,delta_suppress@energy,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.2510245442390442,-0.4816001057624817,,,
+general,delta_suppress@energy,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.21320073306560516,0.020792432129383087,,,
+general,delta_suppress@energy,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.31530267000198364,0.1828368753194809,,,
+general,delta_suppress@energy,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.30294305086135864,0.8823177218437195,,,
+general,delta_suppress@energy,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.25027623772621155,0.30909842252731323,,,
+general,delta_suppress@energy,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.24775442481040955,0.33263692259788513,,,
+general,delta_suppress@energy,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.2914784550666809,0.1510797142982483,,,
+general,delta_suppress@energy,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.23841072618961334,-0.008899228647351265,,,
+general,delta_suppress@energy,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.326676607131958,1.582914113998413,,,
+general,delta_suppress@energy,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.25434064865112305,-0.19726093113422394,,,
+general,delta_suppress@energy,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.2672176957130432,0.3096736669540405,,,
+general,delta_suppress@energy,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.24266427755355835,-0.06959959119558334,,,
+general,delta_suppress@energy,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.26164764165878296,1.2199541330337524,,,
+general,delta_suppress@energy,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.2265632003545761,1.2830402851104736,,,
+general,delta_suppress@energy,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.34017783403396606,1.7539912462234497,,,
+general,delta_suppress@energy,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.24946165084838867,0.8085488677024841,,,
+general,delta_suppress@energy,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.30678170919418335,0.7886810302734375,,,
+general,delta_suppress@energy,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.3057270050048828,1.7150994539260864,,,
+general,delta_suppress@energy,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.25208181142807007,1.0784971714019775,,,
+general,delta_suppress@energy,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.25375282764434814,-1.5722594261169434,,,
+general,delta_suppress@energy,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.2503736913204193,0.8166088461875916,,,
+general,delta_suppress@energy,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.23064826428890228,-1.5069206953048706,,,
+general,delta_suppress@energy,41,41,A view of a kitchen with a burner top stove.,photo,,0.16837021708488464,-0.5822862386703491,,,
+general,delta_suppress@energy,42,42,two cars parked side by side on a show room floor,photo,,0.26071828603744507,-0.39514267444610596,,,
+general,delta_suppress@energy,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.26160794496536255,1.418613076210022,,,
+general,delta_suppress@energy,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.2337069809436798,0.822925329208374,,,
+general,delta_suppress@energy,45,45,A man looks into the mirror as he styles his hair.,photo,,0.16229897737503052,-0.38736993074417114,,,
+general,delta_suppress@energy,46,46,a couple of motorcycles are off the side of the street,photo,,0.24179399013519287,0.4226025938987732,,,
+general,delta_suppress@energy,47,47,A toilet that has been covered in filth.,photo,,0.27592217922210693,0.9487236738204956,,,
+general,delta_suppress@energy,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.23408646881580353,-0.8080004453659058,,,
+general,delta_suppress@energy,49,49,a jet engine on the wing of a plane,photo,,0.22463969886302948,1.0715974569320679,,,
+general,uniform,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.30506330728530884,0.2459459751844406,,,
+general,uniform,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.3425653278827667,1.9487788677215576,,,
+general,uniform,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.28902870416641235,1.5509670972824097,,,
+general,uniform,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.2936585247516632,1.0160061120986938,,,
+general,uniform,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.33935895562171936,1.876901388168335,,,
+general,uniform,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.2826976180076599,-0.8603855967521667,,,
+general,uniform,6,6,A unicorn with a car on its head.,anime,,0.3057425320148468,1.7306346893310547,,,
+general,uniform,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.3209914565086365,0.33079296350479126,,,
+general,uniform,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.2813973128795624,0.7140164375305176,,,
+general,uniform,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.23701804876327515,-0.5314026474952698,,,
+general,uniform,10,10,Ducks performing kung fu.,anime,,0.26208430528640747,-0.47211724519729614,,,
+general,uniform,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.29007142782211304,1.5184245109558105,,,
+general,uniform,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.3143671452999115,1.4256715774536133,,,
+general,uniform,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.26729816198349,1.5799293518066406,,,
+general,uniform,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.2742716670036316,1.089153528213501,,,
+general,uniform,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.22208791971206665,-0.6700266003608704,,,
+general,uniform,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.26089733839035034,-0.001287452643737197,,,
+general,uniform,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.22619599103927612,-0.26322120428085327,,,
+general,uniform,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.21723514795303345,-0.26286637783050537,,,
+general,uniform,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.24584397673606873,-0.33111876249313354,,,
+general,uniform,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.21409322321414948,0.18789319694042206,,,
+general,uniform,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.3174532949924469,0.12685424089431763,,,
+general,uniform,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.3061963617801666,1.2124282121658325,,,
+general,uniform,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.2423793524503708,0.4065207839012146,,,
+general,uniform,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.24763110280036926,0.3336441218852997,,,
+general,uniform,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.2972843647003174,0.31034883856773376,,,
+general,uniform,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.23703543841838837,-0.06131936237215996,,,
+general,uniform,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.32338544726371765,1.57596755027771,,,
+general,uniform,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.2534339725971222,-0.3192976713180542,,,
+general,uniform,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.270160973072052,0.34220340847969055,,,
+general,uniform,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.22896099090576172,-0.35743141174316406,,,
+general,uniform,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.2673110365867615,1.3641905784606934,,,
+general,uniform,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.21742340922355652,1.2610995769500732,,,
+general,uniform,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.34597814083099365,1.7993228435516357,,,
+general,uniform,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.2611016631126404,1.3947685956954956,,,
+general,uniform,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.30148980021476746,0.6627277135848999,,,
+general,uniform,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.2935738265514374,1.6080131530761719,,,
+general,uniform,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.24425536394119263,0.9666160345077515,,,
+general,uniform,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.24617674946784973,-1.6267889738082886,,,
+general,uniform,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.24282550811767578,0.2844868302345276,,,
+general,uniform,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.23209303617477417,-1.467317819595337,,,
+general,uniform,41,41,A view of a kitchen with a burner top stove.,photo,,0.1796117126941681,-0.18028923869132996,,,
+general,uniform,42,42,two cars parked side by side on a show room floor,photo,,0.2577524483203888,-0.6472179293632507,,,
+general,uniform,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.25035256147384644,1.1969404220581055,,,
+general,uniform,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.23978841304779053,0.9370989799499512,,,
+general,uniform,45,45,A man looks into the mirror as he styles his hair.,photo,,0.16401152312755585,-0.3038242757320404,,,
+general,uniform,46,46,a couple of motorcycles are off the side of the street,photo,,0.24969056248664856,0.5379366278648376,,,
+general,uniform,47,47,A toilet that has been covered in filth.,photo,,0.2719855308532715,0.9178746342658997,,,
+general,uniform,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.22491267323493958,-0.6159117221832275,,,
+general,uniform,49,49,a jet engine on the wing of a plane,photo,,0.20941410958766937,0.7581940293312073,,,
+general,xattn,0,0,Cat wearing cowboy hat rides on corgi during sunset in the Wild West.,anime,,0.31150516867637634,0.16378208994865417,,,
+general,xattn,1,1,A knitted Capybara wearing sunglasses sips a Mojito at the beach during sunset.,anime,,0.344828337430954,1.9545714855194092,,,
+general,xattn,2,2,"A Miyazaki-style scene featuring an expansive landscape with mountains in the background, wind-swept fields in the foreground, and a steam-powered train moving from left to right on tracks in the middle.",anime,,0.2810656726360321,1.6041655540466309,,,
+general,xattn,3,3,"An ultra-realistic manga illustration of a special forces soldier in a remote village, with cyberpunk, sci-fi, and fantasy elements.",anime,,0.29643869400024414,1.0800737142562866,,,
+general,xattn,4,4,An illustrated man hides under an umbrella to avoid a falling rain of french fries.,anime,,0.3344231843948364,1.9060142040252686,,,
+general,xattn,5,5,Anime portrait of an Asian schoolgirl with her pet sugar glider.,anime,,0.2682698965072632,-0.4015141427516937,,,
+general,xattn,6,6,A unicorn with a car on its head.,anime,,0.3181934952735901,1.6277523040771484,,,
+general,xattn,7,7,The image features a depiction of Kermit the Frog as James Bond in an anime-style scene with dramatic lighting.,anime,,0.30344802141189575,0.260067880153656,,,
+general,xattn,8,8,A girl in a school uniform making a scissor hand gesture.,anime,,0.28204208612442017,0.6268147826194763,,,
+general,xattn,9,9,"The cabbage merchant from Avatar, The Last Airbender meeting Team Rocket in animated style.",anime,,0.2383151352405548,-0.31229567527770996,,,
+general,xattn,10,10,Ducks performing kung fu.,anime,,0.250164657831192,-1.0332306623458862,,,
+general,xattn,11,11,There is an anthropomorphic male wizard in the image wearing 3D cinema glasses.,anime,,0.2942393124103546,1.519450068473816,,,
+general,xattn,12,12,"A grandma dressed as Sailor Moon hiking in the mountains, gazing at the clouds.",anime,,0.3154698610305786,1.421413779258728,,,
+general,xattn,13,13,"A digital painting of a full-bodied fat dragon dog, with highly detailed features and smooth textures, created by multiple artists, displayed on ArtStation as concept art.",concept-art,,0.26144707202911377,1.5282375812530518,,,
+general,xattn,14,14,Snoop Dogg with exaggerated facial features in a realistic 3D rendering.,concept-art,,0.26845186948776245,1.1278036832809448,,,
+general,xattn,15,15,8-bit pixel art depicting data paintings from a global database.,concept-art,,0.22242006659507751,-0.744669497013092,,,
+general,xattn,16,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,concept-art,,0.2672577500343323,0.07117223739624023,,,
+general,xattn,17,17,"The image is titled ""Chaos Theory Black Orange"" and features elements of synth-wave and hyperrealism.",concept-art,,0.2297351211309433,-0.28937748074531555,,,
+general,xattn,18,18,"A male android, half robot and half humanoid, portraying actor Liam Hemsworth, stands motionless as if on display at a museum.",concept-art,,0.21514934301376343,-0.39247897267341614,,,
+general,xattn,19,19,"The image depicts a female scientist holding a small spinning black hole in a laboratory, illustrated in detailed digital art style.",concept-art,,0.24145197868347168,-0.4400674104690552,,,
+general,xattn,20,20,A black marker pen drawing of a man inside a squid.,concept-art,,0.21568083763122559,-0.40940576791763306,,,
+general,xattn,21,21,"A blonde-haired, black-eyed Tracer game character stands tall wearing a yellow bikini.",concept-art,,0.32589012384414673,0.5929025411605835,,,
+general,xattn,22,22,A bozo clown fights dinosaurs on a tree in a cyberpunk world.,concept-art,,0.3027225732803345,1.464543104171753,,,
+general,xattn,23,23,"The image depicts a symmetrical mecha version of the asura from Chinese mythology, with a ghostly appearance and intricate details, created as a digital painting by artists including Artgerm, Greg Rutkowski, and Alphonse Mucha.",concept-art,,0.2448279708623886,0.32623928785324097,,,
+general,xattn,24,24,A portrait of a pirate in a cyberpunk cafe setting.,concept-art,,0.25476324558258057,0.4485832452774048,,,
+general,xattn,25,25,"A digital painting of a fantasy character wearing Mandalorian armor and holding a crossbow, with steampunk and Lovecraftian elements.",concept-art,,0.2949135899543762,0.21902407705783844,,,
+general,xattn,26,26,A hyperrealistic still life portrait of a mind contemplating itself with imaginary thought patterns and nature of mind.,paintings,,0.23368075489997864,0.015744458884000778,,,
+general,xattn,27,27,"A head-on portrait of a Korean woman painted as a D&D wizard, wearing medieval robes, with intricate details and an elegant style resembling Artgerm, Anna Podedworna and Alex Ross.",paintings,,0.3195706009864807,1.580011010169983,,,
+general,xattn,28,28,"An oil painting by Frank Frazetta depicting a humanoid spawn of dragons with scales, big eyes, and a menacing appearance.",paintings,,0.24617919325828552,-0.4008631110191345,,,
+general,xattn,29,29,A tonalist painting of a bipedal pony creature soldier.,paintings,,0.2870827615261078,0.25827765464782715,,,
+general,xattn,30,30,Ivan Bilibin's artwork depicts the two opposing forces that constitute the essence of all life.,paintings,,0.22481480240821838,-0.09293468296527863,,,
+general,xattn,31,31,The Mona Lisa depicted as Marilyn Monroe.,paintings,,0.2555730938911438,0.9808502197265625,,,
+general,xattn,32,32,A 3D rendering of angels and demons fighting at the entrance to a fractal palace in Bouguereau's painting.,paintings,,0.21682171523571014,1.2716418504714966,,,
+general,xattn,33,33,A digital art painting by Greg Rutkowski of a detailed and cinematic portrait of a male elven man in a black cloak with a fantasy vibe.,paintings,,0.3328593373298645,1.7109477519989014,,,
+general,xattn,34,34,A death metal album cover by Eliran Kantor.,paintings,,0.24488499760627747,0.9342755675315857,,,
+general,xattn,35,35,An oil painting of a duck by Vasiliy Rabchenko.,paintings,,0.30349358916282654,0.9595333933830261,,,
+general,xattn,36,36,A train crosses a trestle bridge in the mountains in an optimistic and vibrant illustration.,paintings,,0.3071178197860718,1.627256155014038,,,
+general,xattn,37,37,A landscape featuring a building in the style of Peter Mohrbacher.,paintings,,0.2458057552576065,0.9719796776771545,,,
+general,xattn,38,38,A corner view of a kitchen with white appliances and dark wood cabinets.,photo,,0.2455606460571289,-1.6875516176223755,,,
+general,xattn,39,39,Motorcycles parked on the sidewalk next to a road.,photo,,0.2577422261238098,0.6911593079566956,,,
+general,xattn,40,40,A man driving a motorcycle with a woman holding a cell phone.,photo,,0.23359760642051697,-1.492676854133606,,,
+general,xattn,41,41,A view of a kitchen with a burner top stove.,photo,,0.17496682703495026,-0.2339586466550827,,,
+general,xattn,42,42,two cars parked side by side on a show room floor,photo,,0.26126956939697266,-0.8282126784324646,,,
+general,xattn,43,43,A black motorcycle with a sidecar parked on cobblestone.,photo,,0.23772220313549042,0.6593453884124756,,,
+general,xattn,44,44,View of toilet with a dirty lid and a missing cover to it's tank,photo,,0.23633632063865662,0.7666364908218384,,,
+general,xattn,45,45,A man looks into the mirror as he styles his hair.,photo,,0.1646115779876709,0.12730254232883453,,,
+general,xattn,46,46,a couple of motorcycles are off the side of the street,photo,,0.2794284224510193,0.86649489402771,,,
+general,xattn,47,47,A toilet that has been covered in filth.,photo,,0.2919260263442993,1.0053812265396118,,,
+general,xattn,48,48,A huge commercial airplane goes down the landing strip.,photo,,0.20733150839805603,-0.9195927977561951,,,
+general,xattn,49,49,a jet engine on the wing of a plane,photo,,0.20058199763298035,0.5342174172401428,,,
+hands,cfg,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.23044654726982117,-1.3895494937896729,,,
+hands,cfg,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.2440943717956543,0.4158947467803955,,,
+hands,cfg,2,2,close-up of a pianist's hands playing a grand piano,,,0.22477340698242188,-0.0951787605881691,,,
+hands,cfg,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.2792578339576721,0.8983263373374939,,,
+hands,cfg,4,4,"two business people shaking hands in an office, professional photo",,,0.21526309847831726,0.06030132248997688,,,
+hands,cfg,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.24735042452812195,-0.23115871846675873,,,
+hands,cfg,6,6,"a woman waving hello at the camera, street photography",,,0.17690187692642212,-2.036613941192627,,,
+hands,cfg,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.1472281813621521,-2.2671680450439453,,,
+hands,cfg,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.17043933272361755,0.3144247829914093,,,
+hands,cfg,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.2535650432109833,1.4976983070373535,,,
+hands,cfg,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.25821971893310547,0.10211063176393509,,,
+hands,cfg,11,11,a hand writing with a fountain pen in a leather notebook,,,0.2023206353187561,-0.994977593421936,,,
+hands,cfg,12,12,an old man's wrinkled hands gently holding a small bird,,,0.28113389015197754,1.3700041770935059,,,
+hands,cfg,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.17975810170173645,-0.45123744010925293,,,
+hands,cfg,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.19491982460021973,0.29287686944007874,,,
+hands,cfg,15,15,a person pointing at a city on a paper map spread on a table,,,0.18979381024837494,-0.17806783318519592,,,
+hands,cfg,16,16,top view of two hands typing on a laptop keyboard,,,0.26127001643180847,1.0555654764175415,,,
+hands,cfg,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.2407912313938141,0.8383536338806152,,,
+hands,cfg,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.20473125576972961,-0.3785269260406494,,,
+hands,cfg,19,19,a teacher holding up three fingers in front of a classroom,,,0.16715753078460693,-0.23331797122955322,,,
+hands,consistency,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.25720077753067017,-1.0474658012390137,,,
+hands,consistency,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.27737849950790405,0.3638869524002075,,,
+hands,consistency,2,2,close-up of a pianist's hands playing a grand piano,,,0.23658867180347443,-0.335604727268219,,,
+hands,consistency,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.301597535610199,0.8379430770874023,,,
+hands,consistency,4,4,"two business people shaking hands in an office, professional photo",,,0.24848774075508118,-0.03142593055963516,,,
+hands,consistency,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.27034950256347656,0.006586572155356407,,,
+hands,consistency,6,6,"a woman waving hello at the camera, street photography",,,0.1922641098499298,-1.7508264780044556,,,
+hands,consistency,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.17426253855228424,-2.227158546447754,,,
+hands,consistency,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.1886395812034607,0.31207019090652466,,,
+hands,consistency,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.2586369514465332,1.4157824516296387,,,
+hands,consistency,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.2768407166004181,0.5483561754226685,,,
+hands,consistency,11,11,a hand writing with a fountain pen in a leather notebook,,,0.2075144499540329,-0.783463716506958,,,
+hands,consistency,12,12,an old man's wrinkled hands gently holding a small bird,,,0.30123716592788696,1.3877500295639038,,,
+hands,consistency,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.18004414439201355,-0.7530752420425415,,,
+hands,consistency,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.21276596188545227,1.0385758876800537,,,
+hands,consistency,15,15,a person pointing at a city on a paper map spread on a table,,,0.2013530433177948,0.10153687000274658,,,
+hands,consistency,16,16,top view of two hands typing on a laptop keyboard,,,0.2728196084499359,1.0401980876922607,,,
+hands,consistency,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.24631942808628082,0.7116668224334717,,,
+hands,consistency,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.24654875695705414,0.26436924934387207,,,
+hands,consistency,19,19,a teacher holding up three fingers in front of a classroom,,,0.17466333508491516,-1.5120718479156494,,,
+hands,delta_boost,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.24393604695796967,-0.44707992672920227,,,
+hands,delta_boost,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.271875262260437,0.6191919445991516,,,
+hands,delta_boost,2,2,close-up of a pianist's hands playing a grand piano,,,0.24120482802391052,-0.243686705827713,,,
+hands,delta_boost,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.29939281940460205,0.8422691822052002,,,
+hands,delta_boost,4,4,"two business people shaking hands in an office, professional photo",,,0.2400723099708557,0.29123687744140625,,,
+hands,delta_boost,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.2654031813144684,0.10511742532253265,,,
+hands,delta_boost,6,6,"a woman waving hello at the camera, street photography",,,0.19533121585845947,-1.7291721105575562,,,
+hands,delta_boost,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.22853314876556396,-0.12354768067598343,,,
+hands,delta_boost,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.1805778443813324,0.28566423058509827,,,
+hands,delta_boost,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.21437714993953705,1.1388287544250488,,,
+hands,delta_boost,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.2758505642414093,-0.11584289371967316,,,
+hands,delta_boost,11,11,a hand writing with a fountain pen in a leather notebook,,,0.19722530245780945,-1.4115047454833984,,,
+hands,delta_boost,12,12,an old man's wrinkled hands gently holding a small bird,,,0.3063589334487915,1.42513108253479,,,
+hands,delta_boost,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.17444750666618347,-0.9174134731292725,,,
+hands,delta_boost,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.21825845539569855,1.3716442584991455,,,
+hands,delta_boost,15,15,a person pointing at a city on a paper map spread on a table,,,0.20805928111076355,-0.057074639946222305,,,
+hands,delta_boost,16,16,top view of two hands typing on a laptop keyboard,,,0.27305302023887634,0.9344455003738403,,,
+hands,delta_boost,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.22863878309726715,0.6160672903060913,,,
+hands,delta_boost,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.2551853656768799,0.09205217659473419,,,
+hands,delta_boost,19,19,a teacher holding up three fingers in front of a classroom,,,0.1724928617477417,-1.5179094076156616,,,
+hands,delta_boost@energy,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.2630888521671295,-0.3549107313156128,,,
+hands,delta_boost@energy,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.27145010232925415,0.7448298931121826,,,
+hands,delta_boost@energy,2,2,close-up of a pianist's hands playing a grand piano,,,0.23732776939868927,0.14199495315551758,,,
+hands,delta_boost@energy,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.29425162076950073,0.8622812628746033,,,
+hands,delta_boost@energy,4,4,"two business people shaking hands in an office, professional photo",,,0.2473430633544922,0.28174176812171936,,,
+hands,delta_boost@energy,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.26931673288345337,-0.07886673510074615,,,
+hands,delta_boost@energy,6,6,"a woman waving hello at the camera, street photography",,,0.19494612514972687,-1.4788445234298706,,,
+hands,delta_boost@energy,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.1551235318183899,-2.2213423252105713,,,
+hands,delta_boost@energy,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.1842295527458191,-0.024391114711761475,,,
+hands,delta_boost@energy,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.26309946179389954,1.4643770456314087,,,
+hands,delta_boost@energy,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.2752560079097748,0.0952821671962738,,,
+hands,delta_boost@energy,11,11,a hand writing with a fountain pen in a leather notebook,,,0.2096722424030304,-0.995187520980835,,,
+hands,delta_boost@energy,12,12,an old man's wrinkled hands gently holding a small bird,,,0.29942071437835693,1.3834377527236938,,,
+hands,delta_boost@energy,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.17829404771327972,-0.4520157277584076,,,
+hands,delta_boost@energy,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.21891818940639496,1.3238972425460815,,,
+hands,delta_boost@energy,15,15,a person pointing at a city on a paper map spread on a table,,,0.19544252753257751,-0.07047244161367416,,,
+hands,delta_boost@energy,16,16,top view of two hands typing on a laptop keyboard,,,0.274847149848938,1.0423001050949097,,,
+hands,delta_boost@energy,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.24640166759490967,0.641253650188446,,,
+hands,delta_boost@energy,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.22807230055332184,-0.194814532995224,,,
+hands,delta_boost@energy,19,19,a teacher holding up three fingers in front of a classroom,,,0.16947317123413086,-1.5370439291000366,,,
+hands,delta_suppress,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.2569159269332886,-1.3162702322006226,,,
+hands,delta_suppress,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.27554404735565186,0.7515928745269775,,,
+hands,delta_suppress,2,2,close-up of a pianist's hands playing a grand piano,,,0.23642754554748535,0.02943647839128971,,,
+hands,delta_suppress,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.2933863699436188,0.7067177891731262,,,
+hands,delta_suppress,4,4,"two business people shaking hands in an office, professional photo",,,0.24325372278690338,-0.015564896166324615,,,
+hands,delta_suppress,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.2690587639808655,0.22162707149982452,,,
+hands,delta_suppress,6,6,"a woman waving hello at the camera, street photography",,,0.19107820093631744,-1.780547857284546,,,
+hands,delta_suppress,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.16960419714450836,-2.2771432399749756,,,
+hands,delta_suppress,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.17521393299102783,0.45566272735595703,,,
+hands,delta_suppress,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.2605641186237335,1.4156988859176636,,,
+hands,delta_suppress,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.2735740840435028,0.6491062045097351,,,
+hands,delta_suppress,11,11,a hand writing with a fountain pen in a leather notebook,,,0.1977074295282364,-1.1452652215957642,,,
+hands,delta_suppress,12,12,an old man's wrinkled hands gently holding a small bird,,,0.3006315231323242,1.481006145477295,,,
+hands,delta_suppress,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.17891836166381836,-0.5811434388160706,,,
+hands,delta_suppress,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.21067851781845093,1.0657477378845215,,,
+hands,delta_suppress,15,15,a person pointing at a city on a paper map spread on a table,,,0.20124641060829163,0.08201151341199875,,,
+hands,delta_suppress,16,16,top view of two hands typing on a laptop keyboard,,,0.2715800404548645,0.893911600112915,,,
+hands,delta_suppress,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.24462205171585083,0.8908014297485352,,,
+hands,delta_suppress,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.23123255372047424,-0.06320652365684509,,,
+hands,delta_suppress,19,19,a teacher holding up three fingers in front of a classroom,,,0.17491662502288818,-1.7490812540054321,,,
+hands,delta_suppress@energy,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.2671428918838501,-0.8083648085594177,,,
+hands,delta_suppress@energy,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.2778039574623108,0.6471642851829529,,,
+hands,delta_suppress@energy,2,2,close-up of a pianist's hands playing a grand piano,,,0.24843955039978027,0.12530522048473358,,,
+hands,delta_suppress@energy,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.30231189727783203,0.7210502624511719,,,
+hands,delta_suppress@energy,4,4,"two business people shaking hands in an office, professional photo",,,0.24856410920619965,0.18707327544689178,,,
+hands,delta_suppress@energy,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.28146085143089294,0.4621569812297821,,,
+hands,delta_suppress@energy,6,6,"a woman waving hello at the camera, street photography",,,0.19340600073337555,-1.8102034330368042,,,
+hands,delta_suppress@energy,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.1697196364402771,-2.247236728668213,,,
+hands,delta_suppress@energy,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.1885678619146347,0.5114372372627258,,,
+hands,delta_suppress@energy,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.25222641229629517,0.694553017616272,,,
+hands,delta_suppress@energy,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.27339285612106323,0.5413770079612732,,,
+hands,delta_suppress@energy,11,11,a hand writing with a fountain pen in a leather notebook,,,0.20148950815200806,-1.2382175922393799,,,
+hands,delta_suppress@energy,12,12,an old man's wrinkled hands gently holding a small bird,,,0.30051952600479126,1.504510521888733,,,
+hands,delta_suppress@energy,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.18089953064918518,-0.7537267208099365,,,
+hands,delta_suppress@energy,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.2081574648618698,1.0152050256729126,,,
+hands,delta_suppress@energy,15,15,a person pointing at a city on a paper map spread on a table,,,0.21173611283302307,0.008097050711512566,,,
+hands,delta_suppress@energy,16,16,top view of two hands typing on a laptop keyboard,,,0.2674514353275299,0.9045529365539551,,,
+hands,delta_suppress@energy,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.2446300983428955,0.9152854084968567,,,
+hands,delta_suppress@energy,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.2378295660018921,0.18015442788600922,,,
+hands,delta_suppress@energy,19,19,a teacher holding up three fingers in front of a classroom,,,0.15872301161289215,-0.28313374519348145,,,
+hands,uniform,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.25871288776397705,-1.0285985469818115,,,
+hands,uniform,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.27591538429260254,0.3672530949115753,,,
+hands,uniform,2,2,close-up of a pianist's hands playing a grand piano,,,0.23491407930850983,0.03357851877808571,,,
+hands,uniform,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.30132830142974854,0.8558528423309326,,,
+hands,uniform,4,4,"two business people shaking hands in an office, professional photo",,,0.24632224440574646,-0.09122417867183685,,,
+hands,uniform,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.2714281976222992,0.0848037600517273,,,
+hands,uniform,6,6,"a woman waving hello at the camera, street photography",,,0.1928095668554306,-1.7594404220581055,,,
+hands,uniform,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.1723906695842743,-2.206472158432007,,,
+hands,uniform,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.191165953874588,0.13171838223934174,,,
+hands,uniform,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.252358615398407,0.6089271903038025,,,
+hands,uniform,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.2770267426967621,0.4710536003112793,,,
+hands,uniform,11,11,a hand writing with a fountain pen in a leather notebook,,,0.2103821337223053,-0.9509350657463074,,,
+hands,uniform,12,12,an old man's wrinkled hands gently holding a small bird,,,0.3008112609386444,1.3952947854995728,,,
+hands,uniform,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.18158939480781555,-0.7657058835029602,,,
+hands,uniform,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.21307872235774994,1.0902855396270752,,,
+hands,uniform,15,15,a person pointing at a city on a paper map spread on a table,,,0.20504693686962128,-0.0067939660511910915,,,
+hands,uniform,16,16,top view of two hands typing on a laptop keyboard,,,0.2819700241088867,1.090329885482788,,,
+hands,uniform,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.24642932415008545,0.7142753601074219,,,
+hands,uniform,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.24236100912094116,0.10587544739246368,,,
+hands,uniform,19,19,a teacher holding up three fingers in front of a classroom,,,0.17228621244430542,-1.2201881408691406,,,
+hands,xattn,0,0,a close-up photo of a woman's hands knitting a red scarf,,,0.24437746405601501,-1.5025793313980103,,,
+hands,xattn,1,1,"a man holding a coffee cup with both hands in a cafe, natural light",,,0.2779000997543335,0.6908599138259888,,,
+hands,xattn,2,2,close-up of a pianist's hands playing a grand piano,,,0.2373378872871399,0.11883793771266937,,,
+hands,xattn,3,3,"a child giving a thumbs up and smiling, outdoor portrait",,,0.2967412769794464,0.8220221400260925,,,
+hands,xattn,4,4,"two business people shaking hands in an office, professional photo",,,0.24801293015480042,-0.09225334972143173,,,
+hands,xattn,5,5,a chef's hands chopping vegetables on a wooden cutting board,,,0.27297335863113403,0.1054028645157814,,,
+hands,xattn,6,6,"a woman waving hello at the camera, street photography",,,0.19476264715194702,-1.5326298475265503,,,
+hands,xattn,7,7,"hands holding a smartphone, close-up, shallow depth of field",,,0.1688927710056305,-2.1233420372009277,,,
+hands,xattn,8,8,a guitarist's hand pressing a chord on the fretboard of an acoustic guitar,,,0.18379278481006622,0.7699099183082581,,,
+hands,xattn,9,9,"a young man making a peace sign with his fingers, portrait photo",,,0.2520003616809845,0.8132704496383667,,,
+hands,xattn,10,10,a potter's hands shaping wet clay on a pottery wheel,,,0.28010743856430054,0.2479056417942047,,,
+hands,xattn,11,11,a hand writing with a fountain pen in a leather notebook,,,0.2184634953737259,-0.6052539348602295,,,
+hands,xattn,12,12,an old man's wrinkled hands gently holding a small bird,,,0.28852441906929016,1.6008985042572021,,,
+hands,xattn,13,13,"a baby's tiny hand gripping an adult's finger, close-up",,,0.18103501200675964,-0.5566188097000122,,,
+hands,xattn,14,14,"a woman clapping her hands at a concert, crowd in background",,,0.2191244661808014,1.2641342878341675,,,
+hands,xattn,15,15,a person pointing at a city on a paper map spread on a table,,,0.1963062584400177,0.14965134859085083,,,
+hands,xattn,16,16,top view of two hands typing on a laptop keyboard,,,0.2745818495750427,1.1249126195907593,,,
+hands,xattn,17,17,"a boxer's hands wrapped in white tape, clenched fists",,,0.24779877066612244,0.6494218111038208,,,
+hands,xattn,18,18,"a girl holding a paint palette in one hand and a brush in the other, painting a canvas",,,0.24235551059246063,-0.039602480828762054,,,
+hands,xattn,19,19,a teacher holding up three fingers in front of a classroom,,,0.1668885499238968,-1.2217798233032227,,,
+text,cfg,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.21790578961372375,0.7050430178642273,0.0,0.8,OPLEN
+text,cfg,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.16766375303268433,-0.13987666368484497,0.0,0.25,GHF
+text,cfg,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.23378536105155945,0.6691462397575378,0.0,0.75,SiOP
+text,cfg,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.27545565366744995,0.9608178734779358,0.0,0.0,
+text,cfg,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.25062498450279236,1.4378329515457153,0.0,0.5,BEFIC 4
+text,cfg,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.20780152082443237,0.9481069445610046,0.0,0.0,
+text,cfg,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.1957201063632965,-0.12343644350767136,1.0,1.0,"MFew( | MENU | Mel - | ""ZFh | 7olm | AdLeor & erelg all | Aeenentat | Mnel | DtAig | 722e | Aooey | Lry _+ | Aeaen-fyo | Klk_""4k | JL | aen | 7lhl | Selde | fnfi , | Ppkr J | 0o | Yis | ee | Kie ' | Apen | Ueo"" | Gaco | L | 0le | 4SVlobvzzQU6 We | H nsinte | Z iy | I27 | Rdeviw | 8774 | C~7ra | Fyia | Vo | 32a464d | Qopauer | LRlm | 2Cd | ~4247 | 0bera uecodll | 2Jat | Mfet | Seulkllstea | O | /recc | 0z | 47 | 4 | v | Zonn | LzkA | FpnaoE - | P7 Od | 377 | OAa | 1 | 6o. | ~7c.7 | A | Sn Gntilldeieett | 09 | Atn2 | Juntnta ca | 4i9ercl2L= | Ciihi6160l | Uir_ | AaCi | Gard | Cl {eoT | Ana> | 63414*9 | Ue_ | LkMbAuCze | Jer | ~o | aci ""nart | 27 | 2Tta | #Poeled | Unaared | Ule | 6arocd | otla | Aatt | 7j4 | L | Kii | 5. #8 03 #Xa &u Bidare Gr d 44 & I8 'Abanu | C22nR- | 2 4anesredt A.SPLa Lom5 | 6 | 7764 | 12 | 0EzY [N # faund_fulof{ T1y UVt | 147CicF | Oili | noooIlf | CMi Int | {s Agliuil  | 8m2k = wol_ | Wbbd e+4t  | 0 | ""obosptt UTty | Cf 447rnm | RaoC | 4eioa _ | 'AC1s 45B | Caershgw * 06 | Ida | Uiy) Citordg 64 | 0rdot4 | d | G | OD | Aaa[ | Lnte | Wtt | Sett | Cld | C= L) | KfM | 2"
+text,cfg,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.18947511911392212,0.5716018676757812,0.0,0.25,UL | LegcuLLeILLAFL | Ld | H | 5100to9N2i @nrac 'ubxea | Wroro@gsLerd | Whdmusjon Wkiolls | NV | LR
+text,cfg,8,8,"a book cover with the title ""DREAM""",,DREAM,0.10844041407108307,-0.4437773823738098,0.0,0.0,"~Ub ,fd"
+text,cfg,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.19950053095817566,-0.26420435309410095,0.0,0.5,IST | MA | SRETS
+text,cfg,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.2674241065979004,0.8322970867156982,0.0,0.8,EXIIT
+text,cfg,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.2868107557296753,0.3483024537563324,1.0,1.0,BOSS
+text,cfg,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.2042471468448639,0.680927038192749,0.0,0.6666666666666667,HOTIML | 
+text,cfg,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.18864749372005463,-1.5926368236541748,0.0,0.1428571428571429,ac#on
+text,cfg,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.25793376564979553,0.7787300944328308,0.0,0.4,DriacL
+text,cfg,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.14036774635314941,-0.813434898853302,0.0,0.16666666666666663,G | V' VES
+text,cfg,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.23719699680805206,0.2999575734138489,1.0,1.0,NYC
+text,cfg,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.19558408856391907,0.0539059080183506,0.0,0.19999999999999996,Dle | NW NG
+text,cfg,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.16090068221092224,-2.162792682647705,0.0,0.4,deil
+text,cfg,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.20121979713439941,-0.3101504147052765,0.0,0.6666666666666667,TSD | Sl | Pla'pFol_ | M NEL | DLL CJEQp3WEKSA
+text,consistency,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.25860804319381714,1.19471275806427,0.0,0.8,OPEEN
+text,consistency,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.20460431277751923,0.6258256435394287,0.0,0.25,Si S | (eiE
+text,consistency,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.252785325050354,0.6059386730194092,1.0,1.0,STOP
+text,consistency,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.29753684997558594,1.1205642223358154,0.0,0.6,Hafy
+text,consistency,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.26785579323768616,1.189453125,1.0,1.0,BEA CH
+text,consistency,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.22783759236335754,1.1261404752731323,0.0,0.0,MuC
+text,consistency,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.212688148021698,-0.10229172557592392,1.0,1.0,"MEnu   MMENi | ~MEU | dazobbi | Alabswe tes"" 1 #ts @ m &tten } $ Awu tus | Tam | M Ikwllef IIz dt dq | Te""rer | (r haortavta | Cngttheni | M-V4988 vulk Juguntm  Oiei /e | sieetreekiu + 4s (Mia; {@1 (drp5 | }altM /II | PAc 0kts (1_Mlv muy 671 | a6ta | Ul0 | DauitM | Mca | 'okmtLJ | Kblni- W#g | Mtylork"" | A€Zoa: - ""Cin | torut | {Vrre"" | Mhch | Zuyanbrac | Matltreobnf | Temunub | Kaanl  | Jtklur# #vaya | M mL | aJh | cInteit U'M8 MuN | Cawtfity } | YroIN | Mrli / | Hommallur ewuomttt | Olw) | (@ | Ve ZIdx"" | Snustrs= | MBMMlun | Judwark&} | Cttfz pidm# | ""Nsluret Gsn (AvAF6 | mlulnn4tnh | 94 61 icity | ON Avu | (yb U"" W uteruna | | @tetd tfll* | achwe | ZVOW | Aiuiri Ml~muho A | Pod M @dsWussultc V My jeran ""iuso rP V"" st4E_aml frrwoaaw MAE Ren GsTz' | '4lUk | Jwe""tw Vfuntiitazcok | Ioer | utddusytcrrb Matle | Saw | rayuukeBad"" | verslSNvdlh'86w_ | 5n9-KGILIKcHI %t-KNV"" | Jily | KoLMAt | Hca | G frue[ cerealutioy wnd | Vunk | A Ivourt | Ul 96 | 1z | Jutvut eodewv | 69 Choon duriet | Patwoor | Irrjuhamt teu | necodrionk | ""Jackrvrie | Gldna Wivtu | uoochinu | LEy | d"" | JovIv  | ColaM | Jadtte | 76 | VeehthtvAldaa huxrhy | 'Pzntn #dd, | LL_WI_, | Mrlls Ibaut"" | M wM NAtc | t | wehrornia | LeDg | k# brusv- [fb mte | cropde | FrubIN , | VDV cut | Indv | Hn Stai | ohod-yynar | Ms a4 'Ma"" | 14 douhet fRburz"" | etrn *aVuud WI | Kin | bncIbw QAY | urgrlo !aaiyes | EIun | bovrrvufaMeEt | Mi wa | (re kwLat' dutbeecsrud Wbceeer-la LI | Tmin' | OD | netrutts | Twll | ~ezDMaka | ""& | CWT7enls | Ate | de | Naneatei] | Fat | Va_La | Dee | cidl | Wluduoa 4rai4 _ | Lean | Io | Wpe | Lsda | Ler | 0"" (FcEcit ('vGco | M nTu 'J | Two AVt | #nCiepeck Ut {lgA rred-Monfs | Aas_ | 3Y01 | C""ned TUC_EIL | eabitrgibrcut 6} AIWZ_Bl er (JFVZ=! Ascxd | Tx €axtot%60 | Hirczt1 | Moth | Si  | Vyorterr | 4Pr | '(s1m6 | E6s4J | Wvty"" | ""4n | ""becant | Meoe | Woga | on | t | 444 | Awvwye | MrJL"
+text,consistency,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.217643141746521,0.4380345940589905,0.0,0.25,@ | Hme W' | | HIR | NIZHILALIIHMIIH | RiDI | M9bIen HeBt (0 olian:M1LNmI | Llm Mk | DonvrnwtA VamaaGB | @HDMI | AQAd C | APBAW
+text,consistency,8,8,"a book cover with the title ""DREAM""",,DREAM,0.16341525316238403,0.19879302382469177,0.0,0.19999999999999996,R | DPFE}
+text,consistency,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.236737459897995,-0.6186619400978088,0.0,0.5,WANEIC ST | DE | 60 | LAEle_ | W
+text,consistency,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.2895507514476776,0.770561933517456,0.0,0.8,EXIIT
+text,consistency,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.298218697309494,0.3690390884876251,1.0,1.0,BOSS
+text,consistency,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.23951423168182373,0.2614564895629883,0.0,0.0,[
+text,consistency,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.23400190472602844,-1.1569361686706543,0.0,0.5714285714285714,FRAHIGKIE | 8 | {ete- | F
+text,consistency,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.2744143009185791,1.1126809120178223,0.0,0.8,54EO | DREAC | E
+text,consistency,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.1617581695318222,-0.644811749458313,0.0,0.5,QuDQ | DnA QAMZ | {MDMA | 'os | 455 | Qinael mNM | @U ce@VONtcltnulilc | 2iraat | OITE | Hadkup | IDNE2e | I6 Ie(NO]
+text,consistency,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.24277597665786743,0.5494946241378784,0.0,0.6666666666666667,NC
+text,consistency,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.2907777726650238,1.6386798620224,1.0,1.0,Nan | BRFAD | BREAD
+text,consistency,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.18876871466636658,-0.6236848831176758,0.0,0.19999999999999996,(dedta
+text,consistency,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.2299915850162506,0.3472345769405365,0.0,0.6666666666666667,AG | P6c | PlAToFom | NTAICE DLLC/GRJAVONAL
+text,delta_boost,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.26679205894470215,0.9977163076400757,0.0,0.8,OPEEN
+text,delta_boost,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.21805506944656372,0.027898384258151054,0.0,0.25,(EE
+text,delta_boost,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.2508127689361572,0.4601660370826721,0.0,0.25,""" ( | SpR"
+text,delta_boost,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.29947227239608765,0.8727388978004456,0.0,0.6,Hay
+text,delta_boost,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.24239127337932587,0.6637064218521118,0.0,0.8333333333333334,BEAICH
+text,delta_boost,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.23354779183864594,1.3924338817596436,0.0,0.25,Ho5
+text,delta_boost,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.22562745213508606,-0.0011096491944044828,0.0,0.75,"MI#NU | MIEIN | MIN | MUitas | Uimm 4Ow | Miamlm | cUonlc | 'Icrontca | #Wfotmaa Ue_ZnalVaksg- | LEt | ganiM | Kvaw | ""fhyllo eldw &v | YacYadon | {r [eirseewste; | Ee en | C4ad5 | Lilh M | ""Ave # Ivm | 31u- | ~tv Lfv  | Jban 4les 'stie Apn5 | 6""1"" | 2 #Ula | Fc; | Bao | Kolcs | Qd | Jaaen | aholalbv b / | 2 eelay-btie | FIvR Aaeiy | ""Aj | ~Cor_ | Jaaa | Ftox! | TllLet , | klerlytrs Ion | Labl | 30 | ZNiSN (0_ | Tia JuJiI | tw#aiiu AnJm | alaeMrWemomd | yunntn? 5+ | CQDaery | SyN NBIha BNKLhw %_ | FKOr Eelnorn8842 | Stitumbl} IdreMreWt | 04ttos | Aded gi Hxsnees Gaknsr kA v(1P | 'fl41nM48, | (nser | Ioiv NI Ppu | (xe U' Wuteratun) | Ittuatlrd % | idlmevsum mt%51'etS | DbaRi | Jettaluuirfwe 6jadrv f | Iru Aatumtl {rikadt %ub wa  (rl' | Fete | Vs #htZntbr | Kicurt | ItehkedwkcEzkva Wralhe | Tule# | Lo: | Facitdia | JuuanLe | Vu9t | Idexnro | 34vfa | gr-ekorlastulkt | ml: JWE | 0TE | ZlnE c | Jdny | Vespntsl?_y fto |ranwbaki | A29 | FMK | @ Frosx[ cenvesnmig wed"" | / | Yatt Gte Mlout | ie | Jrnntsoohear | chatarret | ULSZSto Itt | CogeteEacfa4utarLden | 6p | aucd 11m(t | FWa mocehna skkuq  | MDe-Wl4 / | L | ""uk | Feuglp #teboty | Nanber K | at hfons sd , | Ozchotat} | TAA | LILNTIO | MPis Aitat: | 'vbennva€ | ~tt | M | Lek | Nez | Lue | 447net-#3 | Ht~7dyt | La[ele | Fg Frrorw: | 4rroceg | enosahz % Miolotlu| | Nury | OAPOtVNIG Cno5u Oul | 14 tut ele Me | dse KtVreltd Iily"" | Vaoy | sky | del | (tettn;orr doedtneraraxbsaska4 I | GLiAoII | uiudiat | ILwue & | LUF | neleils | Iwu | L40 | otEn- | ~Eidzecex= | Dn | E1j777 | Ul | ""@e 4 esk/ouoe.1? | trnz | Utuodr apd1_ | Set | Wo | 0 MJeciir  (vecy | W wroe: | Nat  | Haue ) | UceJadsuk"" | 0Lat? | vnky ; | Sue | Lqdts | ""Uda _ | tv) | Jubwnt v | 4 | 6otr}s | b | 74 | Ydthou  | YaaohtvJ | IEZ | eten | 4slk | Att"" | prgwrJalv | adv | Mabulatp"
+text,delta_boost,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.19240626692771912,0.2254551202058792,0.0,0.75,JAez | GOcypowe | Giaka= | LU | Dqnous | VQIVALIQQVJQDAUcV | Bp1 jvattclaNel 082muUa | Mhapys | 57a | Vzniwon Mtirar' | WAV C | QMlamurd 
+text,delta_boost,8,8,"a book cover with the title ""DREAM""",,DREAM,0.1766059696674347,-0.12026543915271759,0.0,0.6,DRFKM | DPKAWo;
+text,delta_boost,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.2572835087776184,-0.7349048852920532,0.0,0.6666666666666667,MAIN | Main | dalanet| | Lika | 60 | Mia | Wv | ciqunnq
+text,delta_boost,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.2769845128059387,0.8525654673576355,1.0,1.0,EXIT
+text,delta_boost,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.2851416766643524,0.3801786005496979,1.0,1.0,BOSs | )
+text,delta_boost,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.2541808485984802,0.5114296078681946,0.0,0.0,; | 1 | d
+text,delta_boost,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.22393429279327393,-1.3976483345031738,0.0,0.4285714285714286,#RAIGEIE | RAC#LL
+text,delta_boost,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.26295650005340576,1.4257768392562866,0.0,0.8,3AN0 | DPCAcE
+text,delta_boost,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.19831928610801697,-0.27997925877571106,0.0,0.5,MIOM?a | CWEMMA | {Gopal | Hc | Col | vanh: | UCru_s
+text,delta_boost,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.26484692096710205,0.6679028868675232,0.0,0.6666666666666667,NC
+text,delta_boost,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.2900071144104004,1.7317806482315063,1.0,1.0,DzEaD | BREAD
+text,delta_boost,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.18620523810386658,-1.3365318775177002,0.0,0.19999999999999996,Retia
+text,delta_boost,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.22603252530097961,0.10393636673688889,0.0,0.6666666666666667,Tsc | SHTTON | PLATF&M | N AICL DLLGIAQRAVUNAL | IluihID _
+text,delta_boost@energy,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.2556626796722412,1.1471264362335205,0.0,0.8,OPFEN
+text,delta_boost@energy,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.1989048421382904,0.7689009308815002,0.0,0.25, | 64 | (IEIe
+text,delta_boost@energy,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.24642008543014526,0.5480144023895264,1.0,1.0,STOP
+text,delta_boost@energy,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.2915264070034027,1.0636465549468994,0.0,0.8,Hapy
+text,delta_boost@energy,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.2646677792072296,1.2549527883529663,1.0,1.0,BEA CH
+text,delta_boost@energy,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.2216271460056305,1.1026691198349,0.0,0.0,
+text,delta_boost@energy,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.21226942539215088,-0.1935872882604599,1.0,1.0,"menu   MEIN | AMEu | (Li2 | WG | dedta | #bfebgle_kehuara | acd | {qwbtl | Thatt | Ilullu; 4izdes &n | feo | (ryt re | Eenaden | Blb N | Pieute# (U npanttr 1Z) | S8V 45ve WJon Aiaqun /L Waea-# 40v | ntadperede | 44!AiuR-(us | bemlv | cam | Ul | Eaa | one | AA"" | Jlwbb | Llruung | pfoatvs - Lmn | staled | Uites< | erh-KLywtnkcom | Cnnfnermteenor{ oxori | Juntm | Avba | TelaoesUHv | ""aianumrt | at | DOk una HaaulnMn | Inbsaente | annoabnotey'iau  {t | QD | 0d | Es | lev | ""AEX | Loouv9,86 W2 | @yqaneu nabls Ud cendurnoks | Cta | Atxs | Iotcs Ornv 6} Yp | Auluyx km % | (chi {5 | 3f0 iko I64} | (Xb U"" Wwltoello | Buttsathy# | aeNatLeep | Bomalrd Nhroe  @ohyl wa ndbrane1 *s%60} | 1i fisarhyKeyaha `4al} I tos # Wnal #uduo lastzlya VsaklaE | LM | Atca | ""KLezor {6t6"" ) | ""nfuln Lan | 3701504 | ""22lat3 wssto5a ! Hatu Nw | Jaey | 42t9z | #a | Kfzar[  | Eencean | Recal | cDn | Daeriibatn | 4 pven | Ogad | Henh erit | (Il""5Sharba | L | (tednt }# | br# HockzGcil | &A Mytr | Levrovelyz | HOzL | 0c0 5ta | El | Weseobs | Prnbutted | Chtdt | 4k70 | Vedadyltayatecd evka } Eqadhd vild , | Cranri kal | TenbL_Wl bs | Veet | buskena_tenaldra | Hela Aatt | ""#manan€ | Ear""I(us | Onotte | preotablb | | VWV ater] | 0dasy | Draun | bneralmfan | #em Aat | Mdowlor Ls1 be | eemkaVUd 5 | Aneiiv | C | YZ , | bntlb"" AAY | 'urrLelvls | (b5krtfbsethaork | Olsa | {eeaskcunc _wnt / Dexer boreceqpaxoy_Adf E f | LovGicbd | MIE | netpcul_ | MT enl | Mnt 4oreyeaeey "" | LG | Keher A | Te | Utaxa ted [An86 | Wo | Utoeuin (Vutr9 | Uwn & | ~Venr Av | tiererd | Vyyae Arret | o | EiIeZ $ | 61l3tr | Acxd | tnr % JHUeM JC | fwta& 6 | Ict-eet0 | Yoo | Cae | Vol | Hcaa"" | 7 | Otut | ""M | Ttenoid | Ycdeh | dulMk! | O| | eeet | aot | Tk | cl | -Yodalnxdn | J | 1k | 1Aar~r | Eeuen | Rr | Ml' | ITE | Lauat | Le70' | ezu | Lt"
+text,delta_boost@energy,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.2091343104839325,0.5016018748283386,0.0,0.25,@clod | Q1Sc | UNI' | IR | NUIHILMUIIVIHILH | 473 | Rijei pr9biz n NlB[ I0 dL BIE_DIIlhTa | TTId | (ginvqwi^  VLkKaInnm | MLEABBIw | Muulitaw
+text,delta_boost@energy,8,8,"a book cover with the title ""DREAM""",,DREAM,0.17653098702430725,-0.1089240312576294,0.0,0.4,(aluk) (RAOHa | DRL
+text,delta_boost@energy,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.22146986424922943,-1.144083023071289,0.0,0.5,Miina | oUloNEK | Priy | (Thsp) | Hnzla| | MU | Qrtnning
+text,delta_boost@energy,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.2869933247566223,0.7645400762557983,0.0,0.8,EXIIT
+text,delta_boost@energy,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.2881607413291931,0.3741004765033722,1.0,1.0,BOSS
+text,delta_boost@energy,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.23623965680599213,0.28701597452163696,0.0,0.19999999999999996,L
+text,delta_boost@energy,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.22099682688713074,-1.3662859201431274,0.0,0.5714285714285714,FRAHIICBIE | 47G | 77a7 | #uwk | EL _
+text,delta_boost@energy,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.279916375875473,1.1713578701019287,0.0,0.8,49F0 | DPLAcE
+text,delta_boost@energy,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.16291242837905884,-0.17308983206748962,0.0,0.375,DNA QALMZ | 3 VIQIUSA | CliO | NAd9ao | Ocuid | Felida | Filuit | qarain | Jef | Geoit Ra | Tuuz | u | DOmuui | Gtl | He | Mopuc Ia W WMGC | aernt | rqik | Mpl | Cliieite | en | 0tusgh
+text,delta_boost@energy,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.24247583746910095,0.5058415532112122,1.0,1.0,NYC
+text,delta_boost@energy,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.2813419699668884,1.7932391166687012,1.0,1.0,Yan | BGE+) | BREAD
+text,delta_boost@energy,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.1889849305152893,-0.3248588740825653,0.0,0.4,Kedo
+text,delta_boost@energy,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.21682637929916382,-0.2765803933143616,0.0,0.5555555555555556,As | Q1OTED | LATO UR | Me | Platbror | Wea Decgledavexada | TLMM
+text,delta_suppress,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.2570124566555023,1.0720516443252563,0.0,0.5,6d1 | EN
+text,delta_suppress,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.1897619366645813,0.2432679682970047,0.0,0.25,414 | (At
+text,delta_suppress,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.24393349885940552,0.8138734698295593,0.0,0.75,STOD
+text,delta_suppress,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.2881295680999756,1.1092560291290283,0.0,0.19999999999999996,Heftv
+text,delta_suppress,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.2676614820957184,1.433316946029663,0.0,0.8,DEA Ch
+text,delta_suppress,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.22116269171237946,1.1302543878555298,0.0,0.0,
+text,delta_suppress,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.21562603116035461,-0.22655950486660004,0.0,0.75,"MenW | IMEN | MEUj | dzats "" | ""VkurseIe E6 yaUrut Iten } $ Ptoutut | oeae | Ilatsltes IEIz ato &7 | Tnt | [ortartt | Jnoto | bltM /N | ""fc its WiMAwby | JV4518 | Meb1 4 aa8 +e | vetegekwu + & | (aH (dam5 | Ua | Enn | m | KmLa | 'aeiljwve W""s | aytesg | nfYal , | ~Lir | Jerdi | ""Ynt"" | Al1t0  | Aewmraw | IIZI | petrubolw | Cdaeete | FosMunuk | ibll | MFbmv && #vilfa | Tdamt | FJa/ | Cudrt 0I MA MuN | e4LuNA Il | Nv KCon | Dacmaletmcuigacutt""n | Mthnug [ | LQ | ""4 | leY_Z/uldxe | 'Codobvs=)Qhnr | TdMcotr | Gnjs | pd ## | rsluet Gsns | evtl"" | Pclute Mir5"" | Menzr | 0 iou5 ""N Arrtd | U | W ettevVy | Itid Wili | (thaCy | v00 | (eunUIl~ | Lft | MV | #eh banloVwhena- edao ryV'set 4Ecambtrrharay Xue fex (x0' | 'AUi | Jonrrtv |yzkum_teycon | 0o | uibltluJerrka MEtuk | 3,#ewrauy lin [e  E wjor | ""UHzzP;! (@Msdail| Val (Cr ""UGr] = | Ie | Swa-cwozch} %tauw | 2E1 | f2 | INuavdtQ MaIM Matelsh | FZZZEu | Hi | 6 Gawes ( cekeeeadliriy wiel | 1 / | Mum_ | Wojn | Ul e | JwNa | Lcy | 6r9 | hoon ?irxrieu | PNM' | {trerlttkxakteo | uccdribnk | M | 'Jacartrhd | cutou Miv | roccliou dnry | V4"" dat)"" | WMV | Eolen | Jndnnlu. | 76 | V+labb ntel | Vambdsh trhdathpsvly | sud , | UrccnAt | LL_WI | Akullubantt | V sm MAwierc | J | edlren | 4ret_s | BzM | Leorr [ Ib piut/ crord % | hbnIn, | oi | ban | un Eadn | ahciM[IO tk dah 0 $ # | Mot of HRAd | etto #tytox} | Iae | ZIZ ; | Lhclla | Ony | boretery-LadlEreqan | kcprVlMVEEt | Wilve | ((6 KWpon' dirsttbv3sn} Klyzezzeile L / | TLiGicI | ~zaads-4xz | netprolls | M $ | Ci7>eel | Lon Kt | Tw- | Wlu8 Ud 4P6f 4 _ | La aa | Ko | Hnete | Laa | 0""WegEcin(vco | DF sgro J | Twzo / | Uci # Atin ({ UlaJa atlrts] - eais | 4as+ | I1 1psht | Souvldg | 0%her-#GLEE 4 entypciibzeut 6} € MJIWe_Ll &r (JJFVze (vcxd | I)) Cextho tNiG1   MenyaUr & | OW| | Mala | fAut | Vl4 | Mi | sotnv | 4 | re | Ml | Lea | Lotl | t | 'Wri | Vol | 36 | Hp | Brrvb"
+text,delta_suppress,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.21596243977546692,0.41729962825775146,0.0,0.25,IJIY | q | MMDC MMH' MT | HIIHULTILHVLHIBH | Kmmiz | Em BesteelaxarOWErEani | RonvIovir^  Milnaniril | Kllly | (cceC)Lw | NIIVU ( | sild
+text,delta_suppress,8,8,"a book cover with the title ""DREAM""",,DREAM,0.17903640866279602,0.408189982175827,0.0,0.4,@EAN
+text,delta_suppress,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.21573108434677124,-0.45708557963371277,0.0,0.4285714285714286,HANEY? ST | B0 | Meo
+text,delta_suppress,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.2786092758178711,0.9292369484901428,0.0,0.8,EXIIT
+text,delta_suppress,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.29874858260154724,0.39513716101646423,1.0,1.0,BOSS
+text,delta_suppress,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.224770188331604,0.6872996091842651,0.0,0.0,6
+text,delta_suppress,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.21825745701789856,-1.4035305976867676,0.0,0.4444444444444444,LJl | FRAVACBIE | FECERE
+text,delta_suppress,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.272122859954834,1.138358473777771,0.0,0.6,Z440 | DalAcE
+text,delta_suppress,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.15579462051391602,-0.6537591218948364,0.0,0.4285714285714286,Gai | Slo | WIcOpucnLec4 | Wvwi | ETEJ | An | Cp | 4JA | TICTeIA-
+text,delta_suppress,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.23745903372764587,0.19414226710796356,0.0,0.6666666666666667,NC
+text,delta_suppress,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.25863969326019287,1.0735582113265991,0.0,0.8,"the | B4EAD | BPFAD | ""d | LL | MAwry "
+text,delta_suppress,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.19689495861530304,-1.0250095129013062,0.0,0.19999999999999996,izo
+text,delta_suppress,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.21136829257011414,-0.5934088230133057,0.0,0.5,"As | Otsd | PlArToFo12 | N"" NCE | DLLUBRIETVUKAL"
+text,delta_suppress@energy,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.2607550323009491,1.1034140586853027,0.0,0.25,Ui | N
+text,delta_suppress@energy,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.19316120445728302,0.26640021800994873,0.0,0.25,44 | CRI
+text,delta_suppress@energy,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.2572139501571655,0.9219194650650024,0.0,0.75,S1op
+text,delta_suppress@energy,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.28760141134262085,1.0816526412963867,0.0,0.4,Hafv
+text,delta_suppress@energy,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.27485737204551697,1.2951254844665527,0.0,0.8,BEF CH
+text,delta_suppress@energy,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.22441402077674866,0.6746039390563965,0.0,0.0,
+text,delta_suppress@energy,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.215830460190773,-0.17488440871238708,1.0,1.0,"MENU | MENI | OLMe | MEU | dzzobti  | #bkweuetef_ Eat1iUru rten } & Btoutut | HiLc JFL, Hp ut | Msareestes | Wconror | bM /nY | efc ntk | 'Amtr 87 M | Ile 4 | | 9;e Ve 1f4 &ced ceasolhv fr a]hs (Aitt (1 (dti85 | Klc | Vl0 | na | 74 | AntLa | ""eeluwa 4""""5 | Ili | aaykasf | nFYal, | Joemj | rhe | AAYM4nmnra | ppntibrtw vorsttrebobets | AbMtut | Rlilae wV' Anj | 1aii1L 500 / | cuirit MlM 4 Muw | {utbuthA IR | YAON | wrWi J | Aanruttlyrtctifotitrt | bow) | LQD | Z6544 | I2lxs | 'COldhote' + | Knm | 32 | MmLli-Maiva | Cf: | pil F | ""tluzet Grny | ""tulnaNt0$ | J(@ Qiu Un FFu | (Vb U"" Wwttrvuq] | Inted Vu | aohonCVzve"" | peon AL  | #etmhanntVwber > ekep wfhsetAL anlrrany MaB Fiet kuly' | '4cnk | Jocelw bzttbm'AlcYrMn ltenr uadutxtert  Vatbe | 3 Rnrayun [eE 1jort"" | KeNadauravad @vtuGw  | BshaRoksersy stc#JL_, | {w L | Vcduen | pl#aim Verei X | FX4467 | FHx 6 fzate ( reket Aairioy wcel | 1 / | Mium_ | 0"" Alvaite | Ufhw | Zozb; = | AaNah | T Dr | Cro | hobn FUIIUL | PNM | {trMulacmtoo | Kvcodnoak | brrfechrrrid | CoMom Viv | udcellov Any | Leres"" * | IDaen dingaade# V""LNbo | J adobv | 70 | Vt18om | ""d; | Minne | 'Mlliamthomey | LL_WI | Hullvlatu | uhyate | Hena | Jane-Y3 | ben t ber | (b mul odarea ` ebolba pUolestt | Ihan | IntFotIq | 0 hx|miNO t (4Rms + Anami | 60 Anteiet Fl e4+ | e #innd % | 1r | batIhv QAy | urgtaregeIweryqon | betrryl,MHebh _ | Uk | (ts RVian ! dewatwaemqm} KlezezzH k Ut | Tliiolp | Xezzkak__ez | netproils | Kwfl | ""8 | € wT7ecels | Jana | A | Tme+jE | Uluguoa sfai 4 _ | Ln | Wo | DISI ? | 01pceQt (VT9  Mnr"" | ~Twzn | unnci # B0n ([% WtA atra] - Ne(Ve #0 | AOst | C yhen-KezER 4 entlybizte cout 68 tLYETiar (JVZA Uc(; | {hJ Cataic] Vreztt | Moth | Wd | VUX | ""V4919 | ""43n46 | 4774 | Ycae | @77ta | uee | IMEAn | Lorylal J | da | unav: | ~Vctojf"" | 04 | Aosep | Rv""dt | Ph _"
+text,delta_suppress@energy,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.21419760584831238,0.4604797065258026,0.0,0.25,IKl | @Acchdc | MID)C LMH' | MUH | NUZNILILVINIMILH | ER | MBMEAa Met n dei AL Mm | LmWI@ | @Ortnwuv ) MAHHEE | TAxlAL € | OAc | ADNrALD _ | M
+text,delta_suppress@energy,8,8,"a book cover with the title ""DREAM""",,DREAM,0.1760379672050476,0.35269805788993835,0.0,0.19999999999999996,H | PEJN
+text,delta_suppress@energy,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.23043537139892578,-0.6919441223144531,0.0,0.5714285714285714,MANEI ST | 50
+text,delta_suppress@energy,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.29263702034950256,0.8214740753173828,1.0,1.0,EXI T
+text,delta_suppress@energy,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.29585808515548706,0.42029792070388794,1.0,1.0,BOSs
+text,delta_suppress@energy,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.23488418757915497,0.3948039412498474,0.0,0.19999999999999996,L | 2075 | Dutda
+text,delta_suppress@energy,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.2293260246515274,-1.1904313564300537,0.0,0.5714285714285714,3Y | 1 | EL | FRAHIIGBIE | FPQRS | 185 | 7
+text,delta_suppress@energy,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.2882823050022125,1.1701924800872803,0.0,0.6,DALAcE
+text,delta_suppress@energy,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.16683171689510345,-0.5764734148979187,0.0,0.5,"Cn | Slp2 | UnfriaIzur | ueb | In gIET | 1ng | E0i | nc | InY"" | Db | Wlga | 6i | TicTola_"
+text,delta_suppress@energy,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.252472460269928,0.4316353499889374,1.0,1.0,NYC
+text,delta_suppress@energy,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.28037160634994507,1.2531813383102417,1.0,1.0,the | BREAD | BPEAD | 9 | BARKERY
+text,delta_suppress@energy,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.17745408415794373,-0.6266472935676575,0.0,0.19999999999999996,Iets
+text,delta_suppress@energy,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.2263592928647995,-0.31530579924583435,0.0,0.6666666666666667,"As | Otsc | PlA oFoM | N"" DCE | DLLUBRHUIVOUKAL"
+text,uniform,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.2612699270248413,1.1526859998703003,0.0,0.8,OPFEN
+text,uniform,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.2001328021287918,0.6447058320045471,0.0,0.25,41 4 | (EIE
+text,uniform,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.2521722912788391,0.591020405292511,1.0,1.0,STOP
+text,uniform,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.2960692048072815,1.0852866172790527,0.0,0.8,Hapy
+text,uniform,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.27074915170669556,1.2777889966964722,1.0,1.0,BEA C H
+text,uniform,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.227257639169693,1.185351014137268,0.0,0.0,Mu
+text,uniform,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.2134944051504135,-0.15286953747272491,1.0,1.0,"Menu | MEn | ~MEU | dazolbj | ""Edlowzyc &es  Vtbitm A? &1 tten | #buliu | Iham | Itwvlies' iel,dw 4h | Te""kexer | paortevte | Ctutrtheni | 0,040*8 | Musetd Du+ | settoeakMu + 4s (Mia} (@m Adrp6 | 1mth M0I | Pfc tkts (vdAllvnmy 671 | a#1a | Ul0 | Et | M | 'GAmLJ | 'blni- W#S | mylorf"" | afqo . | ~Uin | TOte | | ""Vs"" | N AEA  | ASna | ""{erddsbu | Cctlneaa | mteauk | RM6r& MvaYA | eMM | amh | cintv VK# | JUUN eswtfly p | Yroiv | Matlvs / | Aenace rcnomitr | LQ | YS7Aidnx | 'Sodotes  | pvumlumslr-udmvvn | ctk ,dx"" | Inolnrot Grnv | mdwlrnt5 | 940 Iiu | (yb Ur W tteruua | | Metld~tl | achawe | 'ZvqQ | (tuiyi nL~1mbm"" | Pos M ebsWusullc N My Rbora ""izao 'rP N"" wFAE_amf {rtogas Xue Ren (uTc' | 4lk | Jom""G""Tv' Vlzfu""rAcok | Laet | wldusyterbMatle | 7, Rcewwe4yunmLer  Ewxu"" | VEIARl|vid (h'06wnt  | 3ua kGtIrfu %ea) | Jaly | Iatartdl #acEAlM Meeseeh | Hek | Gfeolrervalatyrat | 5 unk | Wluti | Uf""= | 1z | INut | nnamn | 619 Ghocn rrriel  | Patwoor | fevarfecheMtoa | fcodribnk | borJcchrerie | CUtJU mivi | uooc)mr | NDaziriY""1 | Jadtmten | 16 | "" | uMy - | pyMA | Fmoa %dd,"" | VaahhtvAtlcewmt Ojty | Sea | L_WI | elka Ibhat"" | M wM YAAnc | wolryeenae | 8# Mrkw | Ilb mu | onoxa_ ! Fobel"" | VOL cnri | [04y | Ho S*ai | obolvl Nas 44t48 & Wr] | 14 dowhet ftbrzt"" | #trn %iVhudmi | ""ee | butlhea QMY | urqulpd Ativereun | borrTumaMEEta_ | Wi | $-F | Ta Kuiui f | Unetwvxeettwbrz  NcLI | TLwin' | DzUd a-X& | nehrutts | Twll | C WT7>eelo | Eeenttr | Fne Dud | Kncaten _ | Tul"" Hnh | Ve | c0 | Uhtdod 4Pai 4 _ | Ec | Wo | Lotiu | Fk + | A"" (2tcecio (vtco | M nTu 3 | Te Mt | #ie Pedk Vlt {ly1 sbrw~ Nonir1 | 4a+e | Ay 0 0 | C uned tUG _E | ealtroibrcut 6/ | sdT(AUVe ' Ucxd | Ulw | EratothG "" | frtzt1 | Mob  | M | sv _ | 'Fr | '(6w6 | 6st | 0avikc | uleM | Pou | ""An | Aezhie | Wevr | Aur | yt | #ro | Twey | Onte,M | Prub _"
+text,uniform,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.21442127227783203,0.4205402433872223,0.0,0.25,0 | Me W' | | H | VUZHILIILINIHILH | Bii | ng9busxn HeBI I0 OUer 91LNIa | H m1] | 'Brtawt 9 JKatan@ | (DDJL | NIAd E | NPBHW
+text,uniform,8,8,"a book cover with the title ""DREAM""",,DREAM,0.16625401377677917,0.13864226639270782,0.0,0.4,RI | DPFEA
+text,uniform,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.2384434938430786,-0.6617977619171143,0.0,0.5714285714285714,MANEK ST | UIE | 60 | W | + | T7 | Matl;
+text,uniform,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.2905452847480774,0.7538202404975891,0.0,0.8,EXIIT
+text,uniform,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.29915642738342285,0.39680594205856323,1.0,1.0,BOSS
+text,uniform,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.23718078434467316,0.27885282039642334,0.0,0.0,1
+text,uniform,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.22999608516693115,-1.305889368057251,0.0,0.5,4 | FRANKIGBJE | FucERI | ttone | L)
+text,uniform,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.27624961733818054,1.0644547939300537,0.0,0.6,5aEQ | DRLAcE
+text,uniform,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.15853393077850342,-0.6390711069107056,0.0,0.5,"(no | dnAuAMA | KVIDWA | ila | ""Ielck al bomait | Pui | Lcian | Thtprcinoi | 'QUL | mtca6al | o | IIAEEe | [ Ic(aol"
+text,uniform,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.24201714992523193,0.5488266944885254,0.0,0.6666666666666667,NC
+text,uniform,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.28747454285621643,1.604211688041687,1.0,1.0,Nan | BREAD | BREAD
+text,uniform,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.18578067421913147,-0.6238732933998108,0.0,0.4,(dexled
+text,uniform,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.22546988725662231,-0.10891781002283096,0.0,0.5555555555555556,As; | Tsd | L | PlattoFom | M NTAIcE DELOGRPIVURAL
+text,xattn,0,0,"a neon sign that says ""OPEN"" on a brick wall at night",,OPEN,0.2672785520553589,0.9850801229476929,0.0,0.8,OPFEN
+text,xattn,1,1,"a coffee shop storefront with a big sign reading ""CAFE""",,CAFE,0.20810076594352722,0.8291669487953186,0.0,0.25,Xi 4 | (Me
+text,xattn,2,2,"a red octagonal road sign with the word ""STOP""",,STOP,0.24022500216960907,0.5597474575042725,0.0,0.5,SpP
+text,xattn,3,3,"a birthday cake with the word ""HAPPY"" written in icing",,HAPPY,0.2962109446525574,1.0588209629058838,0.0,0.6,Hayy
+text,xattn,4,4,"a wooden signpost on the sand that says ""BEACH""",,BEACH,0.2665403485298157,1.161201000213623,1.0,1.0,BEA CH
+text,xattn,5,5,"a white t-shirt with the word ""LOVE"" printed on it",,LOVE,0.2494785189628601,0.8452641367912292,0.0,0.0,
+text,xattn,6,6,"a blackboard with the word ""MENU"" written in chalk",,MENU,0.21740689873695374,-0.08813320845365524,0.0,0.8,"mEenu | ME NN | ~MMEU | dazdbbi _ | E]obegt ter"" Eaitmdre tteryk 0 Atoutus | Han | Itwrla IIsm m1 | Te"" | (r Eodrtavlu | antuo | L | #ltM JIY | ""RC nlts | 1MAM6y | MU 4918 | VLW' jtozun m4 J+en Ve LJ57 Neng Ieutiiw /"" dks fekia? 4X5 0 6?1p.6 | 010Ca | Ula | editu | Fa | okitLa | IlElia Ws | (yan | MFQa, | ~im | Jodxt i | 'Virs | Mh | 2-Meantnwwm | I+ | (potrhefoba Mevtttreeotnfs | Kauaub | Ueblue& #vita | LdIamc | aJo / | Cutoe U'MR MuN | Co buM} T | MO,N | Mrhins l | Daungitmetipdcttt | Ouw) | @D | Esty | Jf_ dx_ | 'COdhobv> | &n# | MatuMnmmtly uduvubK% | Chto eddh""L wloa Gens | PchwltbaMtvn | (ler E* | 040iGu ""N (u | FMb UE W etreutq ] | Vcsteed ~sile | cchwua | Evth 1 | fruayu JL ~suas | rad | Pon # eadyWisatilotp V Vfren @Raas % V! wfy @cam6 hrrhaaay Mufe fen GisTr' | 'HUl | Jorgdwv KitumfIeyoh ""tllt "" wadulvtert Vatbe | Ie | Yutaksbrrm"" | VUMAcr|Va6 ""Et ""UGer | a2v / | Iu $ kowredlchu w/IjC _ | 40Lv | Ween | parmalis Vetortewh | Hu | 6 Krv | (iaetA4itby wed | 7 / | Munk | Ucunttut | U | Z | Jynau wtiero #oba | 6p | Jioom eirstled_ | ill' | Lec t | {wlUyamtdg | nrcodnbnk | ber Jcekriri | auota | wdceJiou dny | Ae3 | 7rncy"" | dautr"" | uwxy | Exrllut | Jadnrrtur | 70 | Vethg t | Veatadoln WytudowtWvpmtky | ""d, | Auly: | LL_WI) | Abllvibhat | 4 sin MMvaMc | ale | Jurete%3 | Lzn Ewurowc | UB Niu| croard ert? /reslwIa# | UJL cud | bad | Htt 5048 | 0 N lmlaxt? (tms m tri | Jedleh t4Rdwt | efow (Vuod m Ie | taclht* Mty | Lngpariee L hdlw€ nq | broryl,s""MeEtf  | Vil wa | (s KuBon? Gertbxsrer Viseaaglk L/ | TiinD | ~UDda_o | netprolls | Vwl | #ll Kiat Aael | rkiueosirte& | a Jaed me | M $ | Iaany € B74eaq | PladtttIDeek Keene/ utmm Alyanbur walr_Va | Aee | cw | Wluguda: ad 4_ | Len | Vco | neen | Laoo k uadl | seh""butettot | Katd | 0  pgecin Uvco | DF uxgrrrdkd | ""buw 0 | utcie BCa (f1 WHAl ate]-NotFerh ml Naat 0 | 90 Apelth | Souvtdu | Uxoeo todLER | endttrgib_cut 6} UltKe_ut | (aoyse Lrcluf | punul | T D) ) Crrtho txcGt | Uhetzun , | F~ | Mott | Qud | im | sltvs | 4r | Lae | 6 1Xu  | L4 | ""ULrat | (obov | d | Tx; | Aedo"
+text,xattn,7,7,"a vintage concert poster with the title ""JAZZ""",,JAZZ,0.21037068963050842,0.4399838447570801,0.0,0.25,E) | Wie WI | | MlI | HUZHILIUIIIIMIIH | Eni | deBbUGAm HtB[ @ Ot EF: 9IL Nie | Hiiz m1@ | QOetawg ) YKan@ | @CVLWW | One
+text,xattn,8,8,"a book cover with the title ""DREAM""",,DREAM,0.16750332713127136,-0.0012673217570409179,0.0,0.4,RE | RFEAAN
+text,xattn,9,9,"a green street sign that says ""MAIN ST""",,MAIN ST,0.24016115069389343,-0.8384324908256531,0.0,0.33333333333333337,IANLISTEE]
+text,xattn,10,10,"a highway sign that reads ""EXIT""",,EXIT,0.28870782256126404,0.7997621297836304,0.0,0.8,EXIIT
+text,xattn,11,11,"a ceramic mug with the word ""BOSS"" printed on it",,BOSS,0.2944738566875458,0.41793760657310486,1.0,1.0,BOSS
+text,xattn,12,12,"a building facade with a large illuminated sign ""HOTEL""",,HOTEL,0.25460284948349,0.2589970827102661,0.0,0.0,i | 6
+text,xattn,13,13,"a cardboard box labeled ""FRAGILE"" in red letters",,FRAGILE,0.24437758326530457,-1.074043869972229,0.0,0.75,"LMPL | Sy4h | FRAAIGLE | GINU, | labe | E"
+text,xattn,14,14,"colorful graffiti on a concrete wall that says ""PEACE""",,PEACE,0.2701743245124817,1.2589678764343262,1.0,1.0,~AEO | DPEACE
+text,xattn,15,15,"a movie theater marquee that says ""CINEMA""",,CINEMA,0.1711149513721466,-0.36058884859085083,0.0,0.5,DNA QALMS | 3 WDVSA | KILDIROi WmIu | Hckin | pimiluuac | DaXMA | I | Ghnium 
+text,xattn,16,16,"a baseball cap with ""NYC"" embroidered on the front",,NYC,0.25338658690452576,0.6447377800941467,1.0,1.0,NYC
+text,xattn,17,17,"a bakery window with the word ""BREAD"" painted on the glass",,BREAD,0.281779408454895,1.2283904552459717,1.0,1.0,DR Kanbd | BAKZEDB | BREAD
+text,xattn,18,18,"a round laptop sticker that says ""HELLO""",,HELLO,0.17835772037506104,-1.4184590578079224,0.0,0.19999999999999996,Reta
+text,xattn,19,19,"a train station sign that reads ""PLATFORM 9""",,PLATFORM 9,0.23227593302726746,-0.2555737793445587,0.0,0.5555555555555556,As | FII | S6c | PLATOFGM | NT ITCE DLUHARIHNHUAAL

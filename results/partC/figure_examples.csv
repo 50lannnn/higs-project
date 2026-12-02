@@ -1,0 +1,13 @@
+method,tag,set,idx,prompt,d_hps21,d_ir,regen_max_pixel_diff,file
+delta_boost,best,hands,7,"hands holding a smartphone, close-up, shallow depth of field",0.0561,2.083,0,outputs/partC/figures/delta_boost_best.png
+delta_boost,worst,text,4,"a wooden signpost on the sand that says ""BEACH""",-0.0284,-0.614,0,outputs/partC/figures/delta_boost_worst.png
+delta_suppress,best,hands,9,"a young man making a peace sign with his fingers, portrait photo",0.0082,0.807,0,outputs/partC/figures/delta_suppress_best.png
+delta_suppress,worst,general,48,A huge commercial airplane goes down the landing strip.,-0.0159,-1.128,0,outputs/partC/figures/delta_suppress_worst.png
+consistency,best,hands,9,"a young man making a peace sign with his fingers, portrait photo",0.0063,0.807,0,outputs/partC/figures/consistency_best.png
+consistency,worst,general,49,a jet engine on the wing of a plane,-0.0056,-0.246,0,outputs/partC/figures/consistency_worst.png
+xattn,best,general,46,a couple of motorcycles are off the side of the street,0.0297,0.329,0,outputs/partC/figures/xattn_best.png
+xattn,worst,text,18,"a round laptop sticker that says ""HELLO""",-0.0074,-0.795,0,outputs/partC/figures/xattn_worst.png
+delta_boost@energy,best,general,40,A man driving a motorcycle with a woman holding a cell phone.,0.0181,0.67,0,outputs/partC/figures/delta_boost@energy_best.png
+delta_boost@energy,worst,general,48,A huge commercial airplane goes down the landing strip.,-0.0209,-1.089,0,outputs/partC/figures/delta_boost@energy_worst.png
+delta_suppress@energy,best,general,16,A girl with silver hair in a post apocalyptic setting portrayed in a cinematic illustration by Yoji Shinkawa and Krenz Cushart.,0.0165,0.599,0,outputs/partC/figures/delta_suppress@energy_best.png
+delta_suppress@energy,worst,general,34,A death metal album cover by Eliran Kantor.,-0.0116,-0.586,0,outputs/partC/figures/delta_suppress@energy_worst.png
