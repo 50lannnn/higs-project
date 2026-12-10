@@ -16,6 +16,13 @@
 | `fdg2.5-7.5`、`fdg2.5-7.5+higs2.75` | 拆解：沒有 HiGS／HiGS 加重 |
 | `higs2.75`、`higse0`、`higs2.75e0` | 只改 HiGS 設定（w、η） |
 
+補充（dev 開跑後、看到 dev 結果前加的）：4 題試跑時 `fdg2.5-12+higs` 的力道 11.4 超出對照組範圍（最高 9.9），
+所以多跑一個對照組 `cfg10+higs`。
+
+補充 2（**看到 dev 結果後**才加的，仍只用 dev；大考還沒跑）：FDG＋HiGS 都贏 `higs`，但在同力道下都輸 `cfg*+higs`。
+加跑 4 個來找原因：`cfg5`、`cfg7.5`（沒有 HiGS：CFG 正常大小時 HiGS 還有沒有用？）、
+`fdg5-10+higs`（FDG 論文給 SDXL 的 5／10）、`fdg5-2.5+higs`（反過來，低頻推重）。
+
 「力道」= w_eff：最後加上去的 guidance 投影到 CFG 方向上的倍數（GA-Eval, arXiv 2602.22570）。
 
 **進第 2 階段的條件**：非對照組的方法裡，HPSv2.1 比 `higs` 高且 95% CI 不含 0 的，取最高分的一個。沒有就停，寫成負面結果。
@@ -28,3 +35,19 @@ test = B 的 500 題扣掉 dev 100 題與 Part C 第一次實驗用過的 50 題
 **「贏過原版」**：HPSv2.1 比 `higs` 高，95% CI 不含 0，且 ImageReward 沒有顯著變差。
 **「不只是推比較大力」**：比同力道的 `cfg*+higs`（內插）也高，95% CI 不含 0。
 兩個分開報告；只過第一個，就寫「贏原版，但只是推得比較大力」。
+
+## 第 2 階段的最後設定（dev 跑完後、test 開跑前寫定，之後不改）
+
+dev 結果見 `dev_summary.csv`。依規則選出的方法是非對照組裡最高分的 `fdg5-10+higs`（0.2877，比 `higs` +0.0176）。
+另外 dev 上看到兩件事，一併用 test 驗證。test 跑 8 組：
+`higs`、`cfg2.5`、`cfg7.5`、`cfg3.5+higs`、`cfg7.5+higs`、`cfg10+higs`、`fdg5-10+higs`、`fdg2.5-7.5+higs`。
+
+| 假設 | 怎麼算成立（test 436 題，95% CI） |
+|---|---|
+| H1 FDG＋HiGS 贏原版 | `fdg5-10+higs` − `higs`：HPSv2.1 的 CI > 0，ImageReward 沒有顯著變差 |
+| H2 不只是推比較大力 | `fdg5-10+higs` 比同 w_eff 的 `cfg*+higs`（內插）高，CI > 0（dev 上是**輸**的，預期不成立） |
+| H3 CFG 正常時 HiGS 只剩 HPS 有進步 | `cfg2.5`→`higs` 的 ImageReward CI > 0；但 `cfg7.5`→`cfg7.5+higs` 的 ImageReward CI 含 0，HPSv2.1 CI > 0 |
+| H4 光調 CFG 就贏原版 HiGS | `cfg7.5`（沒有 HiGS）− `higs`：HPSv2.1 和 ImageReward 的 CI 都 > 0 |
+| H5 FDG 的好處是顏色不變豔 | `fdg2.5-7.5+higs` − `cfg3.5+higs`：HPSv2.1 CI 含 0，飽和度 CI < 0 |
+
+H3–H5 是看了 dev 才提出的，所以只認 test 的結果。「CI 含 0」只代表看不出差別，不代表證明沒差。
