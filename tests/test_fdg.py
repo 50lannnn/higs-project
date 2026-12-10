@@ -92,13 +92,80 @@ def test_higs_wraps_the_recorder():
 
 
 def test_method_names():
-    from partC_fdg_run import STAGE1, parse_method
+    from partC_fdg_run import STAGE1, STAGE3, parse_method
 
-    assert parse_method("higs") == {"cfg": 2.5, "fdg": None, "higs": {"w_higs": 1.75, "eta": 1.0}}
+    m = parse_method("higs")
+    assert m.pop("cfg") == 2.5 and m.pop("higs") == {"w_higs": 1.75, "eta": 1.0} and not any(m.values())
     assert parse_method("higs2.75e0")["higs"] == {"w_higs": 2.75, "eta": 0.0}
     assert parse_method("fdg2.5-7.5+higs")["fdg"] == (2.5, 7.5)
     assert parse_method("cfg5+higs")["cfg"] == 5.0
-    for name in STAGE1:
+    assert parse_method("fdg7.5c5-5+higs")["fdg"] == (7.5, 5.0, 5.0)
+    assert parse_method("cfg5+higs+turn-x")["space"] == (-1.0, True)
+    assert parse_method("cfg5+higs+turn")["fdg"] == (5.0, 5.0)
+    assert parse_method("higs+rc0.15")["rc"] == (0.15, 0.15)
+    for name in STAGE1 + STAGE3:
         parse_method(name)
     with pytest.raises(ValueError):
         parse_method("higss")
+
+
+def test_time_factor_averages_one():
+    from higs.fdg import time_factor
+
+    for kind in ("early", "late", "mid"):
+        f = [time_factor(kind, k) for k in range(20)]
+        assert sum(f) / 20 == pytest.approx(1.0)
+    assert time_factor("early", 0) > time_factor("early", 19)
+
+
+def test_turn_map_mean_one_and_places():
+    from higs.fdg import turn_map
+
+    a = torch.ones(1, 4, 32, 32)
+    b = a.clone()
+    b[..., :16, :] *= torch.tensor([1.0, -1.0, 1.0, 1.0]).view(1, 4, 1, 1)  # the top half turned
+    for sign, top_higher in ((1.0, True), (-1.0, False)):
+        m = turn_map(a, b, sign, False)
+        assert m.mean() == pytest.approx(1.0, abs=1e-5)
+        assert (m[..., :8, :].mean() > m[..., -8:, :].mean()) == top_higher
+        assert torch.equal(turn_map(a, b, sign, True), m.flip(-1, -2))
+
+
+def test_colour_scale_only_touches_colour_channels():
+    from higs.fdg import fdg_push
+
+    d = torch.randn(1, 4, 32, 32)
+    p, q = fdg_push(d, 5.0, 2.5), fdg_push(d, 5.0, 2.5, 2.5)
+    assert torch.equal(p[:, [0, 3]], q[:, [0, 3]])
+    assert torch.allclose(q[:, [1, 2]], 2.5 * d[:, [1, 2]], atol=1e-5)
+
+
+def test_tweak_higs_parts_split_and_rc():
+    from higs import HiGSConfig, HiGSGuidance
+    from higs.fdg import tweak_higs
+
+    probe = SimpleNamespace(delta=torch.randn(2, 4, 32, 32))
+    D = [torch.randn(2, 4, 32, 32) for _ in range(3)]
+
+    def run(**kw):
+        g = tweak_higs(HiGSGuidance(HiGSConfig()), probe, **kw)
+        return [g.step(x, t) for x, t in zip(D, (0.95, 0.9, 0.6))][-1]
+
+    full, perp, par = run(), run(part="perp"), run(part="par")
+    assert torch.allclose(perp + par, full, atol=1e-4)
+    assert (perp * probe.delta).flatten(1).sum(1).abs().max() < 1e-2 * probe.delta.flatten(1).norm(dim=1).max()
+    assert torch.allclose(run(rc=(0.05, 0.05)), full, atol=1e-5)
+    assert not torch.allclose(run(rc=(0.05, 0.3)), full, atol=1e-3)
+    lc = run(colour=0.0)
+    assert lc[:, [1, 2]].abs().max() == 0 and torch.equal(lc[:, [0, 3]], full[:, [0, 3]])
+
+
+def test_hook_cfg_equals_pipeline_cfg():
+    """Our hook computing plain CFG gives the pipeline's own CFG."""
+    pipe, seen = _pipe()
+    p = GuidanceProbe(pipe)
+    eps = torch.randn(2, 4, 16, 16)
+    _cfg_step(pipe, eps, 5.0)
+    p.configure((5.0, 5.0))
+    _cfg_step(pipe, eps, 5.0)
+    assert torch.allclose(seen[0], seen[1], atol=1e-5)

@@ -6,7 +6,13 @@
 Method names are the settings, joined by "+":
     cfg<g>            plain CFG with scale g
     fdg<low>-<high>   FDG with these two scales (instead of cfg)
+    fdg<low>c<colour>-<high>   same, with another low scale for the latent's colour channels
     higs[<w>][e<eta>] HiGS, default w=1.75 eta=1        e.g. higs  higs2.75  higs2.75e0
+    early | late | mid         CFG scale changes over the steps, same average
+    turn[-][x]        spatial CFG map: more push where the prediction turned; "-" = less; "x" = flipped control
+    perp | par        HiGS term without / only the part along c - u
+    lc<f>             HiGS term's colour channels times f
+    rc<a>[-<b>]       DCT cutoff of HiGS, fixed or moving from a to b
 "higs" alone means cfg2.5+higs, the paper setting. Image i uses the CSV's ``seed`` column, so all
 methods share the initial noise. Re-running skips finished images.
 """
@@ -30,17 +36,40 @@ STAGE1 = ["higs", "cfg2.5", "higs2.75", "cfg3.5+higs", "cfg5+higs", "cfg7.5+higs
           "fdg2.5-7.5", "fdg2.5-7.5+higs2.75"]
 
 
+STAGE3 = ["cfg5+higs+perp", "cfg5+higs+par", "cfg5+higs+lc0.3", "cfg5+higs+perp+lc0.3",
+          "fdg7.5-2.5+higs", "fdg7.5-5+higs", "fdg10-5+higs", "fdg5c2.5-2.5+higs", "fdg7.5c5-5+higs",
+          "cfg5+higs+early", "cfg5+higs+late", "cfg5+higs+mid",
+          "cfg5+higs+turn", "cfg5+higs+turn-", "cfg5+higs+turnx", "cfg5+higs+turn-x",
+          "higs+rc0.15", "higs+rc0.03-0.2", "higs+rc0.2-0.03"]
+
+
 def parse_method(name: str) -> dict:
-    m = {"cfg": 2.5, "fdg": None, "higs": None}
+    m = {"cfg": 2.5, "fdg": None, "higs": None, "time": None, "space": None, "part": None, "colour": None, "rc": None}
     for part in name.split("+"):
         if r := re.fullmatch(r"cfg([\d.]+)", part):
             m["cfg"] = float(r[1])
         elif r := re.fullmatch(r"fdg([\d.]+)-([\d.]+)", part):
             m["fdg"] = (float(r[1]), float(r[2]))
+        elif r := re.fullmatch(r"fdg([\d.]+)c([\d.]+)-([\d.]+)", part):
+            m["fdg"] = (float(r[1]), float(r[3]), float(r[2]))
+        elif part in ("early", "late", "mid"):
+            m["time"] = part
+        elif r := re.fullmatch(r"turn(-?)(x?)", part):
+            m["space"] = (-1.0 if r[1] else 1.0, bool(r[2]))
+        elif part in ("perp", "par"):
+            m["part"] = part
+        elif r := re.fullmatch(r"lc([\d.]+)", part):
+            m["colour"] = float(r[1])
+        elif r := re.fullmatch(r"rc([\d.]+)(?:-([\d.]+))?", part):
+            m["rc"] = (float(r[1]), float(r[2] or r[1]))
         elif r := re.fullmatch(r"higs([\d.]+)?(?:e([\d.]+))?", part):
             m["higs"] = {"w_higs": float(r[1] or 1.75), "eta": float(r[2] or 1.0)}
         else:
             raise ValueError(f"cannot parse {part!r} in method {name!r}")
+    if (m["time"] or m["space"]) and m["fdg"] is None:
+        m["fdg"] = (m["cfg"], m["cfg"])  # plain CFG, computed by our hook
+    if m["higs"] is None and (m["part"] or m["colour"] is not None or m["rc"]):
+        raise ValueError(f"{name!r} changes HiGS but has no higs")
     return m
 
 
@@ -48,7 +77,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--prompts", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--methods", nargs="+", default=STAGE1)
+    ap.add_argument("--methods", nargs="+", default=STAGE1, help="names, or stage3")
     ap.add_argument("--n", type=int, default=None)
     ap.add_argument("--bs", type=int, default=2)
     a = ap.parse_args()
@@ -56,10 +85,11 @@ def main():
     from generate import env_info
     from higs import build_guidance
     from higs.config import dump_config, load_config
-    from higs.fdg import GuidanceProbe
+    from higs.fdg import GuidanceProbe, tweak_higs
     from pipelines import disable_higs, enable_higs, load_pipeline
 
-    plan = {name: parse_method(name) for name in a.methods}  # fail before loading the model
+    names = [n for x in a.methods for n in (STAGE3 if x == "stage3" else [x])]
+    plan = {name: parse_method(name) for name in names}  # fail before loading the model
     rows = pd.read_csv(a.prompts)[: a.n]
     rows["idx"] = range(len(rows))
     rows["file"] = [f"{i:05d}.png" for i in rows["idx"]]
@@ -74,13 +104,14 @@ def main():
         higs = None if m["higs"] is None else {**base["higs"], **m["higs"]}
         dump_config({"name": name, "model": base["model"],
                      "sampling": {"steps": 20, "cfg": m["cfg"], "batch_size": a.bs},
-                     "fdg": None if m["fdg"] is None else list(m["fdg"]), "higs": higs or {"enabled": False},
+                     "variant": {k: list(v) if isinstance(v, tuple) else v for k, v in m.items() if k not in ("cfg", "higs")},
+                     "higs": higs or {"enabled": False},
                      "prompts": str(a.prompts), "env": env_info()}, out / "config.yaml")
         disable_higs(pipe)
         guidance = build_guidance(higs)
         if guidance is not None:
-            enable_higs(pipe, guidance)
-        probe.set_fdg(m["fdg"])
+            enable_higs(pipe, tweak_higs(guidance, probe, m["part"], m["colour"], m["rc"]))
+        probe.configure(m["fdg"], m["time"], m["space"])
 
         todo = rows[[not (out / f).exists() for f in rows["file"]]]
         t0 = time.time()
