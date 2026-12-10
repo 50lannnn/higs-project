@@ -78,7 +78,7 @@ KINDS = {"sat": sat, "contrast": contrast, "sharp": sharp, "all": all_}
 
 def main():
     src_root, out_root = Path(sys.argv[1]), Path(sys.argv[2])
-    for kind, src, ref in JOBS:
+    for kind, src, ref in [a.split(":") for a in sys.argv[3:]] or JOBS:  # e.g. all:cfg2.5:higs
         out = out_root / f"{src}__{kind}_of__{ref}"
         out.mkdir(parents=True, exist_ok=True)
         meta = pd.read_csv(src_root / src / "metadata.csv")
