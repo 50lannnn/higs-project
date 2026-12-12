@@ -1,0 +1,15 @@
+# Part B: temporally adaptive HiGS (higs/variants/temporal_adaptive.py).
+# With no extra keys this is bit-identical to sdxl_higs.yaml (paper baseline);
+# switch features on with --set, e.g. higs.cos_gamma=0.5 or higs.norm_beta=0.5.
+base: sdxl_higs.yaml
+name: sdxl_temporal_s{sampling.steps}_cfg{sampling.cfg}
+sampling:
+  batch_size: 1       # 10GB GPU
+higs:
+  type: temporal
+  # norm_beta: 0.0        # M1: (ref_k / ||dD||)^beta, needs norm_ref (per-step list)
+  # cos_gamma: 0.0        # M2: 1 + gamma * cos(dD_k, dD_{k-1})
+  # factor_min / factor_max: clip of the adaptive factor
+  # alpha_mode: fixed     # fixed | change | stepinv
+  # bias_correct: false
+  # trace: outputs/.../trace.csv
