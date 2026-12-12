@@ -2,7 +2,7 @@
 
 > 給組員（A / B / D）和組員的 AI 助理看。指標：HPSv2.1（主）、ImageReward、CLIPScore，比較一律附 paired bootstrap 95% 信賴區間（對 prompt 重抽）。
 > 設定沿用 A：SDXL base 1.0、20 步 Euler、1024×1024、seed = prompt 在 500 題清單中的位置（和 B 的 test set 相同）。
-> 原本分到的題目是「空間自適應的 HiGS 權重」和「隨時間變化的 Rc」，兩者都沒贏過原版（第 7 節）。這份報告改成回答：**HiGS 贏過 CFG 的分數，是怎麼來的？**
+> 原本分到的題目是「空間自適應的 HiGS 權重」和「隨時間變化的 Rc」，兩者都沒贏過原版（第 8 節）。這份報告改成回答：**HiGS 贏過 CFG 的分數，是怎麼來的？**
 
 ## 一句話結論
 
@@ -10,7 +10,7 @@
 不重新生圖、只把 CFG 2.5 的圖修成和 HiGS 差不多的對比和顏色，就能補回 HiGS 在 HPSv2.1 上 53～64% 的進步、ImageReward 上 56～67% 的進步。
 不用 HiGS、單純把 CFG 從 2.5 調到 7.5，HPSv2.1 就比原版 HiGS 高 +0.013、ImageReward 高 +0.42。
 另外，我們在同一批題目上重跑了 B 的 M1：B 的數字完全重現，而且 ImageReward、CLIPScore 也確認 M1 比「只把 w 調大」好（第 6 節）。
-這不代表 HiGS 沒用：修圖補不回來的那一部分，例圖上看得到 HiGS 也會改內容（第 3.2 節）；至於修圖帶來的分數算不算「真的變好」，要靠人眼評估，我們還沒做。
+這不代表 HiGS 沒用：修圖補不回來的那一部分，例圖上看得到 HiGS 也會改內容（第 3.2 節）；一人 60 題的盲測裡，HiGS 明顯勝過 CFG 2.5（9 : 1），但對上修圖過的 CFG 2.5 只有 3 : 4（3 題差不多），只能當參考（第 7 節）。
 
 ---
 
@@ -61,7 +61,7 @@
 ### 3.1 這個測試說明什麼、不說明什麼
 
 - **說明**：HiGS 在三個自動指標上的進步，約一半到三分之二和「整張圖變得更有對比、更銳利、更鮮豔」是同一回事。三個指標（HPSv2.1 是微調過的 CLIP、ImageReward 是 BLIP、CLIPScore 是原版 CLIP）都吃這一套。
-- **不說明「HiGS 只是在騙分數」**：對比和清晰度變好，人可能真的會比較喜歡。這需要人眼評估，**我們沒有做**（限制）。
+- **不說明「HiGS 只是在騙分數」**：對比和清晰度變好，人可能真的會比較喜歡。一人盲測（第 7 節）裡，修圖過的 CFG 2.5 和 HiGS 打成 3 : 4 : 3，表示這部分的變化人眼也看得出來；但只有一位評審，不能下結論。
 - **偷看參考圖的疑慮**：固定參數版本沒有看 test 的 HiGS 圖，補回的反而更多，所以「逐張對齊」並沒有高估。
 - **修圖的副作用**：修圖後過曝或死黑的像素變多（CFG 2.5 修圖後 4.0～5.0%，HiGS 只有 0.15%；CFG 7.5 修圖後 8.7～10.5%，CFG 7.5 + HiGS 是 1.0%）。也就是說，HiGS 得到類似的對比，卻幾乎沒有爆掉的像素，這是後製做不到的地方。
 
@@ -118,7 +118,27 @@ B 請組員用 ImageReward / CLIP 確認 w = 2.75 和 M1。我們用 B 的程式
 - 相同力道下，M1 也比 CFG + HiGS 內插高 +0.0039 [+0.0028, +0.0050]。
 - 和第 2 節的關係：M1 和論文一樣固定在 CFG 2.5。單純 CFG 7.5 仍比 M1 高（HPS +0.0077、ImageReward +0.41），這是 CFG 2.5 這個基準本身的限制，不是 M1 的問題；M1 搭配較高的 CFG 會怎樣，我們沒有測。
 
-## 7. 失敗的嘗試
+## 7. 人眼盲測（一人、60 題）
+
+**做法**：從 test 隨機抽 60 題（排除例圖的 4 題），6 組比較各 10 題。每組有 5 題左右對調，題目順序打亂，作答時看不到方法名稱。可以選「A 比較好」「差不多」「B 比較好」。評審只有一位（組員 C），判定標準沒有事先登記，結果只當參考。
+
+| 比較（前者 vs 後者） | 前者贏 | 後者贏 | 差不多 | p（符號檢定） |
+|---|---|---|---|---|
+| HiGS vs CFG 2.5 | **9** | 1 | 0 | 0.02 |
+| HiGS vs CFG 2.5 修圖（固定參數） | 3 | 4 | 3 | 1.00 |
+| HiGS vs CFG 7.5（不用 HiGS） | 2 | **8** | 0 | 0.11 |
+| CFG 7.5 + HiGS vs CFG 7.5 修圖（固定參數） | 6 | 2 | 2 | 0.29 |
+| M1 vs HiGS w = 2.75（B） | 1 | 2 | **7** | 1.00 |
+| FDG 10/5 + HiGS vs CFG 10 + HiGS | 6 | 3 | 1 | 0.51 |
+
+- **人眼確實比較喜歡 HiGS 勝過 CFG 2.5**（9 : 1），這是唯一顯著的結果。
+- **但 CFG 2.5 修圖之後，HiGS 的優勢就看不出來了**（3 : 4，3 題差不多）。這和第 3 節一致：CFG 2.5 時，HiGS 看得出來的好處，大多是後製也做得到的。
+- CFG 7.5 時，HiGS 對修圖是 6 : 2。可能和修圖在高 CFG 下過曝較多有關（第 3.1 節），但不顯著。
+- 不用 HiGS 的 CFG 7.5 贏論文 HiGS 8 : 2，方向和自動指標一致（第 2 節）。
+- M1 對只調大 w：10 題有 7 題看不出差別。自動指標的差距（HPSv2.1 +0.0015）小到肉眼很難分辨，但第 6 節的過曝差異（1.1% vs 3.8%）也沒有讓評審明顯偏向 M1。
+- 位置：左邊被選 27 次、右邊 20 次、差不多 13 次。每組左右各半，所以位置偏好不會偏向某個方法。
+
+## 8. 失敗的嘗試
 
 | 嘗試 | 結果 | 出處 |
 |---|---|---|
@@ -130,14 +150,14 @@ B 請組員用 ImageReward / CLIP 確認 w = 2.75 和 M1。我們用 B 的程式
 
 共同點：在這些設定下，分數主要由「整體推多重」和「整張圖的對比、顏色」決定，局部或時間上的重新分配沒有帶來穩定的好處。這不代表空間自適應一定沒用，只是在我們試的訊號和強度下沒有。
 
-## 8. 限制
+## 9. 限制
 
-- **沒有人眼評估。** 三個指標都是模型打的分，而且都偏好高對比、高飽和。第 3 節能說「分數從哪裡來」，不能說「人比較喜歡哪個」。
+- **人眼評估只有一人、60 題。** 三個自動指標都偏好高對比、高飽和。盲測的評審是組員自己，知道研究假設，判定標準也沒有事先登記，只能看方向；要說「人比較喜歡哪個」需要更多評審。
 - 只測了 SDXL、20 步、HPSv2 benchmark 的 prompt，每題一個 seed（沒測多樣性）。
 - 修圖只調了四個整體統計量；更複雜的後製（例如局部對比）可能補回更多。
 - dev 和 B 的 dev 相同，test 是 B 的 test 的子集（436/500），兩邊的 seed 一致。
 
-## 9. 預先登記的假設（test 436 題）
+## 10. 預先登記的假設（test 436 題）
 
 | | 假設 | 結果 |
 |---|---|---|
@@ -152,7 +172,7 @@ B 請組員用 ImageReward / CLIP 確認 w = 2.75 和 M1。我們用 B 的程式
 
 完整數字：[results/partC_fdg/test_hypotheses.csv](../../results/partC_fdg/test_hypotheses.csv)、[results/partC_fdg/report_numbers.csv](../../results/partC_fdg/report_numbers.csv)、[results/partC_fdg/test_summary.csv](../../results/partC_fdg/test_summary.csv)。
 
-## 10. 檔案位置與重現
+## 11. 檔案位置與重現
 
 | 內容 | 位置 |
 |---|---|
@@ -163,6 +183,7 @@ B 請組員用 ImageReward / CLIP 確認 w = 2.75 和 M1。我們用 B 的程式
 | 分析與圖 | `scripts/partC_fdg_analyze.py`、`scripts/partC_fdg_hypotheses.py`、`scripts/partC_report_numbers.py`、`scripts/partC_report_figures.py` |
 | 本機批次腳本 | `scripts/partC_run_test2_local.sh`、`scripts/partC_run_hwcheck_local.sh` |
 | 測試 | `tests/test_fdg.py`（CPU，`python -m pytest -q tests`） |
+| 人眼盲測 | `scripts/partC_human_eval_build.py`（抽題、縮圖）、`results/partC_fdg/human_eval_key.csv`（哪邊是哪個方法）、`results/partC_fdg/human_eval_votes.csv`（作答） |
 | B 的 M1 同機重跑 | `scripts/partC_run_b_m1_local.sh`（方法名 `higs2.75+m1`，需要 B 的 `higs/variants/temporal_adaptive.py`，PR #3） |
 | 第一輪（空間遮罩） | [results/partC/REPORT.md](../../results/partC/REPORT.md)、`higs/spatial.py`、`higs/variants/spatial_adaptive.py` |
 
