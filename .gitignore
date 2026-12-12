@@ -247,3 +247,6 @@ samples/
 results/**/*.npy
 results/**/*.npz
 wandb/
+
+# papers (copyrighted, large)
+*.pdf

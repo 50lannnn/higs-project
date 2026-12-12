@@ -7,7 +7,7 @@
 | A | Baseline、diffusers 整合、config 系統、重現數字 | `higs/`、`pipelines/`、`configs/`、`scripts/` |
 | B | 隨時間自適應的 α / w(t) | 繼承 `higs.HiGSGuidance`，覆寫 `weight_at` |
 | C | 隨空間自適應的 w(x)、隨時間變化的 Rc | `weight_at` 回傳 `[B,1,H,W]`；覆寫 `filter_diff` |
-| D | 評估、實驗網格、延伸應用 | `eval/`、`scripts/`、`pipelines/` |
+| D | 評估、實驗網格、延伸應用 | `eval/`、`experiments/d/`；用法見 [docs/d/RUN_GRID.md](docs/d/RUN_GRID.md) |
 
 ## 環境（Linux / WSL）
 
