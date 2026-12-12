@@ -108,6 +108,6 @@ for i, row in enumerate(pick):
     f = meta["file"].iloc[row]
     for j, (_, p) in enumerate(cols):
         canvas.paste(Image.open(p / f).convert("RGB").resize((S, S), Image.LANCZOS), (j * S, H + i * S))
-canvas.save(out / "fig_examples.jpg", quality=90)
+canvas.save(out / "fig_examples.png", optimize=True)
 meta.iloc[pick][["idx", "file", "style", "prompt"]].to_csv(out / "fig_examples_prompts.csv", index=False)
 print(t.round(3).to_string(index=False))

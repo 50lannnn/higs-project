@@ -10,7 +10,7 @@
 不重新生圖、只把 CFG 2.5 的圖修成和 HiGS 差不多的對比和顏色，就能補回 HiGS 在 HPSv2.1 上 53～64% 的進步、ImageReward 上 56～67% 的進步。
 不用 HiGS、單純把 CFG 從 2.5 調到 7.5，HPSv2.1 就比原版 HiGS 高 +0.013、ImageReward 高 +0.42。
 另外，我們在同一批題目上重跑了 B 的 M1：B 的數字完全重現，而且 ImageReward、CLIPScore 也確認 M1 比「只把 w 調大」好（第 6 節）。
-這不代表 HiGS 沒用：修圖補不回來的那一部分，例圖上看得到 HiGS 也會改內容（第 4.3 節）；至於修圖帶來的分數算不算「真的變好」，要靠人眼評估，我們還沒做。
+這不代表 HiGS 沒用：修圖補不回來的那一部分，例圖上看得到 HiGS 也會改內容（第 3.2 節）；至於修圖帶來的分數算不算「真的變好」，要靠人眼評估，我們還沒做。
 
 ---
 
@@ -67,7 +67,7 @@
 
 ### 3.2 例圖
 
-![examples](fig_examples.jpg)
+![examples](fig_examples.png)
 
 test set 隨機抽 4 題（`numpy` seed 0，**沒有挑圖**，[fig_examples_prompts.csv](fig_examples_prompts.csv)）。左起：CFG 2.5、CFG 2.5 修圖（固定參數）、論文 HiGS、CFG 7.5（不用 HiGS）、CFG 10 + HiGS、FDG 10/5 + HiGS。
 
