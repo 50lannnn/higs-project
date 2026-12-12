@@ -1,0 +1,21 @@
+prompt,target,subset
+"a neon sign that says ""OPEN"" on a brick wall at night",OPEN,text
+"a coffee shop storefront with a big sign reading ""CAFE""",CAFE,text
+"a red octagonal road sign with the word ""STOP""",STOP,text
+"a birthday cake with the word ""HAPPY"" written in icing",HAPPY,text
+"a wooden signpost on the sand that says ""BEACH""",BEACH,text
+"a white t-shirt with the word ""LOVE"" printed on it",LOVE,text
+"a blackboard with the word ""MENU"" written in chalk",MENU,text
+"a vintage concert poster with the title ""JAZZ""",JAZZ,text
+"a book cover with the title ""DREAM""",DREAM,text
+"a green street sign that says ""MAIN ST""",MAIN ST,text
+"a highway sign that reads ""EXIT""",EXIT,text
+"a ceramic mug with the word ""BOSS"" printed on it",BOSS,text
+"a building facade with a large illuminated sign ""HOTEL""",HOTEL,text
+"a cardboard box labeled ""FRAGILE"" in red letters",FRAGILE,text
+"colorful graffiti on a concrete wall that says ""PEACE""",PEACE,text
+"a movie theater marquee that says ""CINEMA""",CINEMA,text
+"a baseball cap with ""NYC"" embroidered on the front",NYC,text
+"a bakery window with the word ""BREAD"" painted on the glass",BREAD,text
+"a round laptop sticker that says ""HELLO""",HELLO,text
+"a train station sign that reads ""PLATFORM 9""",PLATFORM 9,text

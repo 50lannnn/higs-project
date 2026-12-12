@@ -1,0 +1,227 @@
+group,what,value,low,high
+mean,cfg10+higs [hps],0.2969,0.2932,0.3006
+mean,cfg10+higs [ir],0.938,0.8641,1.0113
+mean,cfg10+higs [clip],0.8702,0.8613,0.8793
+mean,cfg10+higs [sat],0.3233,0.3096,0.3376
+mean,cfg10+higs [clipped],0.0217,0.0183,0.0253
+mean,cfg10+higs [w_eff],13.1621,13.1086,13.2124
+mean,cfg2.5 [hps],0.2465,0.2424,0.2505
+mean,cfg2.5 [ir],0.3134,0.2263,0.4016
+mean,cfg2.5 [clip],0.8249,0.8161,0.8341
+mean,cfg2.5 [sat],0.1723,0.1649,0.1795
+mean,cfg2.5 [clipped],0.0,0.0,0.0
+mean,cfg2.5 [w_eff],2.5,2.5,2.5
+mean,cfg2.5__all_of__higs [hps],0.2599,0.2558,0.264
+mean,cfg2.5__all_of__higs [ir],0.4043,0.3194,0.4903
+mean,cfg2.5__all_of__higs [clip],0.8305,0.8217,0.8396
+mean,cfg2.5__all_of__higs [sat],0.2208,0.2114,0.2306
+mean,cfg2.5__all_of__higs [clipped],0.0391,0.0346,0.044
+mean,cfg2.5__contrast_of__higs [hps],0.2546,0.2505,0.2587
+mean,cfg2.5__contrast_of__higs [ir],0.3459,0.2613,0.432
+mean,cfg2.5__contrast_of__higs [clip],0.8261,0.8175,0.8351
+mean,cfg2.5__contrast_of__higs [sat],0.1899,0.1821,0.1976
+mean,cfg2.5__contrast_of__higs [clipped],0.0344,0.0301,0.0393
+mean,cfg2.5__fixed_of__higs [hps],0.2627,0.2586,0.2668
+mean,cfg2.5__fixed_of__higs [ir],0.4227,0.338,0.5089
+mean,cfg2.5__fixed_of__higs [clip],0.8319,0.8231,0.8409
+mean,cfg2.5__fixed_of__higs [sat],0.2446,0.2348,0.2544
+mean,cfg2.5__fixed_of__higs [clipped],0.0495,0.0454,0.0538
+mean,cfg2.5__sat_of__higs [hps],0.2492,0.2451,0.2532
+mean,cfg2.5__sat_of__higs [ir],0.3398,0.2538,0.4276
+mean,cfg2.5__sat_of__higs [clip],0.8274,0.8184,0.8367
+mean,cfg2.5__sat_of__higs [sat],0.2208,0.2113,0.2305
+mean,cfg2.5__sat_of__higs [clipped],0.0028,0.0013,0.0048
+mean,cfg2.5__sharp_of__higs [hps],0.2499,0.2458,0.254
+mean,cfg2.5__sharp_of__higs [ir],0.3541,0.2686,0.4419
+mean,cfg2.5__sharp_of__higs [clip],0.8278,0.8188,0.8369
+mean,cfg2.5__sharp_of__higs [sat],0.1754,0.168,0.1827
+mean,cfg2.5__sharp_of__higs [clipped],0.0039,0.0033,0.0045
+mean,cfg3.5+higs [hps],0.284,0.2801,0.2879
+mean,cfg3.5+higs [ir],0.7136,0.6314,0.7929
+mean,cfg3.5+higs [clip],0.8544,0.8456,0.8634
+mean,cfg3.5+higs [sat],0.2377,0.2273,0.2484
+mean,cfg3.5+higs [clipped],0.0024,0.0018,0.0031
+mean,cfg3.5+higs [w_eff],4.2706,4.2476,4.2929
+mean,cfg5+higs [hps],0.2918,0.2881,0.2956
+mean,cfg5+higs [ir],0.8321,0.7522,0.9104
+mean,cfg5+higs [clip],0.8646,0.8556,0.874
+mean,cfg5+higs [sat],0.2597,0.2484,0.2713
+mean,cfg5+higs [clipped],0.0045,0.0035,0.0057
+mean,cfg5+higs [w_eff],6.2622,6.2307,6.2928
+mean,cfg5+higs+par [hps],0.2826,0.2787,0.2866
+mean,cfg5+higs+par [ir],0.8558,0.7766,0.9333
+mean,cfg5+higs+par [clip],0.87,0.8611,0.8793
+mean,cfg5+higs+par [sat],0.2304,0.2203,0.2408
+mean,cfg5+higs+par [clipped],0.0003,0.0002,0.0004
+mean,cfg5+higs+par [w_eff],6.303,6.2728,6.3323
+mean,cfg5+higs+perp [hps],0.2842,0.2804,0.288
+mean,cfg5+higs+perp [ir],0.7182,0.6363,0.7991
+mean,cfg5+higs+perp [clip],0.8557,0.8466,0.8649
+mean,cfg5+higs+perp [sat],0.2382,0.2274,0.249
+mean,cfg5+higs+perp [clipped],0.0015,0.0011,0.002
+mean,cfg5+higs+perp [w_eff],5.0,5.0,5.0
+mean,cfg7.5 [hps],0.285,0.2812,0.2889
+mean,cfg7.5 [ir],0.8955,0.816,0.9708
+mean,cfg7.5 [clip],0.8708,0.8619,0.8798
+mean,cfg7.5 [sat],0.2409,0.2299,0.2521
+mean,cfg7.5 [clipped],0.0003,0.0002,0.0004
+mean,cfg7.5 [w_eff],7.5,7.5,7.5
+mean,cfg7.5+higs [hps],0.2966,0.2929,0.3003
+mean,cfg7.5+higs [ir],0.922,0.8457,0.9959
+mean,cfg7.5+higs [clip],0.8716,0.8626,0.8807
+mean,cfg7.5+higs [sat],0.2928,0.28,0.3059
+mean,cfg7.5+higs [clipped],0.0099,0.0081,0.0119
+mean,cfg7.5+higs [w_eff],9.657,9.6142,9.6981
+mean,cfg7.5__all_of__cfg7.5+higs [hps],0.2921,0.2884,0.296
+mean,cfg7.5__all_of__cfg7.5+higs [ir],0.9204,0.8418,0.9949
+mean,cfg7.5__all_of__cfg7.5+higs [clip],0.8739,0.8653,0.8827
+mean,cfg7.5__all_of__cfg7.5+higs [sat],0.2912,0.2784,0.3044
+mean,cfg7.5__all_of__cfg7.5+higs [clipped],0.0871,0.0791,0.0958
+mean,cfg7.5__fixed_of__cfg7.5+higs [hps],0.2934,0.2897,0.2972
+mean,cfg7.5__fixed_of__cfg7.5+higs [ir],0.9309,0.853,1.0049
+mean,cfg7.5__fixed_of__cfg7.5+higs [clip],0.8739,0.8653,0.8829
+mean,cfg7.5__fixed_of__cfg7.5+higs [sat],0.309,0.2954,0.3227
+mean,cfg7.5__fixed_of__cfg7.5+higs [clipped],0.1054,0.0978,0.1137
+mean,fdg10-5+higs [hps],0.2982,0.2945,0.3019
+mean,fdg10-5+higs [ir],0.9478,0.8743,1.0194
+mean,fdg10-5+higs [clip],0.8687,0.8601,0.8777
+mean,fdg10-5+higs [sat],0.3156,0.3019,0.3296
+mean,fdg10-5+higs [clipped],0.0091,0.0075,0.0107
+mean,fdg10-5+higs [w_eff],8.8859,8.8603,8.9104
+mean,fdg2.5-7.5+higs [hps],0.2823,0.2786,0.286
+mean,fdg2.5-7.5+higs [ir],0.6915,0.6087,0.7722
+mean,fdg2.5-7.5+higs [clip],0.8537,0.845,0.8628
+mean,fdg2.5-7.5+higs [sat],0.2259,0.2158,0.236
+mean,fdg2.5-7.5+higs [clipped],0.0075,0.0056,0.0098
+mean,fdg2.5-7.5+higs [w_eff],6.9659,6.8956,7.0353
+mean,fdg5-10+higs [hps],0.292,0.2884,0.2956
+mean,fdg5-10+higs [ir],0.8493,0.7707,0.9274
+mean,fdg5-10+higs [clip],0.8674,0.8583,0.8767
+mean,fdg5-10+higs [sat],0.2675,0.2557,0.2796
+mean,fdg5-10+higs [clipped],0.0124,0.0103,0.0148
+mean,fdg5-10+higs [w_eff],10.4489,10.3654,10.5312
+mean,fdg7.5-2.5+higs [hps],0.2954,0.2915,0.2992
+mean,fdg7.5-2.5+higs [ir],0.9002,0.823,0.9747
+mean,fdg7.5-2.5+higs [clip],0.8667,0.8577,0.876
+mean,fdg7.5-2.5+higs [sat],0.2878,0.2752,0.301
+mean,fdg7.5-2.5+higs [clipped],0.0034,0.0028,0.0041
+mean,fdg7.5-2.5+higs [w_eff],5.5515,5.5286,5.5743
+mean,fdg7.5c5-5+higs [hps],0.2942,0.2905,0.298
+mean,fdg7.5c5-5+higs [ir],0.8658,0.7891,0.9418
+mean,fdg7.5c5-5+higs [clip],0.8685,0.8597,0.8777
+mean,fdg7.5c5-5+higs [sat],0.2663,0.2545,0.2786
+mean,fdg7.5c5-5+higs [clipped],0.0053,0.0043,0.0064
+mean,fdg7.5c5-5+higs [w_eff],7.0936,7.0604,7.1256
+mean,higs [hps],0.2718,0.2678,0.2758
+mean,higs [ir],0.4756,0.3901,0.5598
+mean,higs [clip],0.8339,0.8249,0.8429
+mean,higs [sat],0.2227,0.2133,0.2324
+mean,higs [clipped],0.0015,0.0011,0.0019
+mean,higs [w_eff],2.9646,2.9473,2.9817
+mean,higs2.75 [hps],0.2758,0.272,0.2795
+mean,higs2.75 [ir],0.448,0.3594,0.5348
+mean,higs2.75 [clip],0.8284,0.8192,0.8375
+mean,higs2.75 [sat],0.2826,0.2703,0.2954
+mean,higs2.75 [clipped],0.0376,0.0313,0.0451
+mean,higs2.75 [w_eff],3.222,3.1923,3.2511
+mean,higs2.75+m1 [hps],0.2773,0.2735,0.281
+mean,higs2.75+m1 [ir],0.4883,0.4023,0.5721
+mean,higs2.75+m1 [clip],0.8308,0.8216,0.8401
+mean,higs2.75+m1 [sat],0.2639,0.2528,0.2753
+mean,higs2.75+m1 [clipped],0.0105,0.009,0.0122
+mean,higs2.75+m1 [w_eff],3.1309,3.1063,3.1547
+retouch,"cfg2.5 -> higs, sat: HiGS gain [hps]",0.0254,0.0238,0.027
+retouch,"cfg2.5 -> higs, sat: retouch gain [hps]",0.0027,0.0024,0.003
+retouch,"cfg2.5 -> higs, sat: share [hps]",0.1071,0.0956,0.1188
+retouch,"cfg2.5 -> higs, sat: HiGS gain [ir]",0.1622,0.119,0.2061
+retouch,"cfg2.5 -> higs, sat: retouch gain [ir]",0.0263,0.0183,0.0339
+retouch,"cfg2.5 -> higs, sat: share [ir]",0.1624,0.1075,0.2376
+retouch,"cfg2.5 -> higs, sat: HiGS gain [clip]",0.009,0.005,0.013
+retouch,"cfg2.5 -> higs, sat: retouch gain [clip]",0.0024,0.0014,0.0035
+retouch,"cfg2.5 -> higs, sat: share [clip]",0.2699,0.1382,0.5231
+retouch,"cfg2.5 -> higs, contrast: HiGS gain [hps]",0.0254,0.0238,0.027
+retouch,"cfg2.5 -> higs, contrast: retouch gain [hps]",0.0081,0.0077,0.0086
+retouch,"cfg2.5 -> higs, contrast: share [hps]",0.3203,0.2952,0.3483
+retouch,"cfg2.5 -> higs, contrast: HiGS gain [ir]",0.1622,0.119,0.2061
+retouch,"cfg2.5 -> higs, contrast: retouch gain [ir]",0.0325,0.0206,0.0445
+retouch,"cfg2.5 -> higs, contrast: share [ir]",0.2001,0.1207,0.3104
+retouch,"cfg2.5 -> higs, contrast: HiGS gain [clip]",0.009,0.005,0.013
+retouch,"cfg2.5 -> higs, contrast: retouch gain [clip]",0.0012,-0.0004,0.0028
+retouch,"cfg2.5 -> higs, contrast: share [clip]",0.1342,-0.052,0.3407
+retouch,"cfg2.5 -> higs, sharp: HiGS gain [hps]",0.0254,0.0238,0.027
+retouch,"cfg2.5 -> higs, sharp: retouch gain [hps]",0.0034,0.0031,0.0038
+retouch,"cfg2.5 -> higs, sharp: share [hps]",0.1359,0.1219,0.1512
+retouch,"cfg2.5 -> higs, sharp: HiGS gain [ir]",0.1622,0.119,0.2061
+retouch,"cfg2.5 -> higs, sharp: retouch gain [ir]",0.0407,0.0344,0.047
+retouch,"cfg2.5 -> higs, sharp: share [ir]",0.2508,0.1895,0.3451
+retouch,"cfg2.5 -> higs, sharp: HiGS gain [clip]",0.009,0.005,0.013
+retouch,"cfg2.5 -> higs, sharp: retouch gain [clip]",0.0028,0.0021,0.0035
+retouch,"cfg2.5 -> higs, sharp: share [clip]",0.3149,0.2009,0.593
+retouch,"cfg2.5 -> higs, all: HiGS gain [hps]",0.0254,0.0238,0.027
+retouch,"cfg2.5 -> higs, all: retouch gain [hps]",0.0135,0.0128,0.0141
+retouch,"cfg2.5 -> higs, all: share [hps]",0.5307,0.4939,0.5707
+retouch,"cfg2.5 -> higs, all: HiGS gain [ir]",0.1622,0.119,0.2061
+retouch,"cfg2.5 -> higs, all: retouch gain [ir]",0.0909,0.08,0.1019
+retouch,"cfg2.5 -> higs, all: share [ir]",0.5607,0.4304,0.7697
+retouch,"cfg2.5 -> higs, all: HiGS gain [clip]",0.009,0.005,0.013
+retouch,"cfg2.5 -> higs, all: retouch gain [clip]",0.0055,0.004,0.007
+retouch,"cfg2.5 -> higs, all: share [clip]",0.6152,0.403,1.0991
+retouch,"cfg2.5 -> higs, fixed: HiGS gain [hps]",0.0254,0.0238,0.027
+retouch,"cfg2.5 -> higs, fixed: retouch gain [hps]",0.0162,0.0157,0.0168
+retouch,"cfg2.5 -> higs, fixed: share [hps]",0.6408,0.6017,0.6831
+retouch,"cfg2.5 -> higs, fixed: HiGS gain [ir]",0.1622,0.119,0.2061
+retouch,"cfg2.5 -> higs, fixed: retouch gain [ir]",0.1093,0.0975,0.1211
+retouch,"cfg2.5 -> higs, fixed: share [ir]",0.6739,0.5253,0.9127
+retouch,"cfg2.5 -> higs, fixed: HiGS gain [clip]",0.009,0.005,0.013
+retouch,"cfg2.5 -> higs, fixed: retouch gain [clip]",0.0069,0.0054,0.0085
+retouch,"cfg2.5 -> higs, fixed: share [clip]",0.7715,0.5245,1.3621
+retouch,"cfg7.5 -> cfg7.5+higs, all: HiGS gain [hps]",0.0116,0.0102,0.013
+retouch,"cfg7.5 -> cfg7.5+higs, all: retouch gain [hps]",0.0071,0.0066,0.0077
+retouch,"cfg7.5 -> cfg7.5+higs, all: share [hps]",0.6156,0.5526,0.6934
+retouch,"cfg7.5 -> cfg7.5+higs, all: HiGS gain [ir]",0.0265,-0.0022,0.0564
+retouch,"cfg7.5 -> cfg7.5+higs, all: retouch gain [ir]",0.0248,0.0149,0.0344
+retouch,"cfg7.5 -> cfg7.5+higs, all: share [ir]",0.9375,-2.697,5.8198
+retouch,"cfg7.5 -> cfg7.5+higs, all: HiGS gain [clip]",0.0008,-0.0024,0.0042
+retouch,"cfg7.5 -> cfg7.5+higs, all: retouch gain [clip]",0.0031,0.0018,0.0045
+retouch,"cfg7.5 -> cfg7.5+higs, all: share [clip]",3.7832,-26.3683,31.4744
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: HiGS gain [hps]",0.0116,0.0102,0.013
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: retouch gain [hps]",0.0084,0.0079,0.0089
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: share [hps]",0.7243,0.654,0.8104
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: HiGS gain [ir]",0.0265,-0.0022,0.0564
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: retouch gain [ir]",0.0353,0.0266,0.0441
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: share [ir]",1.3336,-3.847,8.7235
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: HiGS gain [clip]",0.0008,-0.0024,0.0042
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: retouch gain [clip]",0.0032,0.0019,0.0045
+retouch,"cfg7.5 -> cfg7.5+higs, fixed: share [clip]",3.8883,-26.669,31.6425
+pairs,higs2.75+m1 - higs [hps],0.0054,0.0043,0.0066
+pairs,higs2.75+m1 - higs [ir],0.0128,-0.0157,0.0411
+pairs,higs2.75+m1 - higs [clip],-0.0031,-0.006,-0.0
+pairs,higs2.75+m1 - higs [sat],0.0412,0.0387,0.0438
+pairs,higs2.75 - higs [hps],0.0039,0.0027,0.0052
+pairs,higs2.75 - higs [ir],-0.0276,-0.0585,0.0027
+pairs,higs2.75 - higs [clip],-0.0056,-0.009,-0.0021
+pairs,higs2.75 - higs [sat],0.0599,0.056,0.0641
+pairs,higs2.75+m1 - higs2.75 [hps],0.0015,0.001,0.002
+pairs,higs2.75+m1 - higs2.75 [ir],0.0404,0.0238,0.0574
+pairs,higs2.75+m1 - higs2.75 [clip],0.0025,0.0009,0.0041
+pairs,higs2.75+m1 - higs2.75 [sat],-0.0187,-0.021,-0.0165
+pairs,cfg7.5 - higs2.75+m1 [hps],0.0077,0.005,0.0105
+pairs,cfg7.5 - higs2.75+m1 [ir],0.4072,0.3477,0.4672
+pairs,cfg7.5 - higs2.75+m1 [clip],0.0399,0.0341,0.0457
+pairs,cfg7.5 - higs2.75+m1 [sat],-0.023,-0.0299,-0.0162
+pairs,cfg5+higs - higs2.75+m1 [hps],0.0146,0.0125,0.0167
+pairs,cfg5+higs - higs2.75+m1 [ir],0.3437,0.2912,0.3981
+pairs,cfg5+higs - higs2.75+m1 [clip],0.0338,0.0287,0.0389
+pairs,cfg5+higs - higs2.75+m1 [sat],-0.0042,-0.0088,0.0006
+pairs,fdg10-5+higs - cfg10+higs [hps],0.0013,0.0002,0.0024
+pairs,fdg10-5+higs - cfg10+higs [ir],0.0098,-0.0143,0.0343
+pairs,fdg10-5+higs - cfg10+higs [clip],-0.0015,-0.0044,0.0013
+pairs,fdg10-5+higs - cfg10+higs [sat],-0.0077,-0.0096,-0.0058
+pairs,fdg10-5+higs - cfg7.5+higs [hps],0.0016,0.0004,0.0028
+pairs,fdg10-5+higs - cfg7.5+higs [ir],0.0258,-0.0016,0.0536
+pairs,fdg10-5+higs - cfg7.5+higs [clip],-0.0028,-0.006,0.0002
+pairs,fdg10-5+higs - cfg7.5+higs [sat],0.0229,0.0203,0.0254
+pairs,cfg7.5 - higs [hps],0.0132,0.0105,0.0157
+pairs,cfg7.5 - higs [ir],0.4199,0.3632,0.4788
+pairs,cfg7.5 - higs [clip],0.0369,0.0315,0.0425
+pairs,cfg7.5 - higs [sat],0.0182,0.0124,0.0242

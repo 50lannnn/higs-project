@@ -1,0 +1,13 @@
+pair,kind,metric,share
+cfg2.5 -> higs,sat,hps,0.1070646332980108
+cfg2.5 -> higs,sat,ir,0.16236816789824557
+cfg2.5 -> higs,contrast,hps,0.32034931413178824
+cfg2.5 -> higs,contrast,ir,0.20011220488072132
+cfg2.5 -> higs,sharp,hps,0.13590140957238772
+cfg2.5 -> higs,sharp,ir,0.2508305745495054
+cfg2.5 -> higs,all,hps,0.5306870861822734
+cfg2.5 -> higs,all,ir,0.5607001047488572
+cfg2.5 -> higs,fixed,hps,0.6407861119540903
+cfg2.5 -> higs,fixed,ir,0.6738767146006927
+cfg7.5 -> cfg7.5+higs,all,hps,0.6155786186472677
+cfg7.5 -> cfg7.5+higs,fixed,hps,0.7242543576137077

@@ -1,0 +1,13 @@
+a,b,prompt_id,max_pixel_diff,mean_pixel_diff
+baseline,uniform,0,0,0.0
+baseline,baseline#2,0,0,0.0
+cfg,baseline,0,129,11.910145123799643
+baseline,uniform,1,0,0.0
+baseline,baseline#2,1,0,0.0
+cfg,baseline,1,158,22.287602424621582
+baseline,uniform,2,0,0.0
+baseline,baseline#2,2,0,0.0
+cfg,baseline,2,209,19.549325625101726
+baseline,uniform,3,0,0.0
+baseline,baseline#2,3,0,0.0
+cfg,baseline,3,212,19.316393216451008
