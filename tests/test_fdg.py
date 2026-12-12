@@ -103,6 +103,7 @@ def test_method_names():
     assert parse_method("cfg5+higs+turn-x")["space"] == (-1.0, True)
     assert parse_method("cfg5+higs+turn")["fdg"] == (5.0, 5.0)
     assert parse_method("higs+rc0.15")["rc"] == (0.15, 0.15)
+    assert parse_method("higs2.75+m1")["higs"]["type"] == "temporal"
     for name in STAGE1 + STAGE3:
         parse_method(name)
     with pytest.raises(ValueError):

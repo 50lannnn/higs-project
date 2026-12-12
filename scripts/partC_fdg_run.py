@@ -13,6 +13,8 @@ Method names are the settings, joined by "+":
     perp | par        HiGS term without / only the part along c - u
     lc<f>             HiGS term's colour channels times f
     rc<a>[-<b>]       DCT cutoff of HiGS, fixed or moving from a to b
+    m1                Part B's M1 (per-image strength from ||dD||, beta 0.5); needs B's
+                      higs/variants/temporal_adaptive.py and results/b_refs_sdxl_s20_dev100.json
 "higs" alone means cfg2.5+higs, the paper setting. Image i uses the CSV's ``seed`` column, so all
 methods share the initial noise. Re-running skips finished images.
 """
@@ -44,7 +46,7 @@ STAGE3 = ["cfg5+higs+perp", "cfg5+higs+par", "cfg5+higs+lc0.3", "cfg5+higs+perp+
 
 
 def parse_method(name: str) -> dict:
-    m = {"cfg": 2.5, "fdg": None, "higs": None, "time": None, "space": None, "part": None, "colour": None, "rc": None}
+    m = {"cfg": 2.5, "fdg": None, "higs": None, "time": None, "space": None, "part": None, "colour": None, "rc": None, "m1": False}
     for part in name.split("+"):
         if r := re.fullmatch(r"cfg([\d.]+)", part):
             m["cfg"] = float(r[1])
@@ -62,13 +64,18 @@ def parse_method(name: str) -> dict:
             m["colour"] = float(r[1])
         elif r := re.fullmatch(r"rc([\d.]+)(?:-([\d.]+))?", part):
             m["rc"] = (float(r[1]), float(r[2] or r[1]))
+        elif part == "m1":
+            m["m1"] = True
         elif r := re.fullmatch(r"higs([\d.]+)?(?:e([\d.]+))?", part):
             m["higs"] = {"w_higs": float(r[1] or 1.75), "eta": float(r[2] or 1.0)}
         else:
             raise ValueError(f"cannot parse {part!r} in method {name!r}")
     if (m["time"] or m["space"]) and m["fdg"] is None:
         m["fdg"] = (m["cfg"], m["cfg"])  # plain CFG, computed by our hook
-    if m["higs"] is None and (m["part"] or m["colour"] is not None or m["rc"]):
+    if m["m1"] and m["higs"] is not None:
+        m["higs"].update(type="temporal", norm_beta=0.5, norm_ref="results/b_refs_sdxl_s20_dev100.json",
+                         factor_min=0.5, factor_max=2.0)  # B's final setting (configs/sdxl_temporal_m1.yaml)
+    if m["higs"] is None and (m["part"] or m["colour"] is not None or m["rc"] or m["m1"]):
         raise ValueError(f"{name!r} changes HiGS but has no higs")
     return m
 
