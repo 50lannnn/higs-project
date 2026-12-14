@@ -1,0 +1,13 @@
+tag,run_a,run_b,metric,n,mean_a,mean_b,diff,diff_lo,diff_hi,win_b,win_lo,win_hi,significant
+cross_s20,higs,cfg,hpsv21,500,0.2713,0.2843,0.0131,0.0108,0.0155,0.666,0.624,0.708,True
+cross_s20,higs,cfg,imagereward,500,0.4694,0.8879,0.4185,0.3622,0.4738,0.762,0.726,0.798,True
+cross_s20,higs,cfg,clip_cos,500,0.3326,0.3475,0.0149,0.0129,0.017,0.738,0.698,0.778,True
+cross_s20,higs,cfg,clipped,500,0.0015,0.0003,-0.0012,-0.0015,-0.0009,0.744,0.71,0.78,True
+cross_s10,higs,cfg,hpsv21,500,0.2516,0.2603,0.0087,0.0063,0.0113,0.604,0.562,0.646,True
+cross_s10,higs,cfg,imagereward,500,0.2056,0.6244,0.4188,0.3553,0.4795,0.726,0.686,0.766,True
+cross_s10,higs,cfg,clip_cos,500,0.3276,0.3422,0.0146,0.0122,0.0171,0.708,0.668,0.748,True
+cross_s10,higs,cfg,clipped,500,0.0017,0.0002,-0.0015,-0.0018,-0.0011,0.822,0.789,0.854,True
+cross_s30,higs,cfg,hpsv21,500,0.2721,0.2876,0.0155,0.0132,0.0178,0.758,0.72,0.794,True
+cross_s30,higs,cfg,imagereward,500,0.5187,0.9205,0.4018,0.3487,0.4557,0.792,0.756,0.828,True
+cross_s30,higs,cfg,clip_cos,500,0.3327,0.3481,0.0154,0.0134,0.0174,0.772,0.736,0.808,True
+cross_s30,higs,cfg,clipped,500,0.0005,0.0003,-0.0002,-0.0003,-0.0001,0.573,0.535,0.614,True
