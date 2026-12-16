@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HPS_FILE = "scores_hpsv2.1.csv"
 CLIP_FILE = "scores_clipscore.csv"
 IR_FILE = "scores_imagereward.csv"
+EDGE_FILE = "scores_edge.csv"  # ControlNet only (eval/edge_f1.py)
 ALL_FILE = "scores_all.csv"
 DEFAULT_IR = os.environ.get("IR_PY", "conda run --no-capture-output -n higs-ir python")
 
@@ -52,7 +53,8 @@ def merge(d: str | Path) -> pd.DataFrame:
     out = meta[keep].copy()
     parts = [(HPS_FILE, {"hpsv2": "hpsv21"}, ["hpsv21"]),
              (IR_FILE, {}, ["imagereward"]),
-             (CLIP_FILE, {}, ["clip_cos", "clipscore", "clipped"])]
+             (CLIP_FILE, {}, ["clip_cos", "clipscore", "clipped"]),
+             (EDGE_FILE, {}, ["edge_f1", "edge_precision", "edge_recall"])]
     for name, ren, cols in parts:
         f = d / name
         if not f.exists():

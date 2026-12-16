@@ -76,3 +76,21 @@ bash experiments/d/run_grid.sh 2>&1 | tee -a grid.log
 | `results/d_grid_table.md` / `.csv` | 報告用的總表 | 是 |
 | `results/d_grid_table_means.csv` | 每格每方法每指標的平均 | 是 |
 | `results/d_refs_*.json` | M1 校準值 | 是 |
+
+## 6. 延伸應用：HiGS + ControlNet
+
+問題：ControlNet 用邊緣圖把構圖固定住之後，HiGS 還有沒有用？會不會和控制互相干擾？
+
+- 控制條件：網格 `outputs/grid/s20_cfg2.5/cfg` 的圖抽 Canny 邊緣，同一題用同一張邊緣圖，不需要另外的資料集。
+- 生成用新的 seed（10000 + 題號），讓 ControlNet 真的從邊緣重建，而不是沿用原本的雜訊。
+- 每題用同一個 seed、同一張邊緣圖各生一張 CFG 和一張論文 HiGS。
+- 設定（`CFG:控制強度`）：`2.5:0.5`、`2.5:1.0`、`5:0.5`，每個 100 題（從 500 題每 5 題取 1 題，四種風格平均）。
+- 指標：原本的四個 + **邊緣 F1**（`eval/edge_f1.py`）：輸出圖的邊緣和控制邊緣在 2 px 內對上的比例，看控制有沒有被遵守。
+
+```bash
+N=8 OUT=outputs/controlnet_smoke RES=results/d_controlnet_smoke.csv bash experiments/d/run_controlnet.sh   # 試跑，約 10 分鐘
+bash experiments/d/run_controlnet.sh 2>&1 | tee -a controlnet.log                                          # 正式，約 2.5 小時
+```
+
+第一次會下載 `diffusers/controlnet-canny-sdxl-1.0`（約 2.5 GB），需要 opencv（腳本會自動安裝 `opencv-python-headless`）。
+結果：`results/d_controlnet_compare.csv`（每個設定 HiGS − CFG 的差值、95% CI、勝率）。

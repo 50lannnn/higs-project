@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from compare import paired_stats  # noqa: E402  (A's bootstrap)
 
-METRICS = ["hpsv21", "imagereward", "clip_cos", "clipped"]
+METRICS = ["hpsv21", "imagereward", "clip_cos", "clipped", "edge_f1"]  # edge_f1: ControlNet runs only
 LOWER_IS_BETTER = {"clipped"}
 KEY = ["tag", "run_a", "run_b", "metric"]
 

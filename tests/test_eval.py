@@ -86,3 +86,26 @@ def test_grid_table_order_and_format():
     means = grid_table.means_table(df)
     assert set(means.method) == {"cfg", "higs"}
     assert "| cell |" in grid_table.to_markdown(t)
+
+
+def test_merge_picks_up_edge_scores(tmp_path):
+    d = _run(tmp_path / "a", [0.2, 0.3])
+    pd.DataFrame({"idx": [0, 1], "edge_precision": [0.5, 0.6], "edge_recall": [0.4, 0.5],
+                  "edge_f1": [0.44, 0.55]}).to_csv(d / score_all.EDGE_FILE, index=False)
+    m = score_all.merge(d)
+    assert m.edge_f1.tolist() == [0.44, 0.55]
+
+
+def test_edge_scores():
+    pytest.importorskip("cv2")
+    from eval.edge_f1 import edge_scores
+
+    c = np.zeros((50, 50), np.uint8)
+    c[25, 5:45] = 255
+    assert edge_scores(c, c)["edge_f1"] == pytest.approx(1.0)
+    shifted = np.roll(c, 1, axis=0)                    # 1 px off: within tolerance
+    assert edge_scores(shifted, c, tol=2)["edge_f1"] == pytest.approx(1.0)
+    far = np.roll(c, 10, axis=0)                       # 10 px off: no match
+    assert edge_scores(far, c, tol=2)["edge_f1"] == 0.0
+    s = edge_scores(np.zeros_like(c), c)
+    assert s["edge_recall"] == 0.0 and s["edge_f1"] == 0.0
