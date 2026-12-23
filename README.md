@@ -198,7 +198,7 @@ B 可以直接拿來分析 ‖ΔD‖ 的變化。
 
 各風格（HPSv2.1，CFG → HiGS）：anime 0.2936 → 0.2988、concept-art 0.2789 → 0.2976、paintings 0.2762 → 0.2993、photo 0.2521 → 0.2687。
 
-HPSv2.1 的分數與提升幅度都和論文吻合（差 0.001 以內），論文的勝率 0.82 落在我們的 95% 信賴區間內，再次確認論文用的是 HPSv2.1。
+HPSv2.1 的分數與提升幅度都和論文接近（CFG 差 0.0012、HiGS 差 0.0021、提升幅度差 0.0009），論文的提升幅度 +0.015 和勝率 0.82 都落在我們的 95% 信賴區間內，再次確認論文用的是 HPSv2.1。
 HiGS 在 SD3.5 上的提升約是 SDXL 的一半，與論文一致；anime 提升最小。
 
 原始數字：[results/repro_sd35_hps500_v2.1.csv](results/repro_sd35_hps500_v2.1.csv)、[results/repro_sd35_hps500.csv](results/repro_sd35_hps500.csv)。
@@ -217,3 +217,19 @@ SDXL、20 步、wCFG 2.5、分層抽樣 500 個 prompt（`prompts.n=500 prompts.
 | **HiGS + M1，w = 2.75** | **0.2766** | **+0.0306** [0.0289, 0.0325] | **+0.0053** [0.0043, 0.0063] | **0.692** [0.650, 0.732] |
 
 相同 w 下 M1 − 只調 w：w = 2.75 為 +0.0015 [0.0010, 0.0019]，w = 3.25 為 +0.0031 [0.0025, 0.0037]。原始數字：[results/b_test500.csv](results/b_test500.csv)。
+
+### D：步數 × CFG 網格與 ControlNet 延伸
+
+用法與完整說明：**[docs/d/RUN_GRID.md](docs/d/RUN_GRID.md)**。程式 `eval/`（HPSv2.1、ImageReward、CLIP、clipped pixels、Edge F1 與 paired bootstrap 比較）、`experiments/d/`、`scripts/controlnet_generate.py`。
+
+**網格：** SDXL，步數 10/20/30 × CFG 2.5/5/7.5，每格 CFG、HiGS、HiGS + M1、HiGS w = 2.75 各 500 張（共 18,000 張），全部在同一台 RTX 3080 上跑、每個 prompt 用相同 seed。M1 的 r_k 每格都在 dev set 上重新量。
+
+| HPSv2.1：HiGS − CFG | CFG 2.5 | CFG 5 | CFG 7.5 |
+|---|---|---|---|
+| 10 步 | +0.0369 | +0.0285 | +0.0208 |
+| 20 步 | +0.0253 | +0.0179 | +0.0115 |
+| 30 步 | +0.0201 | +0.0115 | +0.0083 |
+
+九格全部顯著，步數越多、CFG 越大，增益越小。完整表格（含 ImageReward、CLIP、M1，附 95% CI）：[results/d_grid_table.md](results/d_grid_table.md)。在相同步數下，單純用 CFG 7.5 的 HPSv2.1 比論文設定（CFG 2.5 + HiGS）高 +0.0087 / +0.0131 / +0.0155：[results/d_cross_compare.csv](results/d_cross_compare.csv)。
+
+**ControlNet：** SDXL Canny ControlNet，100 個 prompt（500 個中每隔 5 個取 1 個）。HiGS 在三種設定下都提高 HPSv2.1 與 Edge F1（例如 CFG 2.5、control scale 0.5：Edge F1 0.252 → 0.429），但主要是 recall 上升、precision 下降，代表多半來自圖變銳利。原始數字：[results/d_controlnet_compare.csv](results/d_controlnet_compare.csv)。
